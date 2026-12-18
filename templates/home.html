@@ -1,0 +1,88 @@
+{% extends "layout.html" %}
+{% from "macros.html" import href, announcement, event_list, next_meeting, promo %}
+{% set site = bag('site') %}
+{% set member = bag('meetings.meetings')|selectattr('id', 'equalto', 'member')|first %}
+{% set club_rpt = bag('repeaters.repeaters')|selectattr('club')|first %}
+{% set pn = bag('nets.protocol_net') %}
+
+{% block head %}
+<script type="application/ld+json">
+{{ {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": site.name,
+  "alternateName": site.short_name,
+  "url": site.og_url,
+  "logo": site.og_image,
+  "address": {"@type": "PostalAddress", "addressLocality": "Bellevue", "addressRegion": "NE", "addressCountry": "US"},
+  "sameAs": [site.groups_io.url]
+}|tojson }}
+</script>
+{% endblock %}
+
+{% block body %}
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">{{ site.location }} · ARRL-affiliated club</p>
+      <h1>{{ this.title }}</h1>
+      <p class="lede">{{ this.summary }}</p>
+      <div class="actions">
+        <a class="btn btn-accent" href="{{ href('get-licensed/') }}">New to ham radio? Start here</a>
+        <a class="btn btn-ghost" href="{{ href('calendar/') }}">See the calendar</a>
+      </div>
+    </div>
+    <img class="hero-logo" src="{{ '/images/barc_logo.gif'|url }}" alt="BARC logo" width="200" height="186">
+  </div>
+</section>
+
+<section class="wrap glance" aria-label="At a glance">
+  <a class="tile" href="{{ href('contact/#meetings') }}">
+    <span class="tile-label">Next member meeting</span>
+    <strong>{{ next_meeting(member) }}</strong>
+    <span>{{ member.time }}<br>{{ member.venue }}, {{ member.address }}</span>
+  </a>
+  <a class="tile" href="{{ href('repeaters-nets/') }}">
+    <span class="tile-label">Club repeater</span>
+    <strong>{{ club_rpt.frequency_mhz }} MHz</strong>
+    <span>{{ club_rpt.call }} · {{ club_rpt.offset }} offset · PL {{ club_rpt.pl_tone_hz }} Hz</span>
+  </a>
+  <a class="tile" href="{{ href('repeaters-nets/#schedule') }}">
+    <span class="tile-label">Weekly net</span>
+    <strong>{{ pn.day }}s, 8:00 p.m.</strong>
+    <span>The BARC Protocol Net. Check in and hear what's happening locally.</span>
+  </a>
+</section>
+
+<div class="wrap section two-col">
+  <section>
+    <h2>Upcoming events</h2>
+    {{ event_list(days=45, recurring=false, limit=6, empty='No special events in the next few weeks. Check the full calendar for nets and meetings.') }}
+    <p><a href="{{ href('calendar/') }}">Full calendar →</a></p>
+  </section>
+  <section>
+    <h2>Welcome</h2>
+    <div class="prose">{{ this.welcome }}</div>
+    <div class="promos">
+    {% for b in bag('promos.blocks') if b.page == 'home' %}{{ promo(b) }}{% endfor %}
+    </div>
+  </section>
+</div>
+
+<section class="band">
+  <div class="wrap section">
+    <h2>Announcements</h2>
+    <div class="grid">
+    {% for card in bag('news.cards') %}{{ announcement(card, full=false) }}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="wrap section cta-band">
+  <div>
+    <h2>Join the club</h2>
+    <p>Field Day, classes, monthly meetings, public service and a great group of hams. New licensees may receive their first year free.</p>
+  </div>
+  <a class="btn btn-accent" href="{{ href('membership/') }}">Become a member</a>
+</section>
+{% endblock %}

@@ -1,0 +1,30 @@
+{% extends "layout.html" %}
+{% from "macros.html" import href, page_header %}
+{% set site = bag('site') %}
+{% set member = bag('meetings.meetings')|selectattr('id', 'equalto', 'member')|first %}
+{% block body %}
+{{ page_header(this) }}
+<div class="wrap section two-col wide-left">
+  <section class="prose">{{ this.body }}</section>
+  <aside>
+    <div class="card">
+      <h3>How to join</h3>
+      <ol class="steps compact">
+        <li><a href="{{ href('docs/barc_membership.pdf') }}">Download the membership registration form</a> <span class="tag">PDF</span></li>
+        <li>Bring it to a member meeting: {{ member.schedule|lower }}, {{ member.time }}, {{ member.venue }}.</li>
+        <li><a href="{{ site.groups_io.join_url }}">Request access to the Groups.IO reflector</a> for club email, calendar and files.</li>
+      </ol>
+      <p><a class="btn btn-accent" href="{{ href('docs/barc_membership.pdf') }}">Membership form</a></p>
+    </div>
+  </aside>
+</div>
+{% set sponsors = bag('sponsors') %}
+{% if sponsors.show %}
+<section class="band">
+  <div class="wrap section">
+    <h2>{{ sponsors.title }}</h2>
+    <div class="sponsors">{% for s in sponsors.sponsors %}<a href="{{ s.url }}"><img src="{{ href(s.logo) }}" alt="{{ s.name }}" loading="lazy"></a>{% endfor %}</div>
+  </div>
+</section>
+{% endif %}
+{% endblock %}

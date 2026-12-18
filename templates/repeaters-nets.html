@@ -1,0 +1,52 @@
+{% extends "layout.html" %}
+{% from "macros.html" import href, page_header, promo %}
+{% set nets = bag('nets') %}
+{% block body %}
+{{ page_header(this) }}
+<div class="wrap section">
+  <h2>Repeaters &amp; frequencies</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Name</th><th>Call</th><th>Frequency (MHz)</th><th>Offset</th><th>PL tone (Hz)</th><th>Mode</th><th>Notes</th></tr></thead>
+    <tbody>
+    {% for r in bag('repeaters.repeaters') %}
+      <tr{% if r.club %} class="hl"{% endif %}><td>{{ r.name }}</td><td>{{ r.call }}</td><td class="num">{{ r.frequency_mhz }}</td><td>{{ r.offset }}</td><td class="num">{{ r.pl_tone_hz }}</td><td>{{ r.mode }}</td><td>{{ r.note }}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+</div>
+
+<section class="band">
+  <div class="wrap section">
+    <h2 id="schedule">Weekly nets</h2>
+    <div class="prose">{{ this.body }}</div>
+    <div class="callout">
+      <h3>{{ nets.protocol_net.name }}</h3>
+      <p>The Bellevue Amateur Radio Club official weekly net, {{ nets.protocol_net.day }}s at {{ nets.protocol_net.time }}. {{ nets.protocol_net.description }}</p>
+      <p><a href="{{ nets.protocol_net.url }}">Protocol Net official web page →</a></p>
+    </div>
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>Day</th><th>Time (Central)</th><th>Net</th><th>Where</th><th>Notes</th></tr></thead>
+      <tbody>
+      {% for n in nets.schedule %}
+        <tr{% if n.club %} class="hl"{% endif %}><td>{{ n.day }}</td><td>{{ n.time }}</td>
+          <td>{% if n.url %}<a href="{{ n.url }}">{{ n.name }}</a>{% else %}{{ n.name }}{% endif %}</td>
+          <td>{{ n.where }}</td><td>{{ n.note }}</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    </div>
+    <p class="muted">Highlighted rows are BARC nets. Schedule taken from the club's Groups.IO calendar.</p>
+    <p><a href="{{ nets.intro_link.url }}">{{ nets.intro_link.title }} →</a></p>
+  </div>
+</section>
+
+<div class="wrap section">
+  <h2>More nets &amp; swap nets</h2>
+  <div class="promos promos-row">
+  {% for b in bag('promos.blocks') if b.page == 'repeaters-nets' %}{{ promo(b) }}{% endfor %}
+  </div>
+</div>
+{% endblock %}

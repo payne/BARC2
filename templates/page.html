@@ -1,0 +1,6 @@
+{% extends "layout.html" %}
+{% from "macros.html" import page_header %}
+{% block body %}
+{{ page_header(this) }}
+<div class="wrap section prose">{{ this.body }}</div>
+{% endblock %}

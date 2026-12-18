@@ -1,0 +1,774 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Groups.io Inc//Groups.io Calendar//EN
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+LAST-MODIFIED:20260306T231828Z
+TZURL:https://www.tzurl.org/zoneinfo-outlook/America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:DAYLIGHT
+TZNAME:CDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZNAME:CST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+X-GIOIDS:Repeat:4592
+UID:Wmkl.1580078324680620913.gX7M@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=main@BellevueARC.groups.io Group;SENT-BY="mailto:main@Bellev
+ ueARC.groups.io":mailto:main@BellevueARC.groups.io
+DTSTART;TZID=America/Chicago:20180218T200000
+DTEND;TZID=America/Chicago:20180218T210000
+RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=WE
+SUMMARY:[BellevueARC] KN0BSA Net on BARC 147.390
+URL:https://BellevueARC.groups.io/g/main/viewevent?repeatid=4592
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?repeatid=4592
+SEQUENCE:5995
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Repeat:4593
+UID:Zx3w.1580078231691755362.Qm3T@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=main@BellevueARC.groups.io Group;SENT-BY="mailto:main@Bellev
+ ueARC.groups.io":mailto:main@BellevueARC.groups.io
+DTSTART;TZID=America/Chicago:20180221T200000
+DTEND;TZID=America/Chicago:20180221T210000
+RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=MO
+SUMMARY:[BellevueARC] BARC Club NET on 147.39
+URL:https://BellevueARC.groups.io/g/main/viewevent?repeatid=4593
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?repeatid=4593
+SEQUENCE:5995
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Repeat:37511
+UID:bhBE.1621996150213853366.QKMq@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=main@BellevueARC.groups.io Group;SENT-BY="mailto:main@Bellev
+ ueARC.groups.io":mailto:main@BellevueARC.groups.io
+DTSTART;TZID=America/Chicago:20210531T063000
+DTEND;TZID=America/Chicago:20210531T070000
+RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=MO
+SUMMARY:[BellevueARC] Weekly Bible Study Net on 147.39
+URL:https://BellevueARC.groups.io/g/main/viewevent?repeatid=37511
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?repeatid=37511
+SEQUENCE:4531
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Repeat:37510
+UID:JFQx.1621995655242965263.foso@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=main@BellevueARC.groups.io Group;SENT-BY="mailto:main@Bellev
+ ueARC.groups.io":mailto:main@BellevueARC.groups.io
+DTSTART;TZID=America/Chicago:20210601T200000
+DTEND;TZID=America/Chicago:20210601T210000
+RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=TU
+SUMMARY:[BellevueARC] BARC Tech Net on 147.39
+DESCRIPTION:Information on topic and platform will be sent prior to the N
+ et. Thank you all!!!!
+LOCATION:W0WYV 147.39 Repeater and Virtual
+URL:https://BellevueARC.groups.io/g/main/viewevent?repeatid=37510
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?repeatid=37510
+SEQUENCE:4535
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Repeat:56611
+UID:oS22.1706574534785540483.BGzN@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=Dudley Allen;SENT-BY="mailto:volksmarcher58@gmail.com":mailt
+ o:volksmarcher58@gmail.com
+DTSTART;TZID=America/Chicago:20240201T210000
+DTEND;TZID=America/Chicago:20240201T220000
+RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=TH
+SUMMARY:[BellevueARC] Nebraska DSTAR Net
+DESCRIPTION:This is the Nebraska DSTAR net.  Even if you don't have a DS
+ TAR radio you can still participate using the PEANUT App.
+LOCATION:DSTAR Reflector 002C
+URL:https://BellevueARC.groups.io/g/main/viewevent?repeatid=56611
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?repeatid=56611
+SEQUENCE:3108
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Repeat:4591
+UID:eHWi.1580078231588376521.ttiU@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=main@BellevueARC.groups.io Group;SENT-BY="mailto:main@Bellev
+ ueARC.groups.io":mailto:main@BellevueARC.groups.io
+DTSTART;TZID=America/Chicago:20251120T193000
+DTEND;TZID=America/Chicago:20251120T213000
+RRULE:FREQ=MONTHLY;INTERVAL=1;BYDAY=3TH
+SUMMARY:[BellevueARC] BARC Regular Meeting
+DESCRIPTION:Monthly BARC membership meetings (except December) take place
+  at the Bellevue Masonic Lodge dining hall (20th & Franklin) in Bellevue\
+ , NE.\n\nThe doors will open at 7pm and the meeting will begin at 7:30pm
+LOCATION:Masonic Lodge Dining Hall (20th & Franklin) in Bellevue\, NE
+URL:https://BellevueARC.groups.io/g/main/viewevent?repeatid=4591
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?repeatid=4591
+SEQUENCE:6092
+EXDATE:20251219T013000Z
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Repeat:71586
+UID:oURc.1764814135147362545.h5vY@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=Dennis Mitchell (KC0YKN);SENT-BY="mailto:kc0ykn@cox.net":mai
+ lto:kc0ykn@cox.net
+DTSTART;TZID=America/Chicago:20251204T200000
+DTEND;TZID=America/Chicago:20251204T210000
+RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=TH
+SUMMARY:[BellevueARC] Nebraska DMR Net on Talk Group 3131 every Thursday 
+ at 8:00pm
+DESCRIPTION:Nebraska DMR Net on Talk Group 3131 every Thursday at 8:00pm\
+ nPosted at the request of George Bellairs (KB0ZZT)
+URL:https://BellevueARC.groups.io/g/main/viewevent?repeatid=71586
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?repeatid=71586
+SEQUENCE:998
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Repeat:75939
+UID:jQ3S.1782993651338565725.e3do@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=Matt N3PAY;SENT-BY="mailto:Matt.N3PAY@gmail.com":mailto:Matt
+ .N3PAY@gmail.com
+DTSTART;TZID=America/Chicago:20260703T210000
+DTEND;TZID=America/Chicago:20260703T220000
+RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=FR
+SUMMARY:[BellevueARC] Friday 9 PM on W0JJK Technical RagChew NET
+DESCRIPTION:https://235.moreradio.club/ has current information about thi
+ s 9 PM on Fridays NET.   Please join us!  -- Matt N3PAY
+LOCATION:W0JJK 145.235 (-) MHz\, PL 131.8 CTCSS Tone: 131.8 Hz
+URL:https://BellevueARC.groups.io/g/main/viewevent?repeatid=75939
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?repeatid=75939
+SEQUENCE:4
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Event:2673666 
+UID:Ou00.1741631146067661442.CBvb@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=main@BellevueARC.groups.io Group;SENT-BY="mailto:Jim Westcot
+ t":mailto:Jim Westcott
+DTSTART:20250816T150000Z
+DTEND:20250816T170000Z
+SUMMARY:[BellevueARC] Arrows to Aerospace Parade
+URL:https://BellevueARC.groups.io/g/main/viewevent?eventid=2673666
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?eventid=2673666
+SEQUENCE:2
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Event:2856492 
+UID:TYEn.1757362417087567952.j2Kv@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=Dennis Mitchell;SENT-BY="mailto:Kc0ykn@aarl.com":mailto:Kc0y
+ kn@aarl.com
+DTSTART:20251004T190000Z
+DTEND:20251005T010000Z
+SUMMARY:[BellevueARC] Tech Licensing Class
+URL:https://BellevueARC.groups.io/g/main/viewevent?eventid=2856492
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?eventid=2856492
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Event:2856493 
+UID:Tgci.1757362687440563085.T9E6@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=Dennis Mitchell;SENT-BY="mailto:KC0Ykn@arrl.com":mailto:KC0Y
+ kn@arrl.com
+DTSTART:20251025T130000Z
+DTEND:20251025T190000Z
+SUMMARY:[BellevueARC] Tech Licensing Class
+URL:https://BellevueARC.groups.io/g/main/viewevent?eventid=2856493
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?eventid=2856493
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Event:2856515 
+UID:8iAY.1757362867691115580.PKog@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=Joe Councill;SENT-BY="mailto:Jcouncill586@gmail.com":mailto:
+ Jcouncill586@gmail.com
+DTSTART:20251108T125000Z
+DTEND:20251108T180000Z
+SUMMARY:[BellevueARC] Veterans Day Parade
+URL:https://BellevueARC.groups.io/g/main/viewevent?eventid=2856515
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?eventid=2856515
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Event:2856516 
+UID:M1xc.1757362989517202961.xmi9@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=Joe Councill;SENT-BY="mailto:Jcouncill586@gmail.com":mailto:
+ Jcouncill586@gmail.com
+DTSTART:20251108T190000Z
+DTEND:20251108T210000Z
+SUMMARY:[BellevueARC] ** VE Exam CANCELED **
+DESCRIPTION:I regret to report our previously scheduled November 8th VE t
+ est session has been canceled.  Bellevue ARC does not have current plans
+  to offer any further test sessions due to procedural changes at ARRL.\n\
+ nDennis Mitchell - KC0YKN\n402-690-2587
+URL:https://BellevueARC.groups.io/g/main/viewevent?eventid=2856516
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?eventid=2856516
+SEQUENCE:2
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Event:2915922 
+UID:jHQt.1762280334121852171.toQo@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=Dennis Mitchell (KC0YKN);SENT-BY="mailto:kc0ykn@cox.net":mai
+ lto:kc0ykn@cox.net
+DTSTART:20251205T000000Z
+DTEND:20251205T030000Z
+SUMMARY:[BellevueARC] BARC Annual Meeting and Dinner
+DESCRIPTION:Mark your calendar!  The 2025 BARC annual meeting and Christ
+ mas party will be at Moran's Grill ( 3909 Twin Creek Drive Suite 105\, Be
+ llevue \; https://moransbarandgrill.com/ ) . This is the old Lansky's loc
+ ation. We will meet on Thursday\, December 4th @ 6pm to enjoy dinner from
+  the menu and elect officers for 2026.\n\nDennis Mitchell - KC0YKN\n402-6
+ 90-2587
+LOCATION:Moran's Grill - 3909 Twin Creek Drive
+URL:https://BellevueARC.groups.io/g/main/viewevent?eventid=2915922
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?eventid=2915922
+SEQUENCE:4
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Event:2923967 
+UID:nPqQ.1762968199088110958.RwwA@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=Dudley Allen;SENT-BY="mailto:volksmarcher58@gmail.com":mailt
+ o:volksmarcher58@gmail.com
+DTSTART:20260103T175900Z
+DTEND:20260104T000000Z
+SUMMARY:[BellevueARC] Kids Day on the Air
+DESCRIPTION:This event is the annual January Kids Day on the Air.  It wi
+ ll be hosted at the Thanksgiving Lutheran Church basement room near the b
+ ack door currently used for church access due to construction.  The time
+  is noon until 6pm.  Kids of all ages can stop by for a little while or 
+ the whole afternoon.
+LOCATION:Thanksgiving Lutheran Church
+URL:https://BellevueARC.groups.io/g/main/viewevent?eventid=2923967
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?eventid=2923967
+SEQUENCE:4
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Event:2923972 
+UID:6omA.1762968386118075070.THH2@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=Dudley Allen;SENT-BY="mailto:volksmarcher58@gmail.com":mailt
+ o:volksmarcher58@gmail.com
+DTSTART:20260104T210000Z
+DTEND:20260104T223000Z
+SUMMARY:[BellevueARC] Thanksgiving Lutheran Church Radio Activity Life Gr
+ oup
+DESCRIPTION:This is the Radio Activity Life Group that meets the first an
+ d third Sunday of each month from 1500-1630.  Come participate and learn
+  about the blessing of radio frequency created by God for our use.
+LOCATION:Thanksgiving Lutheran Church\, downstairs activity room
+URL:https://BellevueARC.groups.io/g/main/viewevent?eventid=2923972
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?eventid=2923972
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Event:2931992 
+UID:9oWu.1763608986853422581.nfnw@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=Dennis Mitchell (KC0YKN);SENT-BY="mailto:kc0ykn@cox.net":mai
+ lto:kc0ykn@cox.net
+DTSTART:20260110
+DTEND:20260111
+SUMMARY:[BellevueARC] BARC Technician License Class (session 1 of 3)
+DESCRIPTION:Bellevue Amateur Radio Club\nIs hosting a free entry level am
+ ateur radio (Ham Radio) license class over three Saturdays in January.\nJ
+ anuary 10th\, 17th & 24th from  8:00am to 4:00pm each day.\nLocation:  
+ CHI Health Midlands Hospital\n11111 S. 84th St. - Papillion\, NE\nEmail: 
+ “education@bellevuearc.org” for more information and to register.\n(N
+ OTE: Class seating is limited. Advance registration is required.)\nWWW.BE
+ LLEVUEARC.ORG
+LOCATION:Midlands Hospital
+URL:https://BellevueARC.groups.io/g/main/viewevent?eventid=2931992
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?eventid=2931992
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Event:2931993 
+UID:k0Pp.1763609066658060195.2oHq@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=Dennis Mitchell (KC0YKN);SENT-BY="mailto:kc0ykn@cox.net":mai
+ lto:kc0ykn@cox.net
+DTSTART:20260117
+DTEND:20260118
+SUMMARY:[BellevueARC] BARC Technician License Class (session 2 of 3)
+DESCRIPTION:Bellevue Amateur Radio Club\nIs hosting a free entry level am
+ ateur radio (Ham Radio) license class over three Saturdays in January.\nJ
+ anuary 10th\, 17th & 24th from  8:00am to 4:00pm each day.\nLocation:  
+ CHI Health Midlands Hospital\n11111 S. 84th St. - Papillion\, NE\nEmail: 
+ “education@bellevuearc.org” for more information and to register.\n(N
+ OTE: Class seating is limited. Advance registration is required.)\nWWW.BE
+ LLEVUEARC.ORG
+LOCATION:Midlands Hospital
+URL:https://BellevueARC.groups.io/g/main/viewevent?eventid=2931993
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?eventid=2931993
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Event:3013827 
+UID:NHEp.1768826675886062998.sHIq@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=Dudley Allen;SENT-BY="mailto:volksmarcher58@gmail.com":mailt
+ o:volksmarcher58@gmail.com
+DTSTART:20260124
+DTEND:20260126
+SUMMARY:[BellevueARC] Winter Field Day
+DESCRIPTION:This is the annual Winter Field which is similar to the June 
+ Field Day but much colder.  Time to freeze your keys and maybe relocate 
+ to a cabin or ice fishing hut.
+LOCATION:Outside or away from home power
+URL:https://BellevueARC.groups.io/g/main/viewevent?eventid=3013827
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?eventid=3013827
+SEQUENCE:2
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Event:2931994 
+UID:J3PI.1763609121186250819.omXV@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=Dennis Mitchell (KC0YKN);SENT-BY="mailto:kc0ykn@cox.net":mai
+ lto:kc0ykn@cox.net
+DTSTART:20260124
+DTEND:20260125
+SUMMARY:[BellevueARC] BARC Technician License Class (session 3 of 3)
+DESCRIPTION:Bellevue Amateur Radio Club\nIs hosting a free entry level am
+ ateur radio (Ham Radio) license class over three Saturdays in January.\nJ
+ anuary 10th\, 17th & 24th from  8:00am to 4:00pm each day.\nLocation:  
+ CHI Health Midlands Hospital\n11111 S. 84th St. - Papillion\, NE\nEmail: 
+ “education@bellevuearc.org” for more information and to register.\n(N
+ OTE: Class seating is limited. Advance registration is required.)\nWWW.BE
+ LLEVUEARC.ORG
+LOCATION:Midlands Hospital
+URL:https://BellevueARC.groups.io/g/main/viewevent?eventid=2931994
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?eventid=2931994
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Event:3032409 
+UID:cd0W.1770315080143124120.Jkh6@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=Dudley Allen;SENT-BY="mailto:volksmarcher58@gmail.com":mailt
+ o:volksmarcher58@gmail.com
+DTSTART:20260205T180000Z
+DTEND:20260205T190000Z
+SUMMARY:[BellevueARC] Publish Field Day information and invitation to the
+  public
+URL:https://BellevueARC.groups.io/g/main/viewevent?eventid=3032409
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?eventid=3032409
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Event:3013829 
+UID:izWv.1768827944393279327.31Wc@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=Dudley Allen;SENT-BY="mailto:volksmarcher58@gmail.com":mailt
+ o:volksmarcher58@gmail.com
+DTSTART:20260314
+DTEND:20260315
+SUMMARY:[BellevueARC] Pi Day\, Radio Demo
+DESCRIPTION:BARC will set up a Ham Radio demonstration in the lobby of th
+ e Papillion Mathnasium in effort to illustrate "Applied Math" for the stu
+ dents and parents.  Every antenna is a math equation made in metal.  It
+  should be easy for us to supplement the math tutoring with some hands-on
+  demonstration.  We will operate both HF and VHF.  Therefore we need op
+ erators on the local repeaters to chat with kids as the opportunity prese
+ nts.\nThis opportunity is a spin-off from attending a showing of the docu
+ mentary film "Counted Out" which illustrates how large the US math litera
+ cy gap is with other nations.  The US has poor math literacy compared to
+  MANY other countries.  We can help change that!!
+LOCATION:Papillion Mathnasium
+URL:https://BellevueARC.groups.io/g/main/viewevent?eventid=3013829
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?eventid=3013829
+SEQUENCE:2
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Event:3036298 
+UID:h3tU.1770688170972718014.MSYs@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=Dudley Allen;SENT-BY="mailto:volksmarcher58@gmail.com":mailt
+ o:volksmarcher58@gmail.com
+DTSTART:20260328
+DTEND:20260329
+SUMMARY:[BellevueARC] Gifford Farm Spring Celebration: Amateur Radio boot
+ h
+DESCRIPTION:This is an annual event held by Gifford Farm to kick off thei
+ r spring programs that lead into the summer.  I have arranged for BARC t
+ o participate in this event and put visitors on the air.  I have asked f
+ or a sheltered area with access to open area for antenna.
+LOCATION:Gifford Farm
+URL:https://BellevueARC.groups.io/g/main/viewevent?eventid=3036298
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?eventid=3036298
+SEQUENCE:3
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Event:3013828 
+UID:gWpU.1768827135043214102.YsQd@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=Dudley Allen;SENT-BY="mailto:volksmarcher58@gmail.com":mailt
+ o:volksmarcher58@gmail.com
+DTSTART:20260411
+DTEND:20260412
+SUMMARY:[BellevueARC] Bellevue ARC Spring Clean-up
+DESCRIPTION:Time to trade\, barter\, swap\, or simply have an in-person R
+ agchew.  This event will start at 0800 and end at 1300.  Set up with st
+ art at 0600.  Breakout sessions will be scheduled concurrently with pote
+ ntial for follow-on after the event.
+LOCATION:Reed Community Center
+URL:https://BellevueARC.groups.io/g/main/viewevent?eventid=3013828
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?eventid=3013828
+SEQUENCE:2
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Event:3078205 
+UID:BZeJ.1772489075423122740.fjm8@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=Wayne\, KE0DZD;SENT-BY="mailto:pubsvc@bellevuearc.org":mailt
+ o:pubsvc@bellevuearc.org
+DTSTART:20260425T123000Z
+DTEND:20260425T173000Z
+SUMMARY:[BellevueARC] MS Walk Nebraska
+DESCRIPTION:The Multiple Sclerosis Society has asked for ham radio suppor
+ t at this year's Walk Nebraska event. The Walk will be at the same locati
+ on as last year:\nHeartland Of America Park at the Riverfront\nFarnam St.
+  and S 8th St.\nhttps://events. nationalmssociety.org/2706 ( https://even
+ ts.nationalmssociety.org/2706 )\n\nThe event is on Saturday 25 April\, wi
+ th the walker events starting at 0900hrs. Our showtime will be between 07
+ 30 and 0800hrs.\n\nWe want to provide 6 or more volunteers for the event.
+  Duties are light and basic - provide safety eyes and comm coverage along
+  the route for MS staff. We'll work in pairs traveling along the walkway.
+ \n\nThis will be a handheld radio operation\, with a mobile base station 
+ on location. The exact frequencies and net details will be posted in a la
+ ter email.\n\nThe event provides water\, coffee\, snacks etc. This is an 
+ easy and fun public service activity. What could be better than leisurely
+  walks along the river on a sunny spring morning?\n\nTo volunteer\, pleas
+ e send an email to pubsvc@bellevuearc.org\nPlease do not "reply-all to th
+ is email - I really need your "yes I can!" note sent to pubsvc@bellevuear
+ c.org
+LOCATION:Heartland of America Park at the Riverfront\, Farnam St and S. 8
+ th St
+URL:https://BellevueARC.groups.io/g/main/viewevent?eventid=3078205
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?eventid=3078205
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Event:3013830 
+UID:6EHs.1768828196893727643.Ou3A@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=Dudley Allen;SENT-BY="mailto:volksmarcher58@gmail.com":mailt
+ o:volksmarcher58@gmail.com
+DTSTART:20260620
+DTEND:20260621
+SUMMARY:[BellevueARC] Kids Day on the Air
+DESCRIPTION:This is a prime opportunity for us to do a POTA from local pa
+ rks and invite the public.  Advance advertisement is beneficial for succ
+ ess.
+LOCATION:Your Shack or a public picnic table
+URL:https://BellevueARC.groups.io/g/main/viewevent?eventid=3013830
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?eventid=3013830
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Event:3013832 
+UID:z0Mg.1768829743941167934.fLRM@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=Dudley Allen;SENT-BY="mailto:volksmarcher58@gmail.com":mailt
+ o:volksmarcher58@gmail.com
+DTSTART:20260627
+DTEND:20260629
+SUMMARY:[BellevueARC] Field Day
+DESCRIPTION:Field Day at Washington Park conflicts with the Farmers Marke
+ t.  Most of our set-up must happen after the Farmers Market closes.  Ho
+ wever\, this year I am working with the Farmers Market coordinators to ge
+ t us a couple table in the two pavilions for public outreach.  We must s
+ hare space with others but this will be an ideal time to do some public f
+ acing outreach.  I suggest we offer free "Radiograms" to visitors and ex
+ plain the Radiogram will be delivered by alternative means other than Cel
+ lphone or Internet.  (The exception is the final mile wherein any form o
+ f delivery is acceptable: RF\, phone\, mail\, runner)  After the Farmers
+  Market clears out of the space we can erect the big guns.
+LOCATION:Bellevue\, Washington Park
+URL:https://BellevueARC.groups.io/g/main/viewevent?eventid=3013832
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?eventid=3013832
+SEQUENCE:3
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Event:3146865 
+UID:4Jqa.1778692442891953252.vZOu@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=Rich Mehaffey\, 230 W. 11th St\, North Bend NE 68649;SENT-BY
+ ="mailto:4randjme@futuretk.com":mailto:4randjme@futuretk.com
+DTSTART:20260711T130000Z
+DTEND:20260711T173000Z
+SUMMARY:[BellevueARC] Pioneer Amateur Radio Club's 28th Annual Flea Marke
+ t
+DESCRIPTION:Admission is $5 at the door\nFood:  PARC Your Wagon Cafe\, F
+ ree coffee and tea all morning\n\nVE Testing at 1030 at the North Bend Pu
+ blic Library\n\nTalk in on 146.67/07\n\n07/11/2026 - 28th Annual Pioneer 
+ Amateur Radio Club Flea Market\nLocation: North Bend\, NE\nType: ARRL Ham
+ fest\nSponsor: Pioneer Amateur Radio Club\nWebsite: http://k0sw.org ( htt
+ p://k0sw.org/ )\nLearn More: https://www.arrl.org/hamfests/ 28th-annual-p
+ ioneer-amateur- radio-club-flea-market ( https://www.arrl.org/hamfests/28
+ th-annual-pioneer-amateur-radio-club-flea-market )
+LOCATION:North Bend City Auditorium\, 741 North Main Street\, North Bend\
+ , NE
+URL:https://BellevueARC.groups.io/g/main/viewevent?eventid=3146865
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?eventid=3146865
+SEQUENCE:3
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Event:3160679 
+UID:LgHk.1780005988361155926.pRKl@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=main@BellevueARC.groups.io Group;SENT-BY="mailto:main@Bellev
+ ueARC.groups.io":mailto:main@BellevueARC.groups.io
+DTSTART:20260718
+DTEND:20260719
+SUMMARY:[BellevueARC] Southwest Iowa AMateur Radio Association Ham Fest
+DESCRIPTION:07/18/2026 - Southwest Iowa Amateur Radio Association Ham Fes
+ t\nLocation: Prescott\, IA\nType: ARRL Hamfest\nSponsor: Southwest Iowa A
+ mateur Radio Association\nWebsite: https://www.facebook.com/ groups/32708
+ 5807349791 ( https://www.facebook.com/groups/327085807349791 )\nLearn Mor
+ e: https://www.arrl.org/hamfests/ southwest-iowa-amateur-radio- associati
+ on-ham-fest-4 ( https://www.arrl.org/hamfests/southwest-iowa-amateur-radi
+ o-association-ham-fest-4 )
+LOCATION:Prescott\, IA
+URL:https://BellevueARC.groups.io/g/main/viewevent?eventid=3160679
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?eventid=3160679
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Event:3146868 
+UID:H76B.1778693015568786284.bRqk@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=Central Nebraska Amateur Radio Club;SENT-BY="mailto:main@Bel
+ levueARC.groups.io":mailto:main@BellevueARC.groups.io
+DTSTART:20260726
+DTEND:20260727
+SUMMARY:[BellevueARC] Bader Park Steak Fry
+DESCRIPTION:WWW.BADERPARK.ORG ( https://bellevuearc.groups.io/g/main/WWW.
+ BADERPARK.ORG )\n\nFacebook:  Central Nebraska Amateur Radio Club
+LOCATION:Bader Memorial Park\, Chapman\, NE\, 10 miles NE of Grand Island
+URL:https://BellevueARC.groups.io/g/main/viewevent?eventid=3146868
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?eventid=3146868
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Event:3038926 
+UID:jm22.1770862237964483770.MtEb@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=Wayne Jorns KE6DZD;SENT-BY="mailto:pubsvc@bellevuearc.org":m
+ ailto:pubsvc@bellevuearc.org
+DTSTART:20260815T113000Z
+DTEND:20260815T170000Z
+SUMMARY:[BellevueARC] Bellevue Kiwanis Arrows to Aerospace Parade
+DESCRIPTION:Meet at 06:50hrs at the Bellevue Volunteer Firefighters Hall 
+ on Franklin\, 2 blocks south of the Lodge 2108 Franklin St\, Bellevue\, N
+ E 68005.\n\nWe will be released by noon. Expect Nebraska weather\, check 
+ the weather right up to the parade start. If you have a favorite corner (
+ or wish to avoid a specific corner)\, include that with your information.
+ \n\nSend your "Sure\, I'll help!" email to Wayne KE6DZD at pubsvc@bellevu
+ earc.org\n\nThis is a fun and easy public service event. We man the inter
+ sections along the parade route on Mission to ensure traffic does not cro
+ ss our barriers or “mingle” with the parade viewers. We are the safet
+ y patrol for the viewing public\, reporting medical or other emergencies 
+ to law enforcement. And we keep the public from obstructing intersections
+ \, and parade participants from throwing candy out of moving vehicles.\n\
+ nThe Police have asked for coverage on each corner along Mission Ave from
+  Calhoun to Franklin\, and  along Franklin from Mission to 19th Street (
+ at the Park). The parade ends at Washington Park\, across from our meetin
+ g facility. Some intersections require 2 volunteers due to traffic and lo
+ cations. I will make the assignments in advance\, and pass out a route ma
+ p with the names & call signs during the brief.\n\nAfter the briefing\, w
+ e will move to our positions. BPD will close Mission Ave before the 08:00
+  fun runs. The parade will officially start at 10:00hrs\, and should be f
+ inished by 12:00hrs. We will remain on our assigned corners until release
+ d by the BPD. The release occurs after the Bellevue Fire Dept. retrieves 
+ the giant US Flag and moves the ladder trucks off Mission.\n\nBe sure you
+ r HT is programmed for 145.45Mhz (-) K0BOY with PL 131.8hz\; 147.39 (plus
+ ) 131.8Hz\; and 146.46 (simplex) before Saturday morning. K0BOY repeater 
+ will be the primary for the event. Please bring at least 2 sets of charge
+ d batteries (because good batteries always fail during a net). A good hea
+ dset or speaker mic will make the net easier to hear over the noise. Be s
+ ure you test and verify your HT before parade day.\n\nIf you do not have 
+ a handheld\, we will have spare radios available at the briefing.\n\nYou 
+ must wear a safety vest during the event. The club has quite a fashionabl
+ e collection of spare vests for those who need one. Feel free to wear you
+ r BARC polo or t-shirt\, jacket\, since we are performing this public ser
+ vice as the Bellevue ARC. Club paraphernalia is not required. If you are 
+ a member of another amateur radio organization and participating with us\
+ , feel free to wear your club colors.\n\nA personal support kit with wate
+ r\, coffee\, snacks\, folding chair\, and other comfort items is recommen
+ ded. We'll be out there for 4 to 5 hours. A few minutes off your feet wil
+ l be very refreshing. Expect hot summer weather.
+LOCATION:Mission Ave. Bellevue\, NE
+URL:https://BellevueARC.groups.io/g/main/viewevent?eventid=3038926
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?eventid=3038926
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Event:3146867 
+UID:8GXw.1778692776755216033.Hn4x@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=AKSARBEN;SENT-BY="mailto:main@BellevueARC.groups.io":mailto:
+ main@BellevueARC.groups.io
+DTSTART:20260912T140000Z
+DTEND:20260912T190000Z
+SUMMARY:[BellevueARC] AK-SAR-Ben ARC Flea-Esta
+DESCRIPTION:Entry fee $5 at the door\, Tables $10 if prepaid\, $12 day of
+  event\n\nBreakfast/lunch/coffee/door prizes and Fellowship
+LOCATION:Metro Community College\, South Omaha Campus\, CAM Building Room
+  120
+URL:https://BellevueARC.groups.io/g/main/viewevent?eventid=3146867
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?eventid=3146867
+SEQUENCE:2
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Event:3160680 
+UID:oobu.1780006150760242301.efyW@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=Bret Kuhns;SENT-BY="mailto:main@BellevueARC.groups.io":mailt
+ o:main@BellevueARC.groups.io
+DTSTART:20261009
+DTEND:20261011
+SUMMARY:[BellevueARC] SPARK-CON
+DESCRIPTION:10/09/2026 - 10/10/2026\nSPARK-CON 2026\, ARRL Midwest Divisi
+ on Convention\nLocation: Sedalia\, MO\nType: ARRL Convention\nSponsor: Se
+ dalia Pettis Amateur Radio Klub\nWebsite: https://spark-con.org/index. ht
+ m ( https://spark-con.org/index.htm )\nLearn More: https://www.arrl.org/h
+ amfests/ spark-con-2026-arrl-midwest- division-convention ( https://www.a
+ rrl.org/hamfests/spark-con-2026-arrl-midwest-division-convention )
+LOCATION:Sedalia\, MO\, State Fairground
+URL:https://BellevueARC.groups.io/g/main/viewevent?eventid=3160680
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?eventid=3160680
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Event:3036299 
+UID:Drrn.1770688329455486468.GvKf@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=Dudley Allen;SENT-BY="mailto:volksmarcher58@gmail.com":mailt
+ o:volksmarcher58@gmail.com
+DTSTART:20261024T150000Z
+DTEND:20261024T180000Z
+SUMMARY:[BellevueARC] Gifford Farm Trick or Treat event
+DESCRIPTION:This is an annual event for families and BARC is invited to p
+ articipate.
+LOCATION:Gifford Farm
+URL:https://BellevueARC.groups.io/g/main/viewevent?eventid=3036299
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?eventid=3036299
+SEQUENCE:2
+END:VEVENT
+BEGIN:VEVENT
+X-GIOIDS:Event:3038927 
+UID:0X6h.1770862786323691793.0izl@groups.io
+DTSTAMP:20260706T160615Z
+ORGANIZER;CN=Wayne Jorns KE6DZD;SENT-BY="mailto:pubsvc@bellevuearc.org":m
+ ailto:pubsvc@bellevuearc.org
+DTSTART:20261107T123000Z
+DTEND:20261107T133000Z
+SUMMARY:[BellevueARC] Bellevue Veteran's Day Parade
+DESCRIPTION:The Bellevue Veteran's Day Parade will be held Saturday 07 No
+ vember on Mission St in Olde Towne Bellevue. The Bellevue Police Dept. ha
+ s requested our aid to provide safety observers along the route. This is 
+ a fun and easy public service event. We man the intersections along the p
+ arade route on Mission to ensure traffic does not cross our barriers or 
+ “mingle” with the parade viewers. We are the safety patrol for the vi
+ ewing public\, reporting medical or other emergencies to law enforcement.
+  And we keep the public from obstructing intersections\, and parade parti
+ cipants from throwing candy out of moving vehicles.\n\nWe will meet at NL
+ T 0650CST at the Volunteer Firefighters Hall on 2108 Franklin St\, Bellev
+ ue\, NE 68005 for the pre-event briefing by the Bellevue PD. The briefing
+  begins at 07:00CST.\n\nThe Police have asked for coverage on each corner
+  along Mission Ave from Calhoun to Franklin\, and  along Franklin from M
+ ission to 19th Street (at the Park). The parade ends at Washington Park\,
+  across from our meeting facility. Some intersections require 2 volunteer
+ s due to traffic and locations. I will make the assignments in advance\, 
+ and pass out a route map with the names & call signs during the brief.\n\
+ nAfter the briefing\, we will move to our positions. BPD will close Missi
+ on Ave before the 08:00 fun runs. The parade will officially start at 10:
+ 00hrs\, and should be finished by 12:00hrs. We will remain on our assigne
+ d corners until released by the BPD. The release occurs after the Bellevu
+ e Fire Dept. retrieves the giant US Flag and moves the ladder trucks off 
+ Mission.\n\nBe sure your HT is programmed for 145.45Mhz (-) K0BOY with PL
+  131.8hz\; 147.39 (plus) 131.8Hz\; and 146.46 (simplex) before Saturday m
+ orning. K0BOY repeater will be the primary for the event. Please bring at
+  least 2 sets of charged batteries (because good batteries always fail du
+ ring a net). A good headset or speaker mic will make the net easier to he
+ ar over the noise. Be sure you test and verify your HT before parade day.
+ \n\nIf you do not have a handheld\, we will have spare radios available a
+ t the briefing.\n\nYou must wear a safety vest during the event. The club
+  has quite a fashionable collection of spare vests for those who need one
+ . Feel free to wear your BARC polo or t-shirt\, jacket\, since we are per
+ forming this public service as the Bellevue ARC. Club paraphernalia is no
+ t required. If you are a member of another amateur radio organization and
+  participating with us\, feel free to wear your club colors.\n\nA persona
+ l support kit with water\, coffee\, snacks\, folding chair\, and other co
+ mfort items is recommended. We'll be out there for 4 to 5 hours. A few mi
+ nutes off your feet will be very refreshing. Weather for past Veterans Da
+ y parades has ranged from 70s to snow & freezing rain (and one recent can
+ cellation for winter storms). I expect to have a better forecast closer t
+ o the event :-)\n\nTo sign up for the parade\, please send me an email wi
+ th your name & call sign. Let me know if you are new to parade duty and w
+ ish to be paired with an experienced ham.\nIf you have a favorite corner 
+ (or wish to avoid a specific corner)\, include that with your information
+ .\n\nSend your email to pubsvc@bellevuearc.org.\n\nContact me if you have
+  any questions.\n\nLooking forward to working the street corners with you
+ !
+LOCATION:Mission Ave. Bellevue\, NE
+URL:https://BellevueARC.groups.io/g/main/viewevent?eventid=3038927
+X-ADD-TO-CALENDAR-URL:https://BellevueARC.groups.io/g/main/ics/invite.ics
+ ?eventid=3038927
+SEQUENCE:4
+END:VEVENT
+END:VCALENDAR

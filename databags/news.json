@@ -1,0 +1,87 @@
+{
+  "_comment": "Announcement cards. 'pages' lists which pages show each card (the News page shows all).",
+  "rss_feed": {
+    "title": "Amateur Radio News",
+    "url": "https://www.google.com/alerts/feeds/14177136040180898241/4668224396367122707"
+  },
+  "cards": [
+    {
+      "title": "Tom Huber Memorial NTS Traffic Team",
+      "paragraphs": [
+        "Refer to this link <a href=\"https://nts2.arrl.org/\" target=\"_blank\">What is NTS</a> to find about NTS.",
+        "Go to this website to send a Radiogram over the NTS for delivery. <a href=\"https://nts2.arrl.org/radiogram/\" target=\"_blank\">Radiogram Portal</a>",
+        "NTS training starts the first Wednesday of each month at <a href=\"https://NTS2.ARRL.ORG/VNTN-URL\">https://NTS2.ARRL.ORG/VNTN-URL</a>"
+      ],
+      "contact": {
+        "label": "For information contact Dudley KD0NMD",
+        "email": "KD0NMD@ARRL.NET"
+      },
+      "documents": [],
+      "id": "nts",
+      "pages": [
+        "news",
+        "activities"
+      ]
+    },
+    {
+      "title": "Nebraska Youth Outreach",
+      "paragraphs": [
+        "Refer to this informational link about <a href=\"https://www.arrlne.org/youth-stem-and-mentoring\" target=\"_blank\">Youth Stem and Mentoring</a>",
+        "<hr/>KN0BSA Mid-America Radio Scouting Group: This group of Radio Scouters supports the Scouts America Radio Scouting program found at: <a href=\"https://www.k2bsa.net\" target=\"_blank\">WWW.K2BSA.NET</a>.",
+        "We support Council and Troop activity by teaching the Radio Merit Badge and providing hands-on activities such as radio transmitter \"Fox Hunts\", on-air activities such as Kids Day on the Air, and the annual Jamboree on the Air.",
+        "We support non-scouting youth organizations as well. If your youth organization would like to gain some amateur radio experience and have fun with radio then email the contact below and make your request."
+      ],
+      "contact": {
+        "label": "Youth outreach requests:",
+        "email": "KD0NMD@ARRL.NET"
+      },
+      "documents": [
+        {
+          "title": "Radio Merit Badge Manual",
+          "url": "docs/Radio_2025.pdf"
+        },
+        {
+          "title": "Radio Merit Badge Requirements",
+          "url": "docs/Radio Merit Badge Requirements.pdf"
+        }
+      ],
+      "id": "youth",
+      "pages": [
+        "news",
+        "activities"
+      ]
+    },
+    {
+      "title": "Technician License Class",
+      "paragraphs": [
+        "Call Dennis @ 402-690-2587, or email below, for more information or to be notified when classes are scheduled."
+      ],
+      "contact": {
+        "label": "Email",
+        "email": "education@bellevuearc.org"
+      },
+      "documents": [],
+      "id": "tech-class",
+      "pages": [
+        "news",
+        "get-licensed"
+      ]
+    },
+    {
+      "title": "Next VE Test Session(s)",
+      "paragraphs": [
+        "ARRL test session locator: <a href=\"http://www.arrl.org/find-an-amateur-radio-license-exam-session\">Find Session</a>"
+      ],
+      "contact": {
+        "label": "Email Dennis Mitchell with any questions:",
+        "email": "kc0ykn@cox.net"
+      },
+      "documents": [],
+      "id": "ve-exams",
+      "pages": [
+        "news",
+        "get-licensed"
+      ]
+    }
+  ]
+}

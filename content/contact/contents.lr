@@ -1,0 +1,9 @@
+_model: page
+---
+_template: contact.html
+---
+title: Contact
+---
+summary: Get in touch, or just come to a meeting.
+---
+body:

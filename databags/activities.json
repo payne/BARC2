@@ -1,0 +1,13 @@
+{
+  "_comment": "Recurring club activities, drawn from the strategic objectives and the Groups.io calendar.",
+  "activities": [
+    {"title": "Field Day", "when": "June", "text": "The club's biggest operating event of the year, set up in Washington Park, Bellevue, with tables for public outreach. Advertised three months in advance."},
+    {"title": "Winter Field Day", "when": "January", "text": "Similar to the June Field Day but much colder. Time to freeze your keys and maybe relocate to a cabin or ice fishing hut."},
+    {"title": "Parks on the Air (POTA)", "when": "Monthly", "text": "A public POTA activation each month with marketing outreach in advance: Mahoney, Platte River, Schramm, Louisville SR, someone's garage, etc."},
+    {"title": "Youth on the Air", "when": "Year-round", "text": "Jamboree on the Air (JOTA), Kids Day on the Air (January & June), YOTA and Radio Merit Badge sessions with the KN0BSA Radio Scouting group.", "link": {"title": "Youth outreach", "url": "news/#youth"}},
+    {"title": "Public Service", "when": "Spring–Fall", "text": "Safety and communications support for the Arrows to Aerospace and Veterans Day parades, the MS Walk and other events, plus ARES teamwork with the Sarpy County EOC.", "link": {"title": "Volunteer", "url": "mailto:pubsvc@bellevuearc.org"}},
+    {"title": "NTS Traffic Handling", "when": "Monthly training", "text": "The Tom Huber Memorial NTS Traffic Team passes radiograms over the National Traffic System. Training starts the first Wednesday of each month.", "link": {"title": "NTS team", "url": "news/#nts"}},
+    {"title": "Spring Clean-up Swap", "when": "April", "text": "Trade, barter, swap, or simply have an in-person ragchew, with breakout sessions alongside."},
+    {"title": "Community Demos", "when": "As scheduled", "text": "Hands-on demonstrations at Farmers Markets, the County and State Fairs, School Round-up, Pi Day and Gifford Farm, putting visitors on the air."}
+  ]
+}

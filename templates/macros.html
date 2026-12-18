@@ -1,0 +1,63 @@
+{#- Resolve a databag path: external URLs pass through, site paths go through Lektor's url filter (keeps #fragments). -#}
+{% macro href(u) -%}
+{%- if u.startswith('http') or u.startswith('//') or u.startswith('mailto:') or u.startswith('webcal:') -%}{{ u }}
+{%- elif '#' in u -%}{%- set parts = u.split('#', 1) -%}{{ ('/' ~ parts[0])|url }}#{{ parts[1] }}
+{%- else -%}{{ ('/' ~ u.lstrip('/'))|url }}{%- endif -%}
+{%- endmacro %}
+
+{#- Entity-encode a string (like the original site does) to discourage address harvesting. -#}
+{% macro obfuscate(s) -%}
+{%- for c in s %}&#x{{ c.encode('utf-8').hex() }};{% endfor -%}
+{%- endmacro %}
+
+{% macro email_link(addr, text=none) -%}
+<a href="{{ obfuscate('mailto:' ~ addr) }}">{% if text %}{{ text }}{% else %}{{ obfuscate(addr) }}{% endif %}</a>
+{%- endmacro %}
+
+{% macro phone_link(num) -%}
+<a href="{{ obfuscate('tel:' ~ num) }}">{{ obfuscate(num) }}</a>
+{%- endmacro %}
+
+{% macro page_header(page) -%}
+<header class="page-head">
+  <div class="wrap">
+    <h1>{{ page.title }}</h1>
+    {% if page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
+  </div>
+</header>
+{%- endmacro %}
+
+{#- An announcement card from news.json. full=false shows only the first paragraph. -#}
+{% macro announcement(card, full=true) -%}
+<article class="card announcement" id="{{ card.id }}">
+  <h3>{{ card.title }}</h3>
+  {% for p in (card.paragraphs if full else card.paragraphs[:1]) %}<p>{{ p|safe }}</p>{% endfor %}
+  {% if full %}
+    {% for d in card.documents %}
+      <p><a class="doc" href="{{ href(d.url) }}" target="_blank">{{ d.title }} <span class="tag">PDF</span></a></p>
+    {% endfor %}
+    {% if card.contact %}<p class="muted">{{ card.contact.label }} {{ email_link(card.contact.email) }}</p>{% endif %}
+  {% else %}
+    <p><a href="{{ href('news/#' ~ card.id) }}">Read more →</a></p>
+  {% endif %}
+</article>
+{%- endmacro %}
+
+{#- Upcoming-events list filled in by events.js from the iCal feed. -#}
+{% macro event_list(days=30, recurring=false, limit=10, empty='No events scheduled in this period.') -%}
+<ol class="events" data-events data-days="{{ days }}" data-recurring="{{ 'yes' if recurring else 'no' }}" data-limit="{{ limit }}" data-empty="{{ empty }}">
+  <li class="muted">Loading events…</li>
+</ol>
+{%- endmacro %}
+
+{#- Next meeting date computed client-side from meetings.json's rule; the schedule text is the no-JS fallback. -#}
+{% macro next_meeting(m) -%}
+<span data-next-meeting='{{ m.rule|tojson }}'>{{ m.schedule }}</span>
+{%- endmacro %}
+
+{% macro promo(b) -%}
+<a class="promo" href="{{ href(b.url) }}"{% if b.url.startswith('http') %} target="_blank" rel="noopener"{% endif %}>
+  <img src="{{ href(b.image) }}" alt="{{ b.title }}" loading="lazy">
+  {% if b.caption %}<span>{{ b.caption }}</span>{% endif %}
+</a>
+{%- endmacro %}

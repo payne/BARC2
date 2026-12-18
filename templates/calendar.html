@@ -1,0 +1,28 @@
+{% extends "layout.html" %}
+{% from "macros.html" import href, page_header, event_list %}
+{% set site = bag('site') %}
+{% block body %}
+{{ page_header(this) }}
+<div class="wrap section two-col wide-left">
+  <section>
+    <h2>Next 30 days</h2>
+    {{ event_list(days=30, recurring=true, limit=60, empty='Nothing on the calendar for the next 30 days.') }}
+  </section>
+  <aside>
+    <div class="card">
+      <h3>Subscribe</h3>
+      <p>Add the club calendar to your phone or computer so meetings, nets and events show up automatically.</p>
+      <p><a class="btn btn-small" href="{{ site.ics_subscribe_url|replace('https://', 'webcal://') }}">Subscribe (iCal)</a></p>
+      <p class="muted small">Or copy this feed URL:<br><code class="break">{{ site.ics_subscribe_url }}</code></p>
+      <p><a href="{{ site.groups_io.url }}">Groups.IO calendar →</a></p>
+    </div>
+  </aside>
+</div>
+<section class="band">
+  <div class="wrap section">
+    <h2>Event calendar</h2>
+    <p class="muted">Hover over a bold date to see details.</p>
+    <div class="iframe-wrap"><iframe src="{{ site.calendar_iframe }}" title="BARC event calendar" height="1170" loading="lazy"></iframe></div>
+  </div>
+</section>
+{% endblock %}

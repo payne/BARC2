@@ -1,0 +1,21 @@
+{% extends "layout.html" %}
+{% from "macros.html" import href, page_header, announcement %}
+{% block body %}
+{{ page_header(this) }}
+<div class="wrap section grid">
+{% for a in bag('activities.activities') %}
+  <article class="card">
+    <span class="tag">{{ a.when }}</span>
+    <h2 class="h3">{{ a.title }}</h2>
+    <p>{{ a.text }}</p>
+    {% if a.link %}<p><a href="{{ href(a.link.url) }}">{{ a.link.title }} →</a></p>{% endif %}
+  </article>
+{% endfor %}
+</div>
+<section class="band">
+  <div class="wrap section grid">
+  {% for card in bag('news.cards') if 'activities' in card.pages %}{{ announcement(card) }}{% endfor %}
+  </div>
+</section>
+<div class="wrap section"><p>Dates for all of these are on the <a href="{{ href('calendar/') }}">club calendar</a>.</p></div>
+{% endblock %}

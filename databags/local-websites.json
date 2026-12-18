@@ -1,0 +1,103 @@
+{
+  "groups": [
+    {
+      "name": "club",
+      "sites": [
+        {
+          "title": "Plattsmouth Amateur Radio Club",
+          "url": "http://www.kb0smx.org",
+          "note": "Plattsmouth, Bellevue and surrounding area"
+        },
+        {
+          "title": "Ak-Sar-Ben Amateur Radio Club",
+          "url": "http://www.aksarbenarc.org/home/",
+          "note": "Omaha and surrounding area"
+        },
+        {
+          "title": "Southwest Iowa Amateur Radio Club",
+          "url": "https://swiradio.org/",
+          "note": "including Council Bluffs Ia."
+        },
+        {
+          "title": "Nebraska/Iowa Promote the Band Club",
+          "url": "http://ptbn.dbw.org/",
+          "note": "W-NE E-IA surrounding area."
+        },
+        {
+          "title": "Story County Amateur Radio Club",
+          "url": "http://www.w0yl.com/",
+          "note": "including Ames Ia."
+        },
+        {
+          "title": "Pawnee Amateur Radio Club",
+          "url": "https://sites.google.com/site/pawneearc/home",
+          "note": "including Columbus Ne."
+        },
+        {
+          "title": "Nebraska Tricity Amateur Radio Club",
+          "url": "http://n0neb.org/",
+          "note": "including Scottsbluff Ne."
+        }
+      ],
+      "heading": "Area Clubs"
+    },
+    {
+      "name": "individual",
+      "sites": [
+        {
+          "title": "Derek Winterstien W0DBW",
+          "url": "http://www.w0dbw.com/",
+          "note": ""
+        },
+        {
+          "title": "Chris Boden, This is a great promotional video.",
+          "url": "https://www.youtube.com/shorts/EALbpue71eM",
+          "note": ""
+        },
+        {
+          "title": "Ron Gaspard KA0RG",
+          "url": "http://www.rongaspard.com/",
+          "note": "",
+          "hidden": true
+        }
+      ],
+      "heading": "Individual Hams"
+    },
+    {
+      "name": "other",
+      "sites": [
+        {
+          "title": "Nebraska 3.982.00 Phone Net Group",
+          "url": "http://nephonenet.webs.com/",
+          "note": ""
+        },
+        {
+          "title": "220 / 1.25-meter Promote the Band Net",
+          "url": "http://ptbn.dbw.org/",
+          "note": ""
+        },
+        {
+          "title": "HF Net Info",
+          "url": "https://sites.google.com/site/pawneearc/nebraska-net-info",
+          "note": ""
+        },
+        {
+          "title": "Midwest Net Frequencies and Time",
+          "url": "http://qsl.net/w0oow/selected_nets.html",
+          "note": ""
+        },
+        {
+          "title": "K8ZT Amatuer Radio Resources",
+          "url": "https://www.k8zt.com/home",
+          "note": ""
+        },
+        {
+          "title": "Douglas County ARES/SKYWARN",
+          "url": "https://dcaresne.wixsite.com/dcaresne",
+          "note": ""
+        }
+      ],
+      "heading": "Nets & Other Resources"
+    }
+  ]
+}

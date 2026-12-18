@@ -1,0 +1,8 @@
+{
+  "organizations": [
+    {"title": "ARRL.org",        "url": "https://www.arrl.org/",                                    "description": "ARRL HQ"},
+    {"title": "ARRLMidwest.org", "url": "https://sites.google.com/view/arrl-midwest-division/home", "description": "Midwest Division (IOWA, Missouri, Kansas, Nebraska)"},
+    {"title": "ARRLNE.org",      "url": "https://www.arrlne.org/",                                  "description": "Nebraska Section"},
+    {"title": "Bellevue Amateur Radio Club (BARC)", "url": "",                                      "description": "One of many Section Clubs"}
+  ]
+}

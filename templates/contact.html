@@ -1,0 +1,47 @@
+{% extends "layout.html" %}
+{% from "macros.html" import href, page_header, email_link, phone_link, next_meeting %}
+{% set site = bag('site') %}
+{% set officers = bag('officers.officers') %}
+{% block body %}
+{{ page_header(this) }}
+<div class="wrap section">
+  <h2>Who to contact</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>For</th><th>Contact</th><th>Phone</th><th>Email</th></tr></thead>
+    <tbody>
+    {% for t in bag('contacts.topics') %}
+      {% set o = (officers|selectattr('position', 'equalto', t.position)|first) if t.position else none %}
+      {% set email = t.email or (o.email if o else '') %}
+      <tr>
+        <td>{{ t.topic }}</td>
+        <td>{% if o %}{{ o.name }} {{ o.call }} <span class="muted">({{ o.position }})</span>{% else %}{{ t.name }}{% endif %}</td>
+        <td>{% if o and o.phone %}{{ phone_link(o.phone) }}{% endif %}</td>
+        <td>{% if email %}{{ email_link(email) }}{% endif %}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+  <p><a href="{{ href('about/#officers') }}">Full list of officers →</a></p>
+</div>
+<section class="band">
+  <div class="wrap section two-col">
+    <div class="card">
+      <h3>Groups.IO</h3>
+      <p>{{ site.groups_io.description }}</p>
+      <p><a class="btn btn-small" href="{{ site.groups_io.join_url }}">Request access</a> <a href="{{ site.groups_io.url }}">Visit the group →</a></p>
+    </div>
+    <div class="card" id="meetings">
+      <h3>Come to a meeting</h3>
+      {% for m in bag('meetings.meetings') %}
+        <p><strong>{{ m.title }}</strong>: {{ m.schedule }}, {{ m.time }}.<br>
+        {% if m.id == 'member' %}Next: {{ next_meeting(m) }}<br>{% endif %}
+        {{ m.venue }}{% if m.address %}, {{ m.address }}{% endif %}
+        {% if m.directions %}<br><span class="muted">{{ m.directions }}</span>{% endif %}
+        {% if m.map_url %}<br><a href="{{ m.map_url }}">Map →</a>{% endif %}</p>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock %}

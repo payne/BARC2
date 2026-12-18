@@ -1,0 +1,32 @@
+{
+  "_comment": "rule.weekday: 0=Sun..6=Sat; rule.nth: week of month; rule.skip_months: 1-12. Used by events.js to compute the next meeting date.",
+  "meetings": [
+    {
+      "id": "member",
+      "title": "Member Meeting",
+      "schedule": "Third Thursday of each month (except December)",
+      "time": "7:30 p.m. (doors open 7:00 p.m.)",
+      "rule": {"nth": 3, "weekday": 4, "hour": 19, "minute": 30, "skip_months": [12]},
+      "venue": "Masonic Lodge Dining Hall",
+      "address": "1910 Franklin St., Bellevue, NE",
+      "directions": "4 blocks north of Mission Ave / NE Highway 370. Look for funny-looking antennas on the cars in the parking lot and enter through the south door.",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=1910+Franklin+St+Bellevue+NE",
+      "who": "Everyone is welcome, licensed or not.",
+      "notes": "A general membership meeting is held every month except December. December brings the annual meeting and dinner, where officers are elected."
+    },
+    {
+      "id": "board",
+      "title": "Board Meeting",
+      "schedule": "Quarterly, second Thursday of January, April, July & October",
+      "time": "Announced on Groups.IO",
+      "rule": {"nth": 2, "weekday": 4, "hour": 19, "minute": 30, "months": [1, 4, 7, 10]},
+      "venue": "Announced via the Groups.IO email reflector",
+      "address": "",
+      "alternate_venue": "The links page of the original site lists 7:30 p.m. at Village Inn in Twin Creek Plaza (3809 Twin Creek Dr., Bellevue NE 68123).",
+      "directions": "",
+      "map_url": "",
+      "who": "All club members are welcome to attend.",
+      "notes": "Exceptions to this schedule will be emailed to club members and posted on the Groups.IO calendar."
+    }
+  ]
+}

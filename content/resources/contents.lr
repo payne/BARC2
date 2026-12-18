@@ -1,0 +1,9 @@
+_model: page
+---
+_template: resources.html
+---
+title: Resources
+---
+summary: Flyers, beginner guides and other amateur radio websites.
+---
+body:

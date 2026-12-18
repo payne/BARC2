@@ -1,0 +1,21 @@
+{
+  "_comment": "Spring Cleanup sponsors. This block is commented out (not shown) on the live site; set 'show' to true to render it.",
+  "show": false,
+  "title": "Spring Cleanup Sponsors",
+  "sponsors": [
+    {"name": "PowerFilm Solar", "url": "https://www.powerfilmsolar.com/", "logo": "images/powerfilm-logo.png"},
+    {"name": "N3FJP", "url": "http://www.n3fjp.com", "logo": "images/N3FJP.png"},
+    {"name": "HamTestOnline", "url": "https://www.hamradiolicenseexam.com/", "logo": "images/ham-test-online-logo.png"},
+    {"name": "BaoFeng", "url": "http://baofengtech.com/", "logo": "images/BaoFeng.png"},
+    {"name": "Bioenno Power", "url": "http://www.bioennopower.com/", "logo": "images/Bioenno.png"},
+    {"name": "TigerTronics", "url": "http://www.tigertronics.com/", "logo": "images/TigerTronics.gif"},
+    {"name": "MFJ Enterprises", "url": "https://www.mfjenterprises.com/", "logo": "images/MFJ.png"},
+    {"name": "DX Engineering", "url": "https://www.dxengineering.com/", "logo": "images/DXEng.png"},
+    {"name": "ARRL", "url": "https://www.arrl.org", "logo": "images/ARRL.png"},
+    {"name": "Comet Antenna (NCG Company)", "url": "http://www.cometantenna.com/", "logo": "images/ncgcompany.png"},
+    {"name": "Heil Sound", "url": "https://heilhamradio.com/", "logo": "images/heilsound.png"},
+    {"name": "RT Systems", "url": "https://www.rtsystemsinc.com/default.asp", "logo": "images/rtsystems.png"},
+    {"name": "Ham Radio Deluxe", "url": "https://www.hamradiodeluxe.com/", "logo": "images/HamRadioDeluxeSoftwareLogo2Resize-min.webp"},
+    {"name": "Samlex America", "url": "https://samlexamerica.com/", "logo": "images/Samlex.png"}
+  ]
+}

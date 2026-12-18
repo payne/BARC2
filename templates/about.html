@@ -1,0 +1,111 @@
+{% extends "layout.html" %}
+{% from "macros.html" import page_header, obfuscate, email_link, phone_link %}
+{% set sg = bag('strategic-goals') %}
+{% set board = bag('officers') %}
+{% set site = bag('site') %}
+{% block body %}
+{{ page_header(this) }}
+<div class="wrap section two-col">
+  <section class="card">
+    <h2>Mission</h2>
+    <div class="prose">{{ this.mission }}</div>
+  </section>
+  <section class="card">
+    <h2>Vision</h2>
+    <div class="prose">{{ this.vision }}</div>
+  </section>
+</div>
+
+<section class="band">
+  <div class="wrap section two-col">
+    <div>
+      <h2>Strategic goals</h2>
+      <ol class="goal-list">{% for g in sg.goals %}<li>{{ g }}</li>{% endfor %}</ol>
+    </div>
+    <div>
+      <h2>Objectives</h2>
+      <ul class="check-list">{% for o in sg.objectives %}<li>{{ o }}</li>{% endfor %}</ul>
+    </div>
+  </div>
+</section>
+
+<div class="wrap section">
+  <h2 id="officers">Officers &amp; board</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr>{% for c in board.columns %}<th>{{ c }}</th>{% endfor %}</tr></thead>
+    <tbody>
+    {% for o in board.officers %}
+      <tr><td>{{ o.call }}</td><td>{{ o.name or '—' }}</td><td>{{ o.position }}</td>
+        <td>{% if o.phone %}{{ phone_link(o.phone) }}{% endif %}</td>
+        <td>{% if o.email %}{{ email_link(o.email) }}{% endif %}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+  <p class="muted">Positions without a name are open. Interested? Talk to any officer.</p>
+</div>
+
+<section class="band">
+  <div class="wrap section">
+    <h2>Organizational alignment</h2>
+    <ol class="alignment">
+    {% for org in bag('org-alignment.organizations') %}
+      <li><strong>{% if org.url %}<a href="{{ org.url }}" target="_blank">{{ org.title }}</a>{% else %}{{ org.title }}{% endif %}</strong><span>{{ org.description }}</span></li>
+    {% endfor %}
+    </ol>
+  </div>
+</section>
+
+<div class="wrap section">
+  <h2>Meetings</h2>
+  <div class="grid">
+  {% for m in bag('meetings.meetings') %}
+    <div class="card">
+      <h3>{{ m.title }}</h3>
+      <p><strong>{{ m.schedule }}</strong><br>{{ m.time }}</p>
+      <p>{{ m.venue }}{% if m.address %}, {{ m.address }}{% endif %}</p>
+      <p>{{ m.who }} {{ m.notes }}</p>
+    </div>
+  {% endfor %}
+  </div>
+  <p class="muted">Website maintained by {{ site.webmasters|join(' and ') }}.</p>
+</div>
+
+<section class="band" id="site-log">
+  <div class="wrap section">
+    <h2>How this site was built</h2>
+    <p class="muted">This redesign was built with help from Claude (an AI assistant). Every request and what was done
+      about it is recorded in <code>claude-log.md</code>; it's shown here newest first.</p>
+    {% set log = claude_log() %}
+    <div class="log-tools">
+      <label for="log-search" class="visually-hidden">Search the build log</label>
+      <input type="search" id="log-search" placeholder="Search {{ log|length }} entries…" autocomplete="off">
+      <button type="button" class="btn btn-small" data-log-toggle="open">Expand all</button>
+      <button type="button" class="btn btn-small" data-log-toggle="close">Collapse all</button>
+      <span class="muted" id="log-count" aria-live="polite"></span>
+    </div>
+    <div class="log-list" id="log-list">
+    {% for e in log %}
+      <details class="log-entry" data-search="{{ e.search_text }}">
+        <summary>
+          <span class="log-meta">#{{ e.number }} · {{ e.date }}{% if e.time %} {{ e.time }}{% endif %}</span>
+          <span class="log-prompt">{{ e.prompt|truncate(160) }}</span>
+        </summary>
+        <div class="log-body prose">
+          <p class="muted">{{ e.session }}</p>
+          <h3>Prompt</h3>
+          <blockquote>{{ e.prompt_html }}</blockquote>
+          <h3>Actions</h3>
+          {{ e.actions_html }}
+        </div>
+      </details>
+    {% else %}
+      <p class="muted">The log is empty.</p>
+    {% endfor %}
+    </div>
+    <p class="muted" id="log-none" hidden>No entries match your search.</p>
+  </div>
+</section>
+{% endblock %}
+{% block scripts %}<script src="{{ '/static/log.js'|url }}" defer></script>{% endblock %}

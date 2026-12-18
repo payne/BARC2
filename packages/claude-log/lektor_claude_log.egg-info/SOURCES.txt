@@ -1,0 +1,7 @@
+lektor_claude_log.py
+setup.py
+lektor_claude_log.egg-info/PKG-INFO
+lektor_claude_log.egg-info/SOURCES.txt
+lektor_claude_log.egg-info/dependency_links.txt
+lektor_claude_log.egg-info/entry_points.txt
+lektor_claude_log.egg-info/top_level.txt

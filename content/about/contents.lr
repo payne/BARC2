@@ -1,0 +1,15 @@
+_model: about
+---
+_template: about.html
+---
+title: About BARC
+---
+summary: Our mission, our goals and the people who run the club.
+---
+mission:
+
+To advance the art, science, enjoyment, and utilization of Amateur Radio starting with Bellevue and expanding to other regions within the state by working in concert with ARRL Strategic Plans. Our radio spectrum reaches across state boundaries therefore our mission is to promote Amateur Radio wherever our signals are received.
+---
+vision:
+
+An amateur radio club growing +5% per year while promoting public awareness of the hobby and service while collaborating with other Ham clubs and local academic institutions to enhance STEAM curriculum and public service to the metro.

@@ -1,0 +1,11 @@
+{
+  "_comment": "Who to contact for what. 'position' refers to a row in officers.json; 'email' overrides it.",
+  "topics": [
+    {"topic": "General club questions", "position": "President"},
+    {"topic": "License classes & exams", "position": "Education"},
+    {"topic": "Youth outreach & NTS traffic", "position": "VP"},
+    {"topic": "Public service events (parades, walks)", "name": "Wayne KE6DZD", "email": "pubsvc@bellevuearc.org"},
+    {"topic": "Dues & membership", "position": "Treasurer"},
+    {"topic": "Repeater (W0WYV)", "position": "Trustee"}
+  ]
+}

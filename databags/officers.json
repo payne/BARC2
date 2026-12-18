@@ -1,0 +1,17 @@
+{
+  "title": "BARC Board Contact info",
+  "columns": ["Call", "Name", "Position", "Phone", "Email"],
+  "officers": [
+    {"call": "N0WQK",  "name": "Mark",   "position": "President",        "phone": "402-630-4927", "email": "n0wqk@cox.net"},
+    {"call": "KD0NMD", "name": "Dudley", "position": "VP",               "phone": "402-291-7887", "email": "KD0NMD@ARRL.NET"},
+    {"call": "KC0YKN", "name": "Dennis", "position": "Treasurer",        "phone": "402-690-2587", "email": "kc0ykn@cox.net"},
+    {"call": "W0TVS",  "name": "Brad",   "position": "Secretary",        "phone": "402-547-7329", "email": "bradcase@cox.net"},
+    {"call": "KE6DZD", "name": "Wayne",  "position": "Property",         "phone": "",             "email": ""},
+    {"call": "",       "name": "Open",   "position": "Spark Gap",        "phone": "",             "email": ""},
+    {"call": "",       "name": "",       "position": "Communications",   "phone": "",             "email": ""},
+    {"call": "KF0MFH", "name": "Mark",   "position": "Trustee",          "phone": "520-977-6222", "email": "mark.grizzly@outlook.com"},
+    {"call": "KC0HLB", "name": "Barb",   "position": "Courtesy",         "phone": "402-510-0308", "email": "barbwestcott@cox.net"},
+    {"call": "",       "name": "",       "position": "Shirts & Badges",  "phone": "",             "email": ""},
+    {"call": "KC0YKN", "name": "Dennis", "position": "Education",        "phone": "402-690-2587", "email": "education@bellevuearc.org"}
+  ]
+}

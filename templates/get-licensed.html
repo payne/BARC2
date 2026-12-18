@@ -1,0 +1,33 @@
+{% extends "layout.html" %}
+{% from "macros.html" import href, page_header, announcement %}
+{% block body %}
+{{ page_header(this) }}
+<div class="wrap section">
+  <ol class="steps">
+  {% for s in bag('get-licensed.steps') %}
+    <li>
+      <h2>{{ s.title }}</h2>
+      <p>{{ s.text }}</p>
+      {% if s.link %}<a class="btn btn-small" href="{{ href(s.link.url) }}">{{ s.link.title }}</a>{% endif %}
+    </li>
+  {% endfor %}
+  </ol>
+  {{ this.body }}
+</div>
+<section class="band">
+  <div class="wrap section grid">
+  {% for card in bag('news.cards') if 'get-licensed' in card.pages %}{{ announcement(card) }}{% endfor %}
+  </div>
+</section>
+<div class="wrap section">
+  <h2>Study resources</h2>
+  <div class="grid">
+  {% for section in bag('resources.sections') %}
+    <div class="card">
+      <h3>{{ section.heading }}</h3>
+      <ul class="plain links">{% for l in section.links %}<li><a href="{{ href(l.url) }}">{{ l.title }}</a></li>{% endfor %}</ul>
+    </div>
+  {% endfor %}
+  </div>
+</div>
+{% endblock %}

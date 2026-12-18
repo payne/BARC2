@@ -1,0 +1,20 @@
+{
+  "intro_link": {"title": "List of EN21 Verified Area Nets", "url": "http://wiki.robotz.com/index.php/EN21_Verified_Area_Nets"},
+  "protocol_net": {
+    "name": "Bellevue Amateur Radio Club Protocol Net",
+    "day": "Monday",
+    "time": "20:00 (8:00pm CST)",
+    "description": "The Protocol Net gives all area amateur radio operators the opportunity to participate and share traffic and announcements. This is not a round table discussion net, it is a short net in which you check in and become informed of local radio related events.",
+    "url": "http://barc.dbw.org/protocolnet/"
+  },
+  "_schedule_comment": "Weekly nets, extracted from the recurring events in the Groups.io calendar (feed.ics).",
+  "schedule": [
+    {"day": "Monday",    "time": "6:30 a.m.", "name": "Weekly Bible Study Net", "where": "W0WYV 147.39", "club": true, "note": ""},
+    {"day": "Monday",    "time": "8:00 p.m.", "name": "BARC Club (Protocol) Net", "where": "W0WYV 147.39", "club": true, "note": "The club's official weekly net.", "url": "http://barc.dbw.org/protocolnet/"},
+    {"day": "Tuesday",   "time": "8:00 p.m.", "name": "BARC Tech Net", "where": "W0WYV 147.39 repeater and virtual", "club": true, "note": "Information on topic and platform will be sent prior to the net."},
+    {"day": "Wednesday", "time": "8:00 p.m.", "name": "KN0BSA Net", "where": "W0WYV 147.39", "club": true, "note": "Mid-America Radio Scouting group."},
+    {"day": "Thursday",  "time": "8:00 p.m.", "name": "Nebraska DMR Net", "where": "DMR Talk Group 3131", "club": false, "note": "Posted at the request of George Bellairs (KB0ZZT)."},
+    {"day": "Thursday",  "time": "9:00 p.m.", "name": "Nebraska DSTAR Net", "where": "DSTAR Reflector 002C", "club": false, "note": "Even if you don't have a DSTAR radio you can still participate using the PEANUT App."},
+    {"day": "Friday",    "time": "9:00 p.m.", "name": "W0JJK Technical RagChew Net", "where": "W0JJK 145.235 (−) MHz, PL 131.8", "club": false, "note": "", "url": "https://235.moreradio.club/"}
+  ]
+}

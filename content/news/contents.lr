@@ -1,0 +1,9 @@
+_model: page
+---
+_template: news.html
+---
+title: News & Announcements
+---
+summary: Club announcements and amateur radio news.
+---
+body:

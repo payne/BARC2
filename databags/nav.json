@@ -1,0 +1,15 @@
+{
+  "items": [
+    {"title": "Home", "path": "/"},
+    {"title": "Get Licensed", "path": "/get-licensed/"},
+    {"title": "Repeaters & Nets", "path": "/repeaters-nets/"},
+    {"title": "Calendar", "path": "/calendar/"},
+    {"title": "Activities", "path": "/activities/"},
+    {"title": "News", "path": "/news/"},
+    {"title": "Membership", "path": "/membership/"},
+    {"title": "About", "path": "/about/"},
+    {"title": "Resources", "path": "/resources/"},
+    {"title": "Contact", "path": "/contact/"}
+  ],
+  "cta": {"title": "Join BARC", "path": "/membership/"}
+}

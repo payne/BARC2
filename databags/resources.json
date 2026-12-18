@@ -1,0 +1,17 @@
+{
+  "title": "Links to Amateur Radio Information",
+  "sections": [
+    {"heading": "PDF Documents to Download and Read", "links": [
+      {"title": "DIY Flyer", "url": "docs/DIYFlyer.pdf"},
+      {"title": "Serving Your Community Flyer", "url": "docs/ServingYourCommunityFlyer.pdf"},
+      {"title": "What is Ham Radio Flyer", "url": "docs/WhatisHamRadioFlyerA.pdf"},
+      {"title": "Youth Flyer", "url": "docs/YouthFlyer.pdf"}
+    ]},
+    {"heading": "Recommended Online Resources", "links": [
+      {"title": "ARRL: Making Your First Contact", "url": "http://www.arrl.org/making-your-first-contact"},
+      {"title": "ARRL: Ham Radio Glossary", "url": "http://www.arrl.org/ham-radio-glossary"},
+      {"title": "Tips for New Hams", "url": "http://wiki.robotz.com/index.php?title=Tips_for_New_Hams"},
+      {"title": "W5YI: Resource for Ham Radio", "url": "https://www.w5yi.org/"}
+    ]}
+  ]
+}

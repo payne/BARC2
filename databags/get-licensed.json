@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {"title": "Learn what ham radio is", "text": "Read the flyers and beginner guides on our Resources page, or come to a member meeting and ask questions. Everyone is welcome.", "link": {"title": "Beginner resources", "url": "resources/"}},
+    {"title": "Study for the Technician exam", "text": "BARC runs a free entry-level (Technician) license class, typically over three Saturdays. Seating is limited and advance registration is required.", "link": {"title": "Ask about the next class", "url": "mailto:education@bellevuearc.org"}},
+    {"title": "Take the exam", "text": "Exams are given by Volunteer Examiner (VE) teams. Use the ARRL locator to find a session near you.", "link": {"title": "Find an exam session", "url": "http://www.arrl.org/find-an-amateur-radio-license-exam-session"}},
+    {"title": "Get on the air", "text": "Program the club repeater and check in to the Monday night net. New licensees may receive their first year of BARC membership for free.", "link": {"title": "Repeaters & nets", "url": "repeaters-nets/"}}
+  ]
+}

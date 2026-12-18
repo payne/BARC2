@@ -1,0 +1,8 @@
+{
+  "_comment": "W0WYV is the club repeater (original site). The others are the frequencies the club programs for public-service events (from the Groups.io calendar).",
+  "repeaters": [
+    {"name": "Bellevue ARC Repeater", "call": "W0WYV", "frequency_mhz": "147.390", "offset": "Plus (+)", "pl_tone_hz": "131.8", "mode": "FM", "club": true, "note": "Home of the BARC nets."},
+    {"name": "K0BOY Repeater", "call": "K0BOY", "frequency_mhz": "145.450", "offset": "Minus (−)", "pl_tone_hz": "131.8", "mode": "FM", "club": false, "note": "Primary for parade / public-service events."},
+    {"name": "Event Simplex", "call": "", "frequency_mhz": "146.460", "offset": "Simplex", "pl_tone_hz": "", "mode": "FM", "club": false, "note": "Simplex frequency for events."}
+  ]
+}

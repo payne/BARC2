@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: lektor-claude-log
+Version: 0.1
+Summary: Exposes the project's claude-log.md to templates as parsed entries.
+Dynamic: summary

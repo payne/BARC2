@@ -1,0 +1,37 @@
+{% extends "layout.html" %}
+{% from "macros.html" import href, page_header %}
+{% set res = bag('resources') %}
+{% block body %}
+{{ page_header(this) }}
+<div class="wrap section">
+  <h2>{{ res.title }}</h2>
+  <div class="grid">
+  {% for section in res.sections %}
+    <div class="card">
+      <h3>{{ section.heading }}</h3>
+      <ul class="plain links">
+      {% for l in section.links %}<li><a href="{{ href(l.url) }}">{{ l.title }}</a>{% if l.url.endswith('.pdf') %} <span class="tag">PDF</span>{% endif %}</li>{% endfor %}
+      </ul>
+    </div>
+  {% endfor %}
+  </div>
+  {{ this.body }}
+</div>
+<section class="band">
+  <div class="wrap section">
+    <h2>Local amateur radio websites</h2>
+    <div class="grid">
+    {% for group in bag('local-websites.groups') %}
+      <div class="card">
+        <h3>{{ group.heading }}</h3>
+        <ul class="plain links">
+        {% for s in group.sites if not s.hidden %}
+          <li><a href="{{ s.url }}">{{ s.title }}</a>{% if s.note %}<br><span class="muted small">{{ s.note }}</span>{% endif %}</li>
+        {% endfor %}
+        </ul>
+      </div>
+    {% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock %}

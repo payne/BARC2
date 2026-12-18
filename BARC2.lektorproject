@@ -1,0 +1,5 @@
+[project]
+name = Bellevue Amateur Radio Club
+url = http://bellevuearc.org/
+url_style = relative
+locale = en_US

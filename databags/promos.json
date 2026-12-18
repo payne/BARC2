@@ -1,0 +1,10 @@
+{
+  "_comment": "Image blocks from the original site's sidebar. 'page' says where each one is shown in BARC2.",
+  "blocks": [
+    {"title": "More About Amateur Radio", "url": "resources/", "image": "images/links.jpg", "caption": "", "page": "home"},
+    {"title": "BARC Protocol Net", "url": "http://barc.dbw.org/protocolnet/", "image": "images/ourclubnetblock200x200v2.gif", "caption": "Join us for the BARC Protocol Net, Monday Evening at 8!", "page": "repeaters-nets"},
+    {"title": "3900 Club Trader Net", "url": "http://www.3900club.com/trader-net.php", "image": "images/3900clubbanner.jpg", "caption": "", "page": "repeaters-nets"},
+    {"title": "EN21 Verified Area Nets", "url": "http://wiki.robotz.com/index.php/EN21_Verified_Area_Nets", "image": "images/en21nets.gif", "caption": "", "page": "repeaters-nets"},
+    {"title": "SWIARC Swap Net & Calendar", "url": "https://swiradio.org/calendar-of-events/", "image": "images/swiarcswapnet.jpg", "caption": "", "page": "repeaters-nets"}
+  ]
+}

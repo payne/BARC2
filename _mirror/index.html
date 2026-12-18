@@ -1,0 +1,813 @@
+<html>
+<head>
+<title>BARC - Bellevue Amateur Radio Club</title>
+    <!-- Facebook metatags -->
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+	
+    <meta property="og:site_name" content="BARC - Bellevue Amateur Radio Club"/>
+    <meta property="og:title" content="BARC - Bellevue Amateur Radio Club"/>
+	<meta property="og:description" content="The Bellevue Amateur Radio Club Website"/>
+	<meta property="og:image" content="http://www.bellevuearc.org/images/barc_logo_lg.png" />
+    <meta property="og:url" content="http://www.bellevuearc.org"/>
+    
+	
+ <script src="https://unpkg.com/ical.js/dist/ical.es5.min.cjs"></script>
+
+<style media="screen" type="text/css">
+.MyGradientClass
+{
+min-height: 100%;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    background: #66b3ff;
+    background-repeat:no-repeat;
+    background: -webkit-linear-gradient( to left top, blue, white);
+    background: -moz-linear-gradient( to left top, blue, white);
+    background: -ms-linear-gradient( to left top, blue, white);
+    background: -o-linear-gradient( to left top, blue, white);
+    background: linear-gradient( to left top, blue, white);
+}
+</style>
+</head>
+<script type="text/javascript"> 
+<!-- 
+rssfeed_url = new Array(); 
+rssfeed_url[0]="https://www.google.com/alerts/feeds/14177136040180898241/4668224396367122707";  
+rssfeed_frame_width="100%"; 
+rssfeed_frame_height="300"; 
+rssfeed_scroll="on"; 
+rssfeed_scroll_step="6"; 
+rssfeed_scroll_bar="on"; 
+rssfeed_target="_blank"; 
+rssfeed_font_size="14"; 
+rssfeed_font_face=""; 
+rssfeed_border="on"; 
+rssfeed_css_url=""; 
+rssfeed_title="on"; 
+rssfeed_title_name="Amateur Radio News "; 
+rssfeed_title_bgcolor="#fff"; 
+rssfeed_title_color="#000"; 
+rssfeed_title_bgimage=""; 
+rssfeed_footer="off"; 
+rssfeed_footer_name="rss feed"; 
+rssfeed_footer_bgcolor="#fff"; 
+rssfeed_footer_color="#333"; 
+rssfeed_footer_bgimage=""; 
+rssfeed_item_title_length="120"; 
+rssfeed_item_title_color="#666"; 
+rssfeed_item_bgcolor="#fff"; 
+rssfeed_item_bgimage=""; 
+rssfeed_item_border_bottom="on"; 
+rssfeed_item_source_icon="off"; 
+rssfeed_item_date="on"; 
+rssfeed_item_description="on"; 
+rssfeed_item_description_length="150"; 
+rssfeed_item_description_color="#666"; 
+rssfeed_item_description_link_color="#333"; 
+rssfeed_item_description_tag="off"; 
+rssfeed_no_items="0"; 
+rssfeed_cache = "bb89053171820ecb6d2c3883057e1eca"; 
+//--> 
+</script> 
+
+<body bgcolor=white text=black  class="MyGradientClass">
+<style>
+    #calendar-marquee {
+        display: block !important;
+            width: 800px !important;
+            max-width: 100% !important;
+            min-width: 0 !important;
+        overflow: hidden;
+        white-space: nowrap;
+        padding: 10px 0;
+        background: #fff;
+		box-sizing: border-box;
+        position: relative;
+    }
+
+    #scroll-track {
+        display: inline-flex;
+        width: max-content;
+        /* Change "25s" to make it faster or slower */
+        animation: marqueeLoop 90s linear infinite; 
+    }
+
+    #calendar-marquee:hover #scroll-track {
+        animation-play-state: paused; /* Automatically pause on hover */
+    }
+
+    .event-ul {
+        display: inline-flex;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        gap: 60px;
+        padding-right: 60px;
+    }
+
+    .event-ul li {
+        white-space: nowrap;
+        flex-shrink: 0;
+        display: inline-block;
+    }
+
+    /* Infinite loop shift coordinates */
+    @keyframes marqueeLoop {
+        0% { transform: translate3d(0, 0, 0); }
+        100% { transform: translate3d(-50%, 0, 0); }
+			}
+		
+	.aligned-list li {
+    display: grid;
+    grid-template-columns: 320px 1fr; /* Forces the second column to start exactly at 320px */
+    gap: 10px; /* Adds consistent spacing between the columns */
+	}
+ 
+</style>
+<table border=0 cellpadding=25 valign=top style="border-radius:5px">
+<TR valign=top>
+<TD width=800 bgcolor=#EFEFEF valign=top style="border-radius:5px">
+
+  <table cellpadding=0 cellspacing=0 bgcolor=#66b3ff width=800 style=" border-radius:5px;">
+    <tr><td>
+    <img src="images/barc200.gif" style=" border-radius:5px;"/>
+    </td><td>
+    &nbsp;
+    </td><td>
+    <h1>Bellevue Amateur Radio Club</h1>
+  </td></tr>
+  
+  </table>
+
+  <table border=0 cellpadding=0 cellspacing=0 bgcolor=white width=100% >
+  <tr><td style="text-align:center; font-weight:bold; text-decoration:underline;">Upcoming Events for the Next 7 Days</td></tr>
+  <tr>
+  <td>
+  <div id="calendar-marquee">
+    <div id="scroll-track">
+        <!-- Target content layout container -->
+        <ul id="event-list" class="event-ul">
+            <li>Loading schedule...</li>
+        </ul>
+        <!-- Cloned twin bucket container -->
+        <ul id="event-list-clone" class="event-ul"></ul>
+    </div>
+</div>
+  </td>
+  </tr>
+  </table>
+
+  <table border=0 cellpadding=0 cellspacing=0 bgcolor=white style=" border-radius:5px;"><tr>
+    <td><img src="images/barc_logo.gif" width=200 height=186></td>
+    <td>&nbsp; </td>
+    <td>
+    <font face=verdana size=2>
+
+	<P>&nbsp;
+	<P>Bellevue ARC Board Meeting - The board of directors meets quarterly on the second Thursday of January, April, July & October. The exact time and location will be announced via the Groups.IO email reflector. 
+	All club members are welcome to attend.  Exceptions to this schedule will be emailed to club members and posted on the Groups.IO calendar.
+	<P>Bellevue ARC Member Meeting - A general membership meeting is held on the third Thursday of each month (except December) at 7:30 p.m. in the 
+	Masonic Lodge dining Hall (1910 Franklin St., Bellevue, NE) (4 blocks north of Mission Ave  / NE Highway 370). Look for funny-looking antennas on the cars in the parking lot and enter through the south door.
+    
+    <P>Bellevue ARC has an email reflector, calendar and file repository for club members on Groups.IO (<a href="https://groups.io/g/BellevueARC">https://groups.io/g/BellevueARC</a>).  
+	If you are a club member and haven't already received an invitation to join the reflector please go to <a href="https://groups.io/g/BellevueARC/join">https://groups.io/g/BellevueARC/join</a> to request access to the group.
+	 <P>&nbsp;
+	</font>
+    </td>
+  </tr>
+<tr>
+	<td colspan=3>
+<h1>Bellevue Amateur Radio Club (ARC) Mission Statement</h1>
+    <p>To advance the art, science, enjoyment, and utilization of Amateur Radio starting with Bellevue and expanding to other regions within the state by working in concert with ARRL Strategic Plans. Our radio spectrum reaches across state boundaries therefore our mission is to promote Amateur Radio wherever our signals are received.</p>
+
+    <h2>Bellevue ARC Vision Statement</h2>
+    <p>An amateur radio club growing +5% per year while promoting public awareness of the hobby and service while collaborating with other Ham clubs and local academic institutions to enhance STEAM curriculum and public service to the metro.</p>
+
+		 
+    <h2>Bellevue ARC Strategic Goals</h1>
+
+    <ul class="goal-list">
+        <li>Increase our membership by 5% per year through broad public outreach programs.</li>
+        <li>Publicize Amateur Radio activities and highlight the benefits of Amateur Radio through public focused activities and events such as Farmers Markets, County Fair Demo, State Fair Demo, School Round-up, etc.</li>
+        <li>Increase the number of Net Control Operators for both the Protocol and Tech Nets. New voices developing new skills.</li>
+        <li>Develop teamwork between Amateur Radio Operators and Sarpy County EOC to provide Amateur Radio Emergency Service (ARES) assistance as needed during emergencies and to execute frequent simulated emergency tests to hone skills.</li>
+        <li>Establish a monthly Protocol Net focused on a formal traffic net that includes a simulated repeater failure. (Transition to Simplex in the middle of the net. Relay traffic as necessary.)</li>
+    </ul>
+
+    <h2>Bellevue ARC Objectives</h2>
+
+    <ul>
+        <li>Develop monthly club programs for club member benefit: A public POTA each month with marketing outreach in advance: Mahoney, Platte River, Schramm. Louisville SR, someones garage, etc...</li>
+        <li>Develop monthly youth/adult outreach programs: JOTA, TDOTA, Kids Day on the Air, YOTA, etc.</li>
+        <li>Participate in all local parades as ARES support and “IN” the parade with a float marketing ARRL.</li>
+        <li>Execute the Radio Scouting program for Scouting (WWW.K2BSA.NET).</li>
+        <li>Participate in the June Field Day and January Winter Field Day with 3 month prior advertisement.</li>
+        <li>Ensure our Web Site is dynamic (not static) and contains updated information.</li>
+        <li>Leverage social media such as Facebook and the Omaha STEM Ecosystem.</li>
+        <li>Collaborate with other clubs and develop a dynamic ARES capability for the metro.</li>
+    </ul>
+	
+	<h2>Organizational alignment</h2>
+	 <ul>
+	<ul class="aligned-list">
+    <li><span class="title"><a href="https://www.arrl.org/" target="_blank">ARRL.org</a></span><span class="desc">ARRL HQ</span></li>
+    <li><span class="title"><a href="https://sites.google.com/view/arrl-midwest-division/home" target="_blank">ARRLMidwest.org</a></span><span class="desc">Midwest Division (IOWA, Missouri, Kansas, Nebraska)</span></li>
+    <li><span class="title"><a href="https://www.arrlne.org/" target="_blank">ARRLNE.org</a></span><span class="desc">Nebraska Section</span></li>
+    <li><span class="title">Bellevue Amateur Radio Club (BARC)</span><span class="desc">One of many Section Clubs</span></li>
+</ul>
+	</ul>
+	</td>
+</tr>
+</table>
+
+
+<br/>
+<!--  <P><h2>Spring Cleanup Sponsers:</h2>
+<br/>
+<table border=0 bgcolor=white cellpadding=0 cellspacing=5  style="border:2px solid black; padding:10px; border-radius:5px; text-align:center" >
+<tr>
+<td stye="width:33%">
+<a href="https://www.powerfilmsolar.com/"><img src="images/powerfilm-logo.png" style="width:260px; height:50px"></a>
+</td>
+<td stye="width:33%">
+<a href="http://www.n3fjp.com"><img src="images/N3FJP.png" style="width:260px; height:50px"></></a>
+</td>
+<td stye="width:33%">
+
+<a href="https://www.hamradiolicenseexam.com/"><img src="images/ham-test-online-logo.png" style="width:260px; height:50px"></></a>
+</td>
+</tr>
+
+<tr>
+<td><a href="http://baofengtech.com/"><img src="images/BaoFeng.png" style="width:260px; height:50px"></></a></td>
+<td><a href="http://www.bioennopower.com/"><img src="images/Bioenno.png" style="width:260px; height:50px"></></a></td>
+<td><a href="http://www.tigertronics.com/"><img src="images/TigerTronics.gif" style="width:260px; height:50px"></></a></td>
+</tr>
+
+<tr>
+<td  >
+<a href=" https://www.mfjenterprises.com/"><img src="images/MFJ.png" style="width:50%; height:50%"></></a>
+</td>
+<td >
+<a href=" https://www.dxengineering.com/"><img src="images/DXEng.png" style="width:50%; height:50%"></></a>
+</td>
+<td>
+<a href=" https://www.arrl.org"><img src="images/ARRL.png" style="width:260px; height:90px"></></a>
+</td>
+</tr>
+
+<tr>
+<td  >
+<a href=" http://www.cometantenna.com/"><img src="images/ncgcompany.png" style="width:50%; height:50%"></></a>
+</td>
+<td >
+<a href=" https://heilhamradio.com/"><img src="images/heilsound.png" style="width:50%; height:50%"></></a>
+</td>
+<td>
+<a href=" https://www.rtsystemsinc.com/default.asp"><img src="images/rtsystems.png" style="width:260px; height:90px"></></a>
+</td>
+</tr>
+
+<tr>
+<td  colspan=2>
+<a href=" https://www.hamradiodeluxe.com/"><img src="images/HamRadioDeluxeSoftwareLogo2Resize-min.webp" style="width:75%; height:75%" ></></a>
+</td>
+
+<td >
+<a href=" https://samlexamerica.com/"><img src="images/Samlex.png" ></></a>
+</td>
+</tr>
+
+</table> -->
+<br/>
+<!--//
+  <P><h2>Upcoming Club Event:</h2> 
+//-->
+
+
+
+
+
+
+
+  <P><h2>News and Announcements:</h2> 
+
+
+        <P>&nbsp; 
+<!-- end story block -->
+
+
+<!-- start story block -->
+
+<table border=0 bgcolor=white cellpadding=0 cellspacing=5 style="border:2px solid black; border-radius:5px;width:100%"><tr>
+<td><table cellpadding=0 cellspacing=0 style="width:100%"><tr><td><font face=verdana si
+ze=3>
+	<script type="text/javascript" src="//feed.surfing-waves.com/js/rss-feed.js"></script> 
+<!-- The link below helps keep this service FREE, and helps other people find the SW widget. Please be cool and keep it! Thanks. --> 
+<div style="color:#ccc;font-size:10px; text-align:right; width:230px;">powered by <a href="https://surfing-waves.com" rel="noopener" target="_blank" style="color:#ccc;">Surfing Waves</a></div> 
+<!-- end sw-rss-feed code -->
+				
+
+		   
+ 
+</font></td></tr>
+</table></td></tr></table></br></br>
+
+
+<table border=0 bgcolor=white cellpadding=0 cellspacing=5 style="border:2px solid black; border-radius:5px;width:100%"><tr><td><table cellpadding=0 cellspacing=0 style="width:100%"><tr><td><font face=verdana si
+ze=3>
+	<h4><center>Tom Huber Memorial NTS Traffic Team</center></h4><hr/>
+        <P style="text-align:center">
+		 
+		Refer to this link <a href=" https://nts2.arrl.org/ " target="_blank">What is NTS</a> to find about NTS. <br/><br/>
+		
+		
+		Go to this website to send a  Radiogram over the NTS for delivery. <a href=" https://nts2.arrl.org/radiogram/ " target="_blank"> Radiogram Portal</a><br/><br/>
+
+    NTS training starts the first Wednesday of each month at <a  href="https://NTS2.ARRL.ORG/VNTN-URL">https://NTS2.ARRL.ORG/VNTN-URL</a><br/><br/>
+
+		
+		For information contact Dudley KD0NMD &#75;&#68;&#48;&#78;&#77;&#68;&#64;&#65;&#82;&#82;&#76;&#46;&#78;&#69;&#84;
+
+		   
+ 
+</font></td></tr></table></td></tr></table></br></br>
+
+
+<table border=0 bgcolor=white cellpadding=0 cellspacing=5 style="border:2px solid black; border-radius:5px;width:100%"><tr><td><table cellpadding=0 cellspacing=0 style="width:100%"><tr><td><font face=verdana si
+ze=3>
+	<h4><center>Nebraska Youth Outreach</center></h4><hr/>
+        <P style="text-align:center">
+		 
+		Refer to this informational link about <a href="https://www.arrlne.org/youth-stem-and-mentoring" target="_blank">Youth Stem and Mentoring</a><br/><br/>
+		<hr/>
+		KN0BSA Mid-America Radio Scouting Group:  This group of Radio Scouters supports the Scouts America Radio Scouting program found at: <a href="WWW.K2BSA.NET" target="_blank"> WWW.K2BSA.NET </a>. <br/><br/> We support Council and Troop activity by teaching the Radio Merit Badge and providing hands-on activities such as radio transmitter "Fox Hunts", on-air activities such as Kids Day on the Air, and the annual Jamboree on the Air. <br/><br/> We support non-scouting youth organizations as well.  If your youth organization would like to gain some amateur radio experience and have fun with radio then email &#75;&#68;&#48;&#78;&#77;&#68;&#64;&#65;&#82;&#82;&#76;&#46;&#78;&#69;&#84; and make your request.
+		<br/><br/>
+		<a href="docs/Radio_2025.pdf" target="_blank">	<img src="images/pdficon.png" style="width:24px;height:24px;"  />&nbsp; Radio Merit Badge Manual </a>
+		<br/>
+		<a href="docs/Radio Merit Badge Requirements.pdf" target="_blank">	<img src="images/pdficon.png" style="width:24px;height:24px;"  />&nbsp; Radio Merit Badge Requirements </a>
+ 
+</font></td></tr></table></td></tr></table></br></br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table border=0 bgcolor=white cellpadding=0 cellspacing=5 style="border:2px solid black; border-radius:5px;width:100%"><tr><td><table cellpadding=0 cellspacing=0 style="width:100%"><tr><td><font face=verdana si
+ze=3>
+	<h4><center>Technician License Class </center></h4><hr/>
+        <P style="text-align:center">
+		 
+		Email <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#101;&#100;&#117;&#99;&#97;&#116;&#105;&#111;&#110;&#64;&#98;&#101;&#108;&#108;&#101;&#118;&#117;&#101;&#97;&#114;&#99;&#46;&#111;&#114;&#103;">&#101;&#100;&#117;&#99;&#97;&#116;&#105;&#111;&#110;&#64;&#98;&#101;&#108;&#108;&#101;&#118;&#117;&#101;&#97;&#114;&#99;&#46;&#111;&#114;&#103;</a> or call Dennis @ 402-690-2587 <br/>for more information or to be notified when classes are scheduled.</br> 
+		
+		
+
+		   
+ 
+</font></td></tr></table></td></tr></table></br></br>
+
+
+
+
+<!-- <table border=0 bgcolor=white cellpadding=0 cellspacing=5  style="border:2px solid black; border-radius:5px;width:100%">
+<tr>
+<td>
+<table  cellpadding=0 cellspacing=0 style="width:100%"><tr><td><font face=verdana size=3>
+	<h4><center>2024 Bellevue ARC Spring Cleanup (Canceled) <br/>
+	<table style='border-spacing: 5px 10px;'  >
+	<tr><td   style='border: 5px solid black; text-align:Center '>
+Sorry, The Spring Cleanup has been CANCELED
+</td>
+
+</tr>
+</table>
+
+
+
+	</center></h4><hr/>
+ <P style="text-align:center">
+
+
+
+ </p>
+ 
+
+
+		  </font></td></tr></table></td></tr></table><br/><br/> -->
+		  
+
+
+        <P>&nbsp; 
+<!-- end story block -->
+
+
+<table border=0 bgcolor=white cellpadding=0 cellspacing=5 style="border:2px solid black; border-radius:5px;width:100%"><tr><td><table cellpadding=0 cellspacing=0 style="width:100%"><tr><td><font face=verdana si
+ze=3>
+	<h4><center>Next VE Test Session(s)</center></h4><hr/>
+        <P>
+		ARRL test session locator: <a href="http://www.arrl.org/find-an-amateur-radio-license-exam-session">Find Session</a><br/><hr/><br/>
+		
+		
+		
+   <A HREF="mailto:&#75;&#67;&#48;&#89;&#75;&#78;&#64;&#99;&#111;&#120;&#46;&#110;&#101;&#116;"> Email Dennis Mitchell with any questions.</a><br/><br/>
+		   
+ 
+</font></td></tr></table></td></tr></table>
+
+
+
+
+
+
+
+
+<!-- start club government and detail -->
+  <P><h3>Officers:</h3>
+  
+  <P>
+<table style="font-size: 12px; border: 1px solid #CCC; font-family: Arial, Helvetica, sans-serif;">
+<thead>
+<tr>
+<th style="background-color: #104e8b; color: #fff; font-weight: bold;" colspan="5">BARC Board Contact info</th>
+</tr>
+<tr>
+<th style="background-color: #104e8b; color: #fff; font-weight: bold;">Call</th>
+<th style="background-color: #104e8b; color: #fff; font-weight: bold;">Name</th>
+<th style="background-color: #104e8b; color: #fff; font-weight: bold;">Position</th>
+<th style="background-color: #104e8b; color: #fff; font-weight: bold;">Phone</th>
+<th style="background-color: #104e8b; color: #fff; font-weight: bold;">Email</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">N0WQK</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">Mark</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">President</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">&#52;&#48;&#50;&#45;&#54;&#51;&#48;&#45;&#52;&#57;&#50;&#55;</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">&#110;&#x30;w&#x71;k&#x40;c&#111;&#x78;.&#x6e;e&#x74;</td>
+</tr>
+<tr>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">KD0NMD</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">Dudley</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">VP</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">&#52;&#48;&#50;&#45;&#50;&#57;&#49;&#45;&#55;&#56;&#56;&#55;</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">&#75;&#68;&#48;&#78;&#77;&#68;&#64;&#65;&#82;&#82;&#76;&#46;&#78;&#69;&#84;</td>
+</tr>
+<tr>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">KC0YKN</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">Dennis</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">Treasurer</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">&#52;&#48;&#50;&#45;&#54;&#57;&#48;&#45;&#50;&#53;&#56;&#55;</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">&#107;&#099;&#048;&#121;&#107;&#110;&#064;&#099;&#111;&#120;&#046;&#110;&#101;&#116;</td>
+</tr>
+<tr>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">W0TVS</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">Brad</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">Secretary</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">&#52;&#48;&#50;&#45;&#53;&#52;&#55;&#45;&#55;&#51;&#50;&#57;</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">&#098;&#114;&#097;&#100;&#099;&#097;&#115;&#101;&#064;&#099;&#111;&#120;&#046;&#110;&#101;&#116;</td>
+</tr>
+<tr>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">KE6DZD</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">Wayne</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">Property</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;"></td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;"></td>
+</tr>
+<tr>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;"></td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">Open</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">Spark Gap</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;"></td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;"></td>
+</tr>
+<tr>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;"></td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;"></td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">Communications</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;"></td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;"></td>
+</tr>
+<tr>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">KF0MFH</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">Mark</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">Trustee</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">&#053;&#050;&#048;&#045;&#057;&#055;&#055;&#045;&#054;&#050;&#050;&#050;</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">&#109;&#097;&#114;&#107;&#046;&#103;&#114;&#105;&#122;&#122;&#108;&#121;&#064;&#111;&#117;&#116;&#108;&#111;&#111;&#107;&#046;&#099;&#111;&#109;</td>
+</tr>
+<tr>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">KC0HLB</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">Barb</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">Courtesy</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">&#052;&#048;&#050;&#045;&#053;&#049;&#048;&#045;&#048;&#051;&#048;&#056;</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">&#x62;&#97;rb&#x77;&#x65;st&#x63;&#x6f;tt&#x40;&#x63;&#111;x&#x2e;&#x6e;&#101;t</td>
+</tr>
+<tr>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;"></td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;"></td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">Shirts &amp; Badges</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;"></td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;"></td>
+</tr>
+<tr>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">KC0YKN</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">Dennis</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">Education</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">&#52;&#48;&#50;&#45;&#54;&#57;&#48;&#45;&#50;&#53;&#56;&#55;</td>
+<td style="padding: 4px; margin: 3px; border: 1px solid #CCC;">&#x65;&#100;uc&#x61;&#x74;io&#x6e;&#x40;be&#x6c;&#x6c;&#101;v&#x75;&#x65;&#97;r&#x63;&#x2e;&#111;r&#x67;</td>
+</tr>
+</tbody>
+</table>
+  
+
+  <P>Talk to Us:  
+    <li>Bellevue ARC Repeater (W0WYV) – 147.390 Mhz, Plus (+) offset, PL: 131.8 hz
+    
+
+
+  <P>&nbsp;
+<!-- end club government and detail -->
+
+
+
+
+
+
+
+
+
+
+<!--//
+  <table border=0 bgcolor=white cellpadding=0 cellspacing=5><tr><td>
+    <font face=verdana size=3>
+
+    <P><img src="http://wiki.robotz.com/images/d/da/Arfieldday.png">
+
+    <P>2016 ARRL Field Day
+
+    <P>Field Day results will be posted on this link:
+    <li><a href="http://wiki.robotz.com/index.php/KB0SMX_Field_day_2016">KB0SMX Field day 2016</a> - Updates, Results, and Picutres (check back for updates!)
+
+    <P>Field Day was June 25 - 26, and the Plattsmouth Amateur Radio Club was set up at Young Memorial Park in Murray Nebraska. 
+//-->
+<!--//
+    <P>On field day amateur operators will strive to work as many stations as possible on any and all amateur bands (excluding the 60, 30, 17, and 12-meter bands) and to learn to operate in abnormal situations in less than optimal conditions. Field Day is open to all amateurs in the areas covered by the ARRL/RAC Field Organizations and countries within IARU Region 2.  Even with a technician class license an amateur operator can work HF bands with Extra class privileges under the club designation.
+
+    <P><img src="img/parcfielddaysite780.jpg" border=0 height=509 width=780>
+//-->
+<!--//
+    <P><a href="http://wiki.robotz.com/index.php/KB0SMX_Field_day_2016"><img src="img/fdpictureset01.jpg" border=0 width=780 height=527></a>
+
+    <P>On field day amateur operators will strive to work as many stations as possible on any and all amateur bands (excluding the 6
+0, 30, 17, and 12-meter bands) and to learn to operate in abnormal situations in less than optimal conditions.
+
+    <P>For more information on ham radio field day visit the <a href="http://www.arrl.org/field-day" target="_blank">ARRL Field Day Overview</a>.
+    <P>Find updates on the <a href="http://wiki.robotz.com/index.php/KB0SMX_Field_day_2016">KB0SMX Field day 2016</a>.
+
+    </font>
+
+  </td></tr></table>
+
+//-->
+
+
+  <P><h3>Local Amateur Radio NETs</h3>
+
+  <P>An amateur radio net is an "on radio" gathering of amateur radio operators.  A net may be formal or informal.  They reoccur at regular intervals on a schedule.  A net control operator is the individual presiding over the net that directs whose turn in order may speak.  A predetermined topic may be selected or there may be open discussion depending on the type of net.  Some nets serve a specific practical purpose while others are merely social.  Getting involved in a social net is a quick way to meet other hams and become familiar with the process of repeater or simplex operation. 
+
+  <li> <a href="http://wiki.robotz.com/index.php/EN21_Verified_Area_Nets">List of EN21 Verified Area Nets (link)</a>
+
+  <P>The Bellevue Amateur Radio Club official weekly net is the Bellevue Amateur Radio Club Protocol Net which takes 
+  place Mondays at 20:00 ( 8:00pm CST ).  The Protocol Net gives all area amateur radio operators the opportunity 
+  to participate and share traffic and announcements.  This is not a round table discussion net, it is a short net 
+  in which you check in and become informed of local radio related events.</P> 
+  
+  <P>Visit the <a href="http://barc.dbw.org/protocolnet/">Protocol Net Official Web page</a></P>
+
+  <P><h3>Local Amateur Web Sites:</h3>
+  <P>===club===
+  <li> <a href="http://www.kb0smx.org"> Plattsmouth Amateur Radio Club</a> - ''Plattsmouth, Bellevue and surrounding area''
+  <li> <a href="http://www.aksarbenarc.org/home/"> Ak-Sar-Ben Amateur Radio Club</a> - ''Omaha and surrounding area''
+  <li> <a href="https://swiradio.org/"> Southwest Iowa Amateur Radio Club</a> - ''including Council Bluffs Ia.''
+  <li> <a href="http://ptbn.dbw.org/">Nebraska/Iowa Promote the Band Club</a> - ''W-NE E-IA surrounding area.''
+  <li> <a href="http://www.w0yl.com/"> Story County Amateur Radio Club</a> - ''including Ames Ia.''
+  <li> <a href="https://sites.google.com/site/pawneearc/home"> Pawnee Amateur Radio Club</a> - ''including Columbus Ne.''
+  <li> <a href="http://n0neb.org/"> Nebraska Tricity Amateur Radio Club</a> - ''including Scottsbluff Ne.''
+
+  <P>===individual===
+  <li> <a href="http://www.w0dbw.com/"> Derek Winterstien W0DBW</a>
+  <li> <a href="https://www.youtube.com/shorts/EALbpue71eM"> Chris Boden, This is a great promotional video. </a>
+  <!--<li> <a href="http://www.rongaspard.com/"> Ron Gaspard KA0RG</a>-->
+  
+  
+  <P>===other===
+  <li> <a href="http://nephonenet.webs.com/"> Nebraska 3.982.00 Phone Net Group</a>
+  <li> <a href="http://ptbn.dbw.org/"> 220 / 1.25-meter Promote the Band Net</a> 
+  <li> <a href="https://sites.google.com/site/pawneearc/nebraska-net-info"> HF Net Info</a>
+  <li> <a href="http://qsl.net/w0oow/selected_nets.html"> Midwest Net Frequencies and Time</a>
+  <li> <a href="https://www.k8zt.com/home">K8ZT Amatuer Radio Resources</a>
+  <li> <a href="https://dcaresne.wixsite.com/dcaresne">Douglas County ARES/SKYWARN</a>
+  <P>&nbsp;
+
+ 
+  <P><h3>Join B.A.R.C.</h3>
+  Please consider joining and offering your contribution to our club.  The Bellevue Amateur Radio Club is an active part of the local radio community providing an excellent field day, radio education, regular meetings, events, and training.   New licensees may receive the first year membership for free.  This really is a great group of hams and we want you to be one of us.
+<br/>
+<a href="http://bellevuearc.org/docs/barc_membership.pdf" target="_blank"> Membership Registration Form</a>
+<br/>
+<P>If you'd like to join ARRL or renew an ARRL membership please print the affiliated club membership form and bring it to any club meeting.  The form is online at: <a href="https://www.arrl.org/files/file/2024%20Club%20Commission%20Reconciliation%20Form.pdf" > ARRL Affiliated Club Membership Application.</a> Copies are available at club meetings.<br/>
+
+For our newly licensed members I encourage you to join ARRL.  One reason to join is QST, the ARRL magazine.  It's an excellent source of information, and ARRL members can access an online archive of QST going back decades.
+<br>
+<center>
+<h3>Event Calendar<br>(Cursor over bold date to see details.)</h3>
+
+<iframe src="//localendar.com/public/leo555?style=M4&show_past=N" height=1170 width=730 marginheight=0 marginwidth=0 scrolling=no frameborder=0 border=0></iframe>
+<br/><br/>
+<!-- Default Statcounter code for Bellevuearc.org
+http://bellevuearc.org -->
+<script type="text/javascript">
+var sc_project=11391877; 
+var sc_invisible=0; 
+var sc_security="051db12f"; 
+var scJsHost = "https://";
+document.write("<sc"+"ript type='text/javascript' src='" +
+scJsHost+
+"statcounter.com/counter/counter.js'></"+"script>");
+</script>
+<noscript><div class="statcounter"><a title="Web Analytics"
+href="https://statcounter.com/" target="_blank"><img
+class="statcounter"
+src="https://c.statcounter.com/11391877/0/051db12f/0/"
+alt="Web Analytics"
+referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
+<!-- End of Statcounter Code -->
+
+
+</center>
+  <font face=ariel size=2>
+  <P>Contents Copyright BARC 2018. <BR>
+Webmasters: Leonard Parkison KD0QFE - Derek Winterstien W0DBW
+  </font>
+
+  </font></span>
+<br/>
+  </TD><td width=200 valign=top>
+
+    
+
+
+    <P>&nbsp;    
+
+   <!-- START - MORE ABOUT PAGE -->
+   <table border=0 cellpadding=0 cellspacing=0 bgcolor=#404040  style="border-radius:5px; color:white;">
+   <tr><td style="text-align:center;">More About Amateur Radio</td></tr>
+   <tr><td>
+       <a href="links.html"><div
+    ><p><img src="images/links.jpg" width=200 height=186></a></div>
+	</td></tr>
+	<tr><td>&nbsp;</td></tr>
+	</table>
+   <!-- END - MORE ABOUT PAGE -->
+  
+    <P>&nbsp;    
+
+   <!-- START - PROTOCOL NET AD BLOCK -->
+   <table border=0 cellpadding=0 cellspacing=0 style="border-radius:5px; color:white;">
+   <tr><td>    <a href="http://barc.dbw.org/protocolnet/"><div
+    ><p><img src="images/ourclubnetblock200x200v2.gif" width=200 height=200></a></div></td></tr>
+    <tr><td><font color=black>Join us for the BARC Protocol Net, Monday Evening at 8!</font></td></tr>
+    </table>
+    <!-- END - PROTOCOL NET AD BLOCK -->
+    
+    <P>&nbsp;    
+
+   <!-- START - 3900 TRADERNET AD BLOCK -->
+   <table border=0 cellpadding=0 cellspacing=0 style="border-radius:5px; color:white;">
+   <tr><td>    <a href="http://www.3900club.com/trader-net.php" target="_blank"><div
+    ><p><img src="images/3900clubbanner.jpg" width=200 height=186></a></div></td></tr>
+    </table>
+    <!-- END - 3900 TRADERNET AD BLOCK -->
+    
+    <P>&nbsp;    
+
+    <!-- START - LOCAL EN21 AREA NETS PLUG -->
+    <p><a href="http://wiki.robotz.com/index.php/EN21_Verified_Area_Nets"><img src="images/en21nets.gif" width=200 height=436 border=0></a>
+    <!-- END - LOCAL EN21 AREA NETS PLUG -->
+
+    <P>&nbsp;    
+
+    <!-- START - SWIARC SWAPNET AD BLOCK -->
+    <table border=0 cellpadding=0 cellspacing=0 bgcolor=#404040 style="border-radius:5px"><tr><td>
+    <p><a href="https://swiradio.org/calendar-of-events/"><img src="images/swiarcswapnet.jpg" width=200 height=186></a></div></td></tr>
+	  <!-- end - SWIARC SWAPNET AD BLOCK -->
+    </table>
+
+ <script>
+        // Replace with your copied Groups.io "Subscribe to Calendar" URL
+        const icalUrl = 'https://groups.io/ics/718262/6087073844835458013/feed.ics'; 
+        
+        // Use a CORS proxy if fetching directly from the browser is blocked
+      var proxyUrl = './feed.ics';
+let scrollInterval = null;
+    fetch(proxyUrl)
+    .then(response => response.text())
+    .then(data => {
+        // Step 1: Deep JSON-jCal cleaning to fix ical.js version 2.2.1 validation bugs
+        const cleanedText = data.replace(/T::/g, 'T000000');
+        const jcalData = JSON.parse(
+            JSON.stringify(ICAL.parse(cleanedText)), 
+            (key, value) => {
+                if (typeof value === 'string' && value.includes('T::')) {
+                    return value.replace('T::', 'T00:00:00');
+                }
+                return value;
+            }
+        );
+
+        const comp = new ICAL.Component(jcalData);
+        const vevents = comp.getAllSubcomponents('vevent');
+        
+        const now = new Date();
+        const maxFutureDate = new Date();
+        maxFutureDate.setDate(maxFutureDate.getDate() + 30);
+        const icalMaxTime = ICAL.Time.fromJSDate(maxFutureDate);
+
+        const events = [];
+
+        // Step 2: Extract events defensively
+        vevents.forEach(vevent => {
+            try {
+                const dtstartProp = vevent.getFirstProperty('dtstart');
+                if (!dtstartProp) return;
+				
+				let rawSummary = vevent.getFirstPropertyValue('summary') || "Untitled Event";
+                let summaryProp = rawSummary.replace('[BellevueARC]', '').trim();
+                const isRecurring = vevent.hasProperty('rrule');
+
+                if (isRecurring) {
+                    const expander = new ICAL.RecurExpansion({
+                        component: vevent,
+                        dtstart: dtstartProp.getFirstValue()
+                    });
+
+                    let nextTime;
+                    while ((nextTime = expander.next()) && nextTime.compare(icalMaxTime) <= 0) {
+                        const instanceDate = nextTime.toJSDate();
+                        if (instanceDate >= now) {
+                            events.push({ summary: summaryProp, startDate: instanceDate });
+                        }
+                    }
+                } else {
+                    const jsDate = dtstartProp.getFirstValue().toJSDate();
+                    if (jsDate >= now) {
+                        events.push({ summary: summaryProp, startDate: jsDate });
+                    }
+                }
+            } catch (eventError) {
+                console.warn("Skipping an unreadable event container:", eventError.message);
+            }
+        });
+
+        // Step 3: Sort chronologically and take up to 15 items
+        const upcomingEvents = events
+            .sort((a, b) => a.startDate - b.startDate)
+            .slice(0, 7); 
+
+        const primaryList = document.getElementById('event-list');
+        const cloneList = document.getElementById('event-list-clone');
+
+        if (upcomingEvents.length === 0) {
+            const noEventsHtml = '<li>No upcoming events scheduled.</li>';
+            primaryList.innerHTML = noEventsHtml;
+            cloneList.innerHTML = noEventsHtml;
+        } else {
+            let htmlContent = '';
+            upcomingEvents.forEach(e => {
+                htmlContent += `<li><strong>${e.summary}</strong> - ${e.startDate.toLocaleString()}</li>`;
+            });
+
+            // Inject the identical html string into both containers simultaneously
+            primaryList.innerHTML = htmlContent;
+            cloneList.innerHTML = htmlContent;
+        }
+    })
+    .catch(err => {
+        const errorHtml = '<li>&nbsp;&nbsp;Events Unavailable. Please Check Back Later</li>';
+        document.getElementById('event-list').innerHTML = errorHtml;
+        console.error("Fatal exception:", err);
+    });
+    </script>
+
+	</body>
+	</html>

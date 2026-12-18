@@ -1,0 +1,9 @@
+_model: page
+---
+_template: calendar.html
+---
+title: Calendar
+---
+summary: Meetings, nets, classes and events from the club's Groups.IO calendar.
+---
+body:

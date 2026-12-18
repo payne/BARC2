@@ -1,0 +1,28 @@
+{
+  "name": "Bellevue Amateur Radio Club",
+  "short_name": "BARC",
+  "tagline": "Ham radio in Bellevue, Nebraska: learn, get licensed, get on the air, and serve the community.",
+  "watermark": "DRAFT WIP December 2026",
+  "location": "Bellevue, NE",
+  "og_description": "The Bellevue Amateur Radio Club Website",
+  "og_image": "http://www.bellevuearc.org/images/barc_logo_lg.png",
+  "og_url": "http://www.bellevuearc.org",
+  "copyright": "Contents Copyright BARC 2018.",
+  "webmasters": [
+    "Leonard Parkison KD0QFE",
+    "Derek Winterstien W0DBW"
+  ],
+  "groups_io": {
+    "url": "https://groups.io/g/BellevueARC",
+    "join_url": "https://groups.io/g/BellevueARC/join",
+    "description": "Bellevue ARC has an email reflector, calendar and file repository for club members on Groups.IO. If you are a club member and haven't already received an invitation to join the reflector, request access to the group."
+  },
+  "calendar_iframe": "//localendar.com/public/leo555?style=M4&show_past=N",
+  "ics_feed": "feed.ics",
+  "ics_subscribe_url": "https://groups.io/ics/718262/6087073844835458013/feed.ics",
+  "ical_js": "https://unpkg.com/ical.js/dist/ical.es5.min.cjs",
+  "statcounter": {
+    "project": 11391877,
+    "security": "051db12f"
+  }
+}

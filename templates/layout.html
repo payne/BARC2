@@ -1,0 +1,78 @@
+{% from "macros.html" import href %}
+{% set site = bag('site') %}
+{% set nav = bag('nav') %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{% if this.path == '/' %}{{ site.name }} ({{ site.short_name }}){% else %}{{ this.title }} | {{ site.short_name }}{% endif %}{% endblock %}</title>
+  <meta name="description" content="{{ this.summary or site.og_description }}">
+  <meta property="og:site_name" content="{{ site.name }}">
+  <meta property="og:title" content="{{ this.title }}">
+  <meta property="og:description" content="{{ this.summary or site.og_description }}">
+  <meta property="og:image" content="{{ site.og_image }}">
+  <meta property="og:url" content="{{ site.og_url }}">
+  <meta name="theme-color" content="#0b2545">
+  <link rel="icon" href="{{ '/images/barc_logo.gif'|url }}">
+  <link rel="alternate" type="text/calendar" title="BARC calendar" href="{{ site.ics_subscribe_url }}">
+  <link rel="stylesheet" href="{{ '/static/style.css'|url }}">
+  {% block head %}{% endblock %}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+{% if site.watermark %}<div class="watermark" aria-hidden="true"><span>{{ site.watermark }}</span></div>{% endif %}
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="{{ '/'|url }}">
+      <img src="{{ '/images/barc_logo.gif'|url }}" alt="" width="48" height="45">
+      <span><strong>{{ site.short_name }}</strong><small>{{ site.name }}</small></span>
+    </a>
+    <a class="btn btn-accent nav-cta" href="{{ href(nav.cta.path) }}">{{ nav.cta.title }}</a>
+  </div>
+  <nav class="site-nav" aria-label="Main">
+    <ul class="wrap">
+    {% for item in nav['items'] %}
+      {% set active = (item.path == '/' and this.path == '/') or (item.path != '/' and this.path.rstrip('/') == item.path.rstrip('/')) %}
+      <li><a href="{{ href(item.path) }}"{% if active %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+    {% endfor %}
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+{% block body %}{% endblock %}
+</main>
+
+{% set member = bag('meetings.meetings')|selectattr('id', 'equalto', 'member')|first %}
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h2>{{ site.name }}</h2>
+      <p>{{ member.title }}s: {{ member.schedule }}, {{ member.time }}<br>{{ member.venue }}, {{ member.address }}</p>
+      <p><a href="{{ site.groups_io.url }}">Groups.IO reflector &amp; calendar</a></p>
+    </div>
+    <div>
+      <h2>On the air</h2>
+      {% for r in bag('repeaters.repeaters') if r.club %}
+        <p>{{ r.call }} {{ r.frequency_mhz }} MHz {{ r.offset }}, PL {{ r.pl_tone_hz }}</p>
+      {% endfor %}
+      {% set pn = bag('nets.protocol_net') %}
+      <p>{{ pn.day }} Protocol Net, {{ pn.time }}</p>
+    </div>
+    <div>
+      <h2>Explore</h2>
+      <ul class="plain">
+      {% for item in nav['items'][1:] %}<li><a href="{{ href(item.path) }}">{{ item.title }}</a></li>{% endfor %}
+      </ul>
+    </div>
+  </div>
+  <div class="wrap fine">{{ site.copyright }} Webmasters: {{ site.webmasters|join(' · ') }}</div>
+</footer>
+
+<script>window.BARC = {ics: "{{ ('/' ~ site.ics_feed)|url }}"};</script>
+{% block scripts %}{% endblock %}
+<script src="{{ site.ical_js }}" defer></script>
+<script src="{{ '/static/events.js'|url }}" defer></script>
+</body>
+</html>
