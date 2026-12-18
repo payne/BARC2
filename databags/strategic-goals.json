@@ -30,7 +30,7 @@
     },
     {
       "text": "Participate in the June Field Day and January Winter Field Day with 3 month prior advertisement.",
-      "active": true,
+      "active": false,
       "reason": "Status not yet reviewed."
     },
     {
@@ -40,12 +40,12 @@
     },
     {
       "text": "Leverage social media such as Facebook and the Omaha STEM Ecosystem.",
-      "active": true,
+      "active": false,
       "reason": "Status not yet reviewed."
     },
     {
       "text": "Collaborate with other clubs and develop a dynamic ARES capability for the metro.",
-      "active": true,
+      "active": false,
       "reason": "Status not yet reviewed."
     }
   ]
