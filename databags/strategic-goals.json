@@ -1,4 +1,5 @@
 {
+  "_objectives_help": "Each objective: text; active (false = shown struck through); reason (shown when hovering or tapping the objective).",
   "goals": [
     "Increase our membership by 5% per year through broad public outreach programs.",
     "Publicize Amateur Radio activities and highlight the benefits of Amateur Radio through public focused activities and events such as Farmers Markets, County Fair Demo, State Fair Demo, School Round-up, etc.",
@@ -7,13 +8,45 @@
     "Establish a monthly Protocol Net focused on a formal traffic net that includes a simulated repeater failure. (Transition to Simplex in the middle of the net. Relay traffic as necessary.)"
   ],
   "objectives": [
-    "Develop monthly club programs for club member benefit: A public POTA each month with marketing outreach in advance: Mahoney, Platte River, Schramm. Louisville SR, someones garage, etc...",
-    "Develop monthly youth/adult outreach programs: JOTA, TDOTA, Kids Day on the Air, YOTA, etc.",
-    "Participate in all local parades as ARES support and “IN” the parade with a float marketing ARRL.",
-    "Execute the Radio Scouting program for Scouting (WWW.K2BSA.NET).",
-    "Participate in the June Field Day and January Winter Field Day with 3 month prior advertisement.",
-    "Ensure our Web Site is dynamic (not static) and contains updated information.",
-    "Leverage social media such as Facebook and the Omaha STEM Ecosystem.",
-    "Collaborate with other clubs and develop a dynamic ARES capability for the metro."
+    {
+      "text": "Develop monthly club programs for club member benefit: A public POTA each month with marketing outreach in advance: Mahoney, Platte River, Schramm. Louisville SR, someones garage, etc...",
+      "active": true,
+      "reason": "Club VP, Matt N3PAY, and others are actively developing monthly technical presentations that include both lightning talks and longer presentations."
+    },
+    {
+      "text": "Develop monthly youth/adult outreach programs: JOTA, TDOTA, Kids Day on the Air, YOTA, etc.",
+      "active": false,
+      "reason": "No volunteers."
+    },
+    {
+      "text": "Participate in all local parades as ARES support and “IN” the parade with a float marketing ARRL.",
+      "active": true,
+      "reason": "Status not yet reviewed."
+    },
+    {
+      "text": "Execute the Radio Scouting program for Scouting (WWW.K2BSA.NET).",
+      "active": true,
+      "reason": "Status not yet reviewed."
+    },
+    {
+      "text": "Participate in the June Field Day and January Winter Field Day with 3 month prior advertisement.",
+      "active": true,
+      "reason": "Status not yet reviewed."
+    },
+    {
+      "text": "Ensure our Web Site is dynamic (not static) and contains updated information.",
+      "active": true,
+      "reason": "Status not yet reviewed."
+    },
+    {
+      "text": "Leverage social media such as Facebook and the Omaha STEM Ecosystem.",
+      "active": true,
+      "reason": "Status not yet reviewed."
+    },
+    {
+      "text": "Collaborate with other clubs and develop a dynamic ARES capability for the metro.",
+      "active": true,
+      "reason": "Status not yet reviewed."
+    }
   ]
 }

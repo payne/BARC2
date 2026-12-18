@@ -255,6 +255,20 @@ a.tel { white-space: nowrap; }
   .js .stacked td:first-child { font-weight: 700; color: var(--navy); }
 }
 
+/* About: objectives with status + reason tooltip (databags/strategic-goals.json) */
+.objective { cursor: help; border-radius: 6px; outline-offset: 3px; }
+.objective:hover, .objective:focus-visible { background: rgba(19, 49, 92, .06); }
+.objective.inactive { color: var(--muted); }
+.objective.inactive s { text-decoration-thickness: 2px; text-decoration-color: rgba(85, 93, 107, .8); }
+.check-list li.inactive::before { content: "✕"; color: var(--muted); }
+.objective::after { content: attr(data-reason); position: absolute; z-index: 20; left: 1.8rem; right: 0; top: calc(100% + .35rem);
+  padding: .55rem .8rem; border-radius: 8px; background: var(--navy); color: #fff; font-size: .9rem; line-height: 1.4;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, .25); opacity: 0; visibility: hidden; transition: opacity .15s; pointer-events: none; }
+.objective.inactive::after { background: #5b2a2a; }
+.objective:hover::after, .objective:focus::after { opacity: 1; visibility: visible; }
+.small-note { font-size: .9rem; margin-top: .5rem; }
+@media print { .objective::after { display: none; } }
+
 /* "Site updated" popup */
 .update-toast { position: fixed; z-index: 60; left: 50%; bottom: 1rem; transform: translateX(-50%); width: max-content; max-width: calc(100% - 2rem);
   display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; padding: .8rem 1rem .8rem 1.2rem; border-radius: var(--radius);

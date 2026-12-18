@@ -96,3 +96,18 @@
   a simulated new deploy showed the popup and Reload loaded the new page; the full-reload button cleared all caches.
 - Note (not changed): events.js logs "Skipping unreadable event" for 12 feed.ics events with an empty time ("…T::").
 - README: PWA section. Committed, pushed, checked the live deploy.
+
+### Prompt — 10:29
+> Some of the club's objectives are not actively being worked.  Enhance the json that stores that list to indicte if an objective is active.  If an objective is not active, it should be rendered with strike through in the browser.  For example on https://payne.github.io/BARC2/about/ the objective "Develop monthly youth/adult outreach programs: JOTA, TDOTA, Kids Day on the Air, YOTA, etc." is not active.  When an objective is not active there should be a reason that is displayed when the mouse hovers over it.  The reason for the outreach programs being in active is "no volunteers.".   For each active objective there should also be a reason.  For example for "Develop monthly club programs for club member benefit" has a reason of "Club VP, Matt N3PAY, and others are actively developing monthly technical presentations that include both lighting talks and longer presentations."
+
+### Actions
+- `databags/strategic-goals.json`: each objective is now `{text, active, reason}` (plus a `_objectives_help` note).
+  Youth/adult outreach → `active: false`, "No volunteers."; monthly club programs → active, with the given reason
+  (typo "lighting talks" corrected to "lightning talks"). The other 6 have no status given yet: left `active: true`
+  with reason "Status not yet reviewed." for the club to fill in.
+- `templates/about.html`: inactive objectives render inside `<s>` (strike-through), muted, with ✕ instead of ✓; every
+  objective shows its reason in a tooltip on hover, and on keyboard focus/tap (tabindex) so it also works on phones.
+  Screen readers get "Active/Not active: reason". A note under the list explains the strike-through.
+- `assets/static/style.css`: objective tooltip styles (navy for active, dark red for inactive; hidden in print).
+- Verified in Chromium (puppeteer): the inactive item has `line-through`, and hovering shows "No volunteers." and the VP reason.
+  Committed and pushed; GitHub Pages rebuilds automatically.

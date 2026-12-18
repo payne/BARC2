@@ -24,7 +24,15 @@
     </div>
     <div>
       <h2>Objectives</h2>
-      <ul class="check-list">{% for o in sg.objectives %}<li>{{ o }}</li>{% endfor %}</ul>
+      <ul class="check-list objectives">
+      {% for o in sg.objectives %}
+        <li class="objective{% if not o.active %} inactive{% endif %}" tabindex="0" data-reason="{{ o.reason }}" aria-describedby="obj-reason-{{ loop.index }}">
+          {% if o.active %}{{ o.text }}{% else %}<s>{{ o.text }}</s>{% endif %}
+          <span class="visually-hidden" id="obj-reason-{{ loop.index }}">{{ 'Active' if o.active else 'Not active' }}: {{ o.reason }}</span>
+        </li>
+      {% endfor %}
+      </ul>
+      <p class="muted small-note">Struck-through objectives are not being worked right now. Hover over (or tap) an objective to see why.</p>
     </div>
   </div>
 </section>
