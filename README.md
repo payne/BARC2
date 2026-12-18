@@ -3,6 +3,12 @@
     lektor server              # preview at http://localhost:5000
     lektor build -O build      # static output
 
+**Repo:** https://github.com/payne/BARC2 · **Live (draft):** https://payne.github.io/BARC2/
+
+Every push to `main` rebuilds and redeploys GitHub Pages (`.github/workflows/pages.yml`, Pages source = GitHub Actions).
+To redeploy without a change: `gh workflow run pages.yml`. The "DRAFT WIP December 2026" watermark on every page
+comes from `watermark` in `databags/site.json`; set it to `""` to remove it.
+
 ## Pages
 | URL | Template | Main data |
 |---|---|---|

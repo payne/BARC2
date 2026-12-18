@@ -53,3 +53,19 @@
 - `assets/static/style.css`: log styles (cards, accent quote for the prompt, print rules).
 - `CLAUDE.md`: logging rule now names this format (with a time on each prompt) so the About page keeps parsing it; README updated.
 - Verified with `lektor build` and a headless screenshot of /about/.
+
+### Prompt — 09:42
+> Create a BARC2 github repo, push this code to it and serve it using github pages.   Setup the repo so that any change will rebuild the github pages.   Add a watermark to all pages that says DRAFT WIP December 2026.
+
+### Actions
+- Watermark: `watermark: "DRAFT WIP December 2026"` in `databags/site.json`. `layout.html` renders it, when set, as a
+  fixed, rotated, translucent red overlay (`.watermark` in style.css; `pointer-events: none`, `aria-hidden`) on every page.
+  The first size was clipped, so I shrank it (5.5vw) and checked it in desktop and 390px mobile screenshots.
+- `git init` (branch `main`), first commit, and `gh repo create BARC2 --public --push` → https://github.com/payne/BARC2
+  (public, because Pages on a free account needs a public repo).
+- Enabled Pages with GitHub Actions as the source (`POST /repos/payne/BARC2/pages build_type=workflow`). The existing
+  `pages.yml` runs on every push to `main` (plus manual `workflow_dispatch`) and builds with Lektor, which also installs the local claude-log plugin.
+- First run: build and deploy both succeeded. https://payne.github.io/BARC2/ returns 200 for /, /about/ (3 log entries),
+  /calendar/, CSS, JS and feed.ics. A live screenshot shows styles, relative URLs and the watermark working under /BARC2/.
+- README: repo/live links, auto-deploy notes, how to remove the watermark. Committed and pushed this log entry to
+  check the automatic rebuild.
