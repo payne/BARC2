@@ -9,9 +9,11 @@
   "og_url": "http://www.bellevuearc.org",
   "copyright": "Contents Copyright BARC 2018.",
   "webmasters": [
+    "Matt N3PAY with Claude.ai",
     "Leonard Parkison KD0QFE",
     "Derek Winterstien W0DBW"
   ],
+  "repo_url": "https://github.com/payne/BARC2",
   "groups_io": {
     "url": "https://groups.io/g/BellevueARC",
     "join_url": "https://groups.io/g/BellevueARC/join",

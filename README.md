@@ -40,3 +40,15 @@ schedule text is shown instead.
 `packages/claude-log/` is a local Lektor plugin (Lektor installs it automatically on build) that parses
 `claude-log.md` and gives templates `claude_log()`: entries newest first, with the prompt and actions rendered as HTML.
 `about.html` shows them as collapsible `<details>` sections; `assets/static/log.js` adds search and Expand/Collapse all.
+
+## PWA / offline
+- `assets/manifest.webmanifest` + `assets/icons/` (generated from `barc_logo.gif`) make the site installable.
+- `packages/barc-pwa/` (local Lektor plugin) runs after every build (after prune, which would otherwise delete these files) and writes:
+  - `data/<databag>.json` for every databag plus `data/build.json` (git hash, last-update time). The service worker
+    precaches them, so the club's JSON data is kept in the browser's Cache Storage;
+  - `sw.js` from `packages/barc-pwa/sw.template.js`, listing every built file except PDFs (those are cached when first opened).
+    Its version is a hash of the site's content, so any change makes a new service worker.
+- `assets/static/pwa.js`: hamburger menu (below 1024px), stacked table cards on phones (below 600px), service-worker
+  registration, the "website has been updated → Reload" popup, and the About page's "Reload the whole site" button
+  (unregisters the worker, clears caches and storage, reloads).
+- The About page shows the last-update time (git commit time, in America/Chicago) and short git hash via `build_info()`.

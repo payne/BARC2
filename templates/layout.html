@@ -14,6 +14,11 @@
   <meta property="og:image" content="{{ site.og_image }}">
   <meta property="og:url" content="{{ site.og_url }}">
   <meta name="theme-color" content="#0b2545">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="manifest" href="{{ '/manifest.webmanifest'|url }}">
+  <link rel="apple-touch-icon" href="{{ '/icons/apple-touch-icon.png'|url }}">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
   <link rel="icon" href="{{ '/images/barc_logo.gif'|url }}">
   <link rel="alternate" type="text/calendar" title="BARC calendar" href="{{ site.ics_subscribe_url }}">
   <link rel="stylesheet" href="{{ '/static/style.css'|url }}">
@@ -28,9 +33,14 @@
       <img src="{{ '/images/barc_logo.gif'|url }}" alt="" width="48" height="45">
       <span><strong>{{ site.short_name }}</strong><small>{{ site.name }}</small></span>
     </a>
-    <a class="btn btn-accent nav-cta" href="{{ href(nav.cta.path) }}">{{ nav.cta.title }}</a>
+    <div class="bar-actions">
+      <a class="btn btn-accent nav-cta" href="{{ href(nav.cta.path) }}">{{ nav.cta.title }}</a>
+      <button type="button" class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-text">Menu</span>
+      </button>
+    </div>
   </div>
-  <nav class="site-nav" aria-label="Main">
+  <nav class="site-nav" id="site-nav" aria-label="Main">
     <ul class="wrap">
     {% for item in nav['items'] %}
       {% set active = (item.path == '/' and this.path == '/') or (item.path != '/' and this.path.rstrip('/') == item.path.rstrip('/')) %}
@@ -70,9 +80,10 @@
   <div class="wrap fine">{{ site.copyright }} Webmasters: {{ site.webmasters|join(' · ') }}</div>
 </footer>
 
-<script>window.BARC = {ics: "{{ ('/' ~ site.ics_feed)|url }}"};</script>
+<script>window.BARC = {ics: "{{ ('/' ~ site.ics_feed)|url }}", sw: "{{ '/sw.js'|url }}"};</script>
 {% block scripts %}{% endblock %}
 <script src="{{ site.ical_js }}" defer></script>
 <script src="{{ '/static/events.js'|url }}" defer></script>
+<script src="{{ '/static/pwa.js'|url }}" defer></script>
 </body>
 </html>

@@ -69,3 +69,30 @@
   /calendar/, CSS, JS and feed.ics. A live screenshot shows styles, relative URLs and the watermark working under /BARC2/.
 - README: repo/live links, auto-deploy notes, how to remove the watermark. Committed and pushed this log entry to
   check the automatic rebuild.
+
+### Prompt — 10:05
+> Site should be more responsive.  The menu in the top bar should go into a hamburger menu or bento box menu when the screen is small.  Make the website a PWA so it will work offline.  Cache the json data somewhere in the local browser.  When the site is updated there should be a popup that it's been udated and the user can click to reload.  In the about page there should be a button to totally reload the site.  The about page should have a date time stamp (central time -- same as Bellevue, NE) and short git hash of the last update of the site.  In the footer add Matt N3PAY with Claude.ai at the front of the list of web masters.
+
+### Actions
+- **Hamburger menu:** below 1024px the main menu folds behind a "Menu" button (icon only below 400px) next to Join BARC. It opens as a
+  full-width list; closes on link click, Escape or when the screen widens; `aria-expanded`/`aria-controls`. Without JS the menu stays visible.
+  The header is now sticky at all sizes.
+- **Responsive tables:** on phones (<600px) every table becomes stacked cards with the column labels taken from the headings
+  (pwa.js). Phone numbers never wrap. Checked all 10 pages at 360/768/1024/1440px: no horizontal overflow (only the
+  third-party month calendar scrolls inside its own box, as before).
+- **PWA:** `assets/manifest.webmanifest`, icons in `assets/icons/` (192/512/apple-touch, upscaled from the 116px logo),
+  manifest/theme/apple meta tags in layout.html.
+- New local plugin `packages/barc-pwa/`: `build_info()` (short git hash + commit time in America/Chicago); after
+  build+prune it writes `data/*.json` (all databags + build.json) and `sw.js` (from `sw.template.js`). The service worker
+  precaches all pages/CSS/JS/images/JSON/feed.ics with `cache: 'reload'` (skipping GitHub Pages' 10-minute HTTP cache), serves
+  cache-first, caches PDFs and ical.js on first use and shows an offline page for unsaved pages. Its version is a content hash.
+- **Update popup:** `assets/static/pwa.js` checks for a new worker on load, when the tab becomes visible and hourly. When one
+  is waiting it shows "The BARC website has been updated. [Reload]"; clicking activates the new version and reloads.
+- **About page:** new "This website" block: Last updated (Central time), Version (short hash linked to the GitHub commit), and a
+  "Reload the whole site" button that unregisters the worker, deletes all caches and storage, and reloads.
+- **Footer:** `webmasters` in site.json now starts with "Matt N3PAY with Claude.ai" (footer and About page). Also added `repo_url`.
+- Verified with puppeteer-core + Chromium against a local copy served under /BARC2/ (like GitHub Pages): SW controls the page,
+  59 files precached incl. data/site.json; offline navigation to Repeaters & Nets and About works, and data/site.json reads offline;
+  a simulated new deploy showed the popup and Reload loaded the new page; the full-reload button cleared all caches.
+- Note (not changed): events.js logs "Skipping unreadable event" for 12 feed.ics events with an empty time ("…T::").
+- README: PWA section. Committed, pushed, checked the live deploy.

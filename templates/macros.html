@@ -15,7 +15,7 @@
 {%- endmacro %}
 
 {% macro phone_link(num) -%}
-<a href="{{ obfuscate('tel:' ~ num) }}">{{ obfuscate(num) }}</a>
+<a class="tel" href="{{ obfuscate('tel:' ~ num) }}">{{ obfuscate(num) }}</a>
 {%- endmacro %}
 
 {% macro page_header(page) -%}

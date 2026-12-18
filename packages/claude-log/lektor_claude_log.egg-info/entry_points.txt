@@ -1,2 +1,0 @@
-[lektor.plugins]
-claude-log = lektor_claude_log:ClaudeLogPlugin

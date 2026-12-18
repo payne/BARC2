@@ -69,7 +69,23 @@
     </div>
   {% endfor %}
   </div>
-  <p class="muted">Website maintained by {{ site.webmasters|join(' and ') }}.</p>
+  <p class="muted">Website maintained by {{ site.webmasters|join(', ') }}.</p>
+</div>
+
+<div class="wrap section" id="site-version">
+  <h2>This website</h2>
+  {% set bi = build_info() %}
+  <dl class="site-version">
+    <dt>Last updated</dt>
+    <dd><time datetime="{{ bi.iso }}">{{ bi.display }}</time> <span class="muted">(Central time, Bellevue, NE)</span></dd>
+    <dt>Version</dt>
+    <dd>{% if bi.hash %}<a href="{{ site.repo_url }}/commit/{{ bi.full_hash }}"><code>{{ bi.hash }}</code></a>{% else %}<code>unknown</code>{% endif %}
+      {% if bi.dirty %}<span class="muted">(plus uncommitted local changes)</span>{% endif %}</dd>
+  </dl>
+  <p>This site works offline: your browser keeps a copy of the pages and club data. If something looks out of date or broken,
+    clear the saved copy and load everything fresh.</p>
+  <p><button type="button" class="btn" data-full-reload>Reload the whole site</button>
+    <span class="muted" id="reload-status" aria-live="polite"></span></p>
 </div>
 
 <section class="band" id="site-log">
