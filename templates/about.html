@@ -90,6 +90,12 @@
     <dd>{% if bi.hash %}<a href="{{ site.repo_url }}/commit/{{ bi.full_hash }}"><code>{{ bi.hash }}</code></a>{% else %}<code>unknown</code>{% endif %}
       {% if bi.dirty %}<span class="muted">(plus uncommitted local changes)</span>{% endif %}</dd>
   </dl>
+  <p>The source code for this site is on GitHub: <a href="{{ site.repo_url }}" target="_blank" rel="noopener">{{ site.repo_url }}</a>.</p>
+  <p>Much of this site is data driven. Lists and tables such as officers, meetings, nets, repeaters and links are kept in
+    JSON files (in the repository's <a href="{{ site.repo_url }}/tree/main/databags" target="_blank" rel="noopener"><code>databags/</code></a>
+    folder), and the pages are built from them. When something changes, editing the JSON file is all it takes, which makes
+    upkeep easier. When the same information appears in several places, the JSON file is the one source of truth for it:
+    change it once and every page that shows it is updated.</p>
   <p>This site works offline: your browser keeps a copy of the pages and club data. If something looks out of date or broken,
     clear the saved copy and load everything fresh.</p>
   <p><button type="button" class="btn" data-full-reload>Reload the whole site</button>

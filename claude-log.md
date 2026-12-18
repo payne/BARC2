@@ -138,3 +138,13 @@
 - `assets/static/style.css`: `.dead-link` / `.dead-link-tag` blink red once a second (bold red, wavy strike-through);
   the blinking stops for visitors who set "reduce motion".
 - Verified with a local `lektor build`: the Resources page renders the link with the class, tooltip and tag. Not committed.
+
+### Prompt — 15:46
+> The about page should have a link to the github repo and a note that much of this site is data driven and when things change just editting the json makes maintance easier.  And if information needs to appear in several places having one source of truth for it (the json files) makes that easier too.
+
+### Actions
+- `templates/about.html`, "This website" section: added a link to the GitHub repo (from `site.repo_url` in
+  `databags/site.json`), and a paragraph saying that lists and tables are kept in JSON files (linked to the repo's
+  `databags/` folder), so editing the JSON is all an update takes, and that the JSON is the one source of truth for
+  information shown on several pages.
+- Verified with a local `lektor build`: the About page renders both links. Not committed.
