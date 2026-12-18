@@ -26,7 +26,7 @@
         <h3>{{ group.heading }}</h3>
         <ul class="plain links">
         {% for s in group.sites if not s.hidden %}
-          <li><a href="{{ s.url }}">{{ s.title }}</a>{% if s.note %}<br><span class="muted small">{{ s.note }}</span>{% endif %}</li>
+          <li><a href="{{ s.url }}"{% if s.dead %} class="dead-link" title="Dead link: {{ s.dead }}"{% endif %}>{{ s.title }}</a>{% if s.dead %} <span class="dead-link-tag">dead link</span>{% endif %}{% if s.note %}<br><span class="muted small">{{ s.note }}</span>{% endif %}</li>
         {% endfor %}
         </ul>
       </div>

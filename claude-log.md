@@ -111,3 +111,30 @@
 - `assets/static/style.css`: objective tooltip styles (navy for active, dark red for inactive; hidden in print).
 - Verified in Chromium (puppeteer): the inactive item has `line-through`, and hovering shows "No volunteers." and the VP reason.
   Committed and pushed; GitHub Pages rebuilds automatically.
+
+### Prompt — 14:00
+> Create a python script to find dead links in https://payne.github.io/BARC2/
+
+### Actions
+- New `scripts/check_links.py` (standard library only, no pip installs): crawls every page under the start URL (default
+  https://payne.github.io/BARC2/, or pass another such as a local `lektor server`), collects links from a/link/img/script/
+  source/iframe, srcset and CSS `url(...)`, checks internal URLs and `#anchors`, and checks external links (HEAD, then GET
+  if that fails) in parallel. 401/403/429 are listed separately as "blocked" (the site refuses bots; check by hand).
+  Options: `--no-external`, `--timeout`, `--workers`, `-v`. Exits 1 if anything is dead.
+- Fixed a bug found on the first run: URLs with spaces (e.g. `docs/Radio Merit Badge Requirements.pdf`) are now
+  percent-encoded the way browsers do, so they aren't reported dead by mistake.
+- Live site result (29 internal, 43 external URLs, ~13 s): all internal links and anchors OK. 1 dead:
+  `http://nephonenet.webs.com/` (domain no longer resolves) on /resources/. 3 blocked (403 to scripts, need a manual check):
+  3900club.com trader-net on /repeaters-nets/, and surfing-waves.com + its rss-feed.js on /news/.
+
+### Prompt — 14:10
+> help me spot the dead link by turning it blinking red
+
+### Actions
+- `databags/local-websites.json`: the Nebraska 3.982 Phone Net Group entry (`http://nephonenet.webs.com/`) gets
+  `"dead": "<reason>"`. Any site entry can be flagged the same way.
+- `templates/resources.html`: flagged links get `class="dead-link"`, a hover tooltip "Dead link: <reason>", and a red
+  "DEAD LINK" tag after them.
+- `assets/static/style.css`: `.dead-link` / `.dead-link-tag` blink red once a second (bold red, wavy strike-through);
+  the blinking stops for visitors who set "reduce motion".
+- Verified with a local `lektor build`: the Resources page renders the link with the class, tooltip and tag. Not committed.

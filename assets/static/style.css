@@ -304,3 +304,9 @@ a.tel { white-space: nowrap; }
 .log-body blockquote > :last-child { margin-bottom: 0; }
 .log-body ul { padding-left: 1.2em; }
 @media print { .log-tools { display: none; } .log-entry { box-shadow: none; } }
+
+/* Links flagged "dead" in a databag: blink red so they're easy to spot and fix */
+a.dead-link { color: #c00; font-weight: 700; text-decoration: line-through wavy #c00; animation: dead-blink 1s steps(2, start) infinite; }
+.dead-link-tag { color: #fff; background: #c00; border-radius: 3px; padding: 0 .35em; font-size: .75em; font-weight: 700; text-transform: uppercase; animation: dead-blink 1s steps(2, start) infinite; }
+@keyframes dead-blink { to { visibility: hidden; } }
+@media (prefers-reduced-motion: reduce) { a.dead-link, .dead-link-tag { animation: none; } }
