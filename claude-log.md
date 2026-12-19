@@ -287,3 +287,39 @@
 - `templates/layout.html`: wrapped the watermark line in a Jinja `{# … #}` comment and added a note above it saying how to turn it back on. The `watermark` text in `databags/site.json` and the `.watermark` CSS are kept.
 - `README.md`: says the watermark is turned off and how to bring it back.
 - Test build: no page has the watermark any more. "DRAFT WIP" appears only in the About page's build log. Not committed.
+
+## 2026-12-19 — Session 6
+
+### Prompt — 16:08
+> To the meetings.json databag add a section for member meetings.   This will hold the description of the technical program at each monthly meeting.  Right now the March 2027 meeting is scheduled.  It has this description: Todd LeMense, Vice Director Elect, ARRL Midwest Division will be at the March 18th, 2027 BARC meeting 
+> talking about what is going on with the League and how the ARRL can help ham radio operators.  
+> He wants to listen to concerns of club members and how to get things working for them!
+
+### Actions
+- `databags/meetings.json`: added a top-level `member_programs` list. Each entry has `date`, `presenter`, `presenter_title`, `title` and `description`. Added the March 18, 2027 program with Todd LeMense (Vice Director Elect, ARRL Midwest Division), using the given description, and described the new key in `_comment`.
+- Checked that the JSON is valid. No template shows the programs yet. Not committed.
+
+### Prompt — 16:20
+> On https://bellevuearc.net/calendar/ move the subscribe box to the bottom of the page and in the right column make a table of the next tweleve meetings.  Use javascript so the next meeting is always in the top row of the table.  Below the table should be a link to a past meetings page.   If a meeting is not yet in the meetings.json file the topic should be listed as to be determined and a nicely worded request for suggestions and/or volunteers can be emailed to GroupsIO or the Vice President.  Both GroupsIO and Vice President should hyper link to the page with thoese email details.
+
+### Actions
+- `templates/calendar.html`: the right column now has a "Member meetings" table. The Subscribe card moved to the bottom of the page, below the event calendar. After the table come a request for program ideas and volunteers, then a "Past meetings →" link.
+- New `assets/static/meetings.js` builds the next 12 member meetings from the meeting rule (December skipped), with the next meeting highlighted on the top row. A `member_programs` entry for the same month supplies the topic, and its date if the meeting was moved. Months without one show "To be determined" plus a short line linking GroupsIO (`contact/#groups-io`) and the Vice President (`contact/#who`).
+- New page `content/calendar/past-meetings/` with `templates/past-meetings.html` lists past programs newest first. The JS hides programs that haven't happened yet; for now it shows "No past programs have been recorded yet."
+- `templates/contact.html`: added the anchors `#who` and `#groups-io`. `databags/contacts.json`: new topic "Meeting programs, speakers & topic ideas" → VP. `style.css`: a few `.programs` rules.
+- Built the site and checked it: in Node the JS gives Jan 21, 2027 … Jan 20, 2028 with Todd LeMense on Mar 18, and headless Chromium screenshots look right. Not committed or deployed.
+
+### Prompt — 16:31
+> clicking on any cell in the member meetings table will make it take the full width of the page until it is clicked again or escape is pressed.
+
+### Actions
+- `assets/static/meetings.js`: clicking anywhere in the Member meetings table switches the calendar page to a wide view. Enter or Space does the same when the table has focus. Clicking again or pressing Esc goes back. In the wide view the table spans the page above the "Next 30 days" list, and program "Details" open. Clicks on links and on "Details" still do their normal thing and don't toggle.
+- `templates/calendar.html`: added an id to the column grid, made the table focusable with `aria-expanded`, and added a hint line shown only when JavaScript is on: "Click the table to widen it; click again or press Esc to shrink it."
+- `style.css`: `.programs-wide` puts the grid in one column with the table first; the cursor is zoom-in/zoom-out.
+- Built the site and checked a headless Chromium screenshot taken after a simulated click: the table is full width with Details open. Not committed.
+
+### Prompt — 16:35
+> yes
+
+### Actions
+- Committed the member-programs databag, the calendar meetings table, the past meetings page and the click-to-widen table, then pushed to `main` so Cloudflare Pages rebuilds bellevuearc.net.

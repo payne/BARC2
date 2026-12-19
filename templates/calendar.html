@@ -1,21 +1,36 @@
 {% extends "layout.html" %}
 {% from "macros.html" import href, page_header, event_list %}
 {% set site = bag('site') %}
+{% set member = bag('meetings.meetings')|selectattr('id', 'equalto', 'member')|first %}
 {% block body %}
 {{ page_header(this) }}
-<div class="wrap section two-col wide-left">
+<div class="wrap section two-col wide-left" id="calendar-cols">
   <section>
     <h2>Next 30 days</h2>
     {{ event_list(days=30, recurring=true, limit=60, empty='Nothing on the calendar for the next 30 days.') }}
   </section>
-  <aside>
-    <div class="card">
-      <h3>Subscribe</h3>
-      <p>Add the club calendar to your phone or computer so meetings, nets and events show up automatically.</p>
-      <p><a class="btn btn-small" href="{{ site.ics_subscribe_url|replace('https://', 'webcal://') }}">Subscribe (iCal)</a></p>
-      <p class="muted small">Or copy this feed URL:<br><code class="break">{{ site.ics_subscribe_url }}</code></p>
-      <p><a href="{{ site.groups_io.url }}">Groups.IO calendar →</a></p>
+  <aside id="programs">
+    <h2>Member meetings</h2>
+    <p class="muted small">{{ member.schedule }}, {{ member.time }}, {{ member.venue }}.</p>
+    <p class="muted small programs-hint js-only">Click the table to widen it; click again or press Esc to shrink it.</p>
+    {#- meetings.js fills the table: the next 12 meeting dates from the rule, with topics from member_programs. -#}
+    <div class="table-wrap">
+      <table class="programs" data-programs-table tabindex="0" aria-expanded="false">
+        <thead><tr><th>Date</th><th>Program</th></tr></thead>
+        <tbody data-programs data-count="12">
+          <tr><td colspan="2" class="muted">{{ member.schedule }}. Turn on JavaScript to see the upcoming programs.</td></tr>
+        </tbody>
+      </table>
     </div>
+    {%- macro groupsio() %}<a href="{{ href('contact/#groups-io') }}">GroupsIO</a>{% endmacro %}
+    {%- macro vp() %}<a href="{{ href('contact/#who') }}">Vice President</a>{% endmacro %}
+    <template id="program-tbd">
+      <strong>To be determined</strong>
+      <br><span class="muted small">Suggest a topic or volunteer: {{ groupsio() }} or the {{ vp() }}</span>
+    </template>
+    <p class="small">Have an idea for a program, or would you like to present one? Suggestions and volunteers are always welcome.
+      Please post on {{ groupsio() }} or email the {{ vp() }}.</p>
+    <p><a href="{{ href('calendar/past-meetings/') }}">Past meetings →</a></p>
   </aside>
 </div>
 <section class="band">
@@ -25,4 +40,15 @@
     <div class="iframe-wrap"><iframe src="{{ site.calendar_iframe }}" title="BARC event calendar" height="1170" loading="lazy"></iframe></div>
   </div>
 </section>
+<div class="wrap section">
+  <div class="card" id="subscribe">
+    <h3>Subscribe</h3>
+    <p>Add the club calendar to your phone or computer so meetings, nets and events show up automatically.</p>
+    <p><a class="btn btn-small" href="{{ site.ics_subscribe_url|replace('https://', 'webcal://') }}">Subscribe (iCal)</a></p>
+    <p class="muted small">Or copy this feed URL:<br><code class="break">{{ site.ics_subscribe_url }}</code></p>
+    <p><a href="{{ site.groups_io.url }}">Groups.IO calendar →</a></p>
+  </div>
+</div>
+<script type="application/json" id="program-data">{{ {'rule': member.rule, 'programs': bag('meetings.member_programs') or []}|tojson }}</script>
 {% endblock %}
+{% block scripts %}<script src="{{ '/static/meetings.js'|url }}" defer></script>{% endblock %}

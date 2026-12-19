@@ -1,0 +1,11 @@
+_model: page
+---
+_template: past-meetings.html
+---
+title: Past Meetings
+---
+summary: Programs presented at earlier BARC member meetings.
+---
+body:
+
+Each month's member meeting has a technical program. Here are the ones we've held, most recent first.

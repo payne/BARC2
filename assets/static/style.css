@@ -328,3 +328,15 @@ html:not(.js) .js-only { display: none; }
 .activity-dialog::backdrop { background: rgba(11, 37, 69, .55); }
 .activity-dialog h2 { font-size: 1.6rem; }
 .activity-details { border-top: 1px solid var(--line); padding-top: 1em; margin-top: 1em; }
+
+/* Calendar: member meeting programs (meetings.js) */
+.programs td.num { white-space: nowrap; }
+.programs td p { margin: .35rem 0 0; }
+.programs details summary { cursor: pointer; color: var(--blue); }
+#subscribe { max-width: 40rem; }
+.programs th:first-child { width: 11rem; }
+.programs[data-programs-table] { cursor: zoom-in; }
+.programs-wide .programs[data-programs-table] { cursor: zoom-out; }
+.programs-wide.two-col { grid-template-columns: 1fr; }
+.programs-wide #programs { grid-row: 1; }  /* wide table first, the 30-day list moves below it */
+.programs-wide .programs th:first-child { width: 14rem; }

@@ -1,5 +1,5 @@
 {
-  "_comment": "rule.weekday: 0=Sun..6=Sat; rule.nth: week of month; rule.skip_months: 1-12. Used by events.js to compute the next meeting date.",
+  "_comment": "rule.weekday: 0=Sun..6=Sat; rule.nth: week of month; rule.skip_months: 1-12. Used by events.js to compute the next meeting date. member_programs: technical program for each monthly member meeting (date is YYYY-MM-DD).",
   "meetings": [
     {
       "id": "member",
@@ -27,6 +27,15 @@
       "map_url": "",
       "who": "All club members are welcome to attend.",
       "notes": "Exceptions to this schedule will be emailed to club members and posted on the Groups.IO calendar."
+    }
+  ],
+  "member_programs": [
+    {
+      "date": "2027-03-18",
+      "presenter": "Todd LeMense",
+      "presenter_title": "Vice Director Elect, ARRL Midwest Division",
+      "title": "What's going on with the League",
+      "description": "Todd LeMense, Vice Director Elect, ARRL Midwest Division will be at the March 18th, 2027 BARC meeting talking about what is going on with the League and how the ARRL can help ham radio operators. He wants to listen to concerns of club members and how to get things working for them!"
     }
   ]
 }

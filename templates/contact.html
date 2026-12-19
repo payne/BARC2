@@ -4,7 +4,7 @@
 {% set officers = bag('officers.officers') %}
 {% block body %}
 {{ page_header(this) }}
-<div class="wrap section">
+<div class="wrap section" id="who">
   <h2>Who to contact</h2>
   <div class="table-wrap">
   <table>
@@ -27,7 +27,7 @@
 </div>
 <section class="band">
   <div class="wrap section two-col">
-    <div class="card">
+    <div class="card" id="groups-io">
       <h3>Groups.IO</h3>
       <p>{{ site.groups_io.description }}</p>
       <p><a class="btn btn-small" href="{{ site.groups_io.join_url }}">Request access</a> <a href="{{ site.groups_io.url }}">Visit the group →</a></p>
