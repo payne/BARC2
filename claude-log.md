@@ -261,3 +261,13 @@
 ### Actions
 - `assets/feed.ics`: `Kc0ykn@aarl.com` → `Kc0ykn@arrl.net` (2 times, Tech Licensing Class event) and `KC0Ykn@arrl.com` → `KC0Ykn@arrl.net` (2 times, the next event). Line folding and CRLF endings were kept; line lengths are unchanged.
 - No other file had `aarl` or `arrl.com`. The feed is a stored copy of the groups.io calendar, so a fresh download would bring the old addresses back unless they are fixed in groups.io too.
+
+### Prompt — 15:17
+> Deploy this site to BellevueARC.net on my cloudflare account.  Disconnect the git repo that is currently behind that domain and use this git repo.
+
+### Actions
+- Found that bellevuearc.net was served by the Cloudflare Pages project `bellevuearc-net`, built from the GitHub repo `payne/bellevuearc.net` (Eleventy). Pages can't switch a project's repo, so I made a new project.
+- Committed and pushed the feed.ics email fixes (69316b4).
+- Created Pages project `barc2` linked to `payne/BARC2` (branch main). Build: `pip install "lektor==3.3.14" "setuptools<81" && lektor build -O build`, output `build`, `PYTHON_VERSION=3.12`, the same as the GitHub Actions workflow. The first build succeeded, and https://barc2.pages.dev serves commit 69316b4.
+- Moved the custom domain `bellevuearc.net` from `bellevuearc-net` to `barc2`. Turned off all automatic builds and PR comments on `bellevuearc-net`. The project and its deployments are kept so it can be rolled back.
+- Not done: the DNS CNAME for bellevuearc.net still points at the old project. The domain is pending ("CNAME record not set"), and https://bellevuearc.net returns 522 until the CNAME is changed to `barc2.pages.dev`. The wrangler login can't edit DNS.
