@@ -271,3 +271,19 @@
 - Created Pages project `barc2` linked to `payne/BARC2` (branch main). Build: `pip install "lektor==3.3.14" "setuptools<81" && lektor build -O build`, output `build`, `PYTHON_VERSION=3.12`, the same as the GitHub Actions workflow. The first build succeeded, and https://barc2.pages.dev serves commit 69316b4.
 - Moved the custom domain `bellevuearc.net` from `bellevuearc-net` to `barc2`. Turned off all automatic builds and PR comments on `bellevuearc-net`. The project and its deployments are kept so it can be rolled back.
 - Not done: the DNS CNAME for bellevuearc.net still points at the old project. The domain is pending ("CNAME record not set"), and https://bellevuearc.net returns 522 until the CNAME is changed to `barc2.pages.dev`. The wrangler login can't edit DNS.
+
+### Prompt — 15:23
+> please do the DNS edit for me.
+
+### Actions
+- Not done yet. The wrangler login can't be given DNS permission: `wrangler login --scopes-list` offers only `zone:read`, and the DNS records API returns "Authentication error".
+- Trying the `cf` CLI was blocked by the permission check. bellevuearc.net still returns 522.
+- Asked the user for a Cloudflare API token with Zone → DNS → Edit on bellevuearc.net.
+
+### Prompt — 15:57
+> Comment out the code that does the "DRAFT WIP DECEMBER 2026" watermark.  That way I can re-enable quickly if needed.
+
+### Actions
+- `templates/layout.html`: wrapped the watermark line in a Jinja `{# … #}` comment and added a note above it saying how to turn it back on. The `watermark` text in `databags/site.json` and the `.watermark` CSS are kept.
+- `README.md`: says the watermark is turned off and how to bring it back.
+- Test build: no page has the watermark any more. "DRAFT WIP" appears only in the About page's build log. Not committed.

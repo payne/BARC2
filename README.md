@@ -6,8 +6,9 @@
 **Repo:** https://github.com/payne/BARC2 · **Live (draft):** https://payne.github.io/BARC2/
 
 Every push to `main` rebuilds and redeploys GitHub Pages (`.github/workflows/pages.yml`, Pages source = GitHub Actions).
-To redeploy without a change: `gh workflow run pages.yml`. The "DRAFT WIP December 2026" watermark on every page
-comes from `watermark` in `databags/site.json`; set it to `""` to remove it.
+To redeploy without a change: `gh workflow run pages.yml`. The "DRAFT WIP December 2026" watermark
+is turned off: its line in `templates/layout.html` is wrapped in a `{# #}` comment. Remove the comment markers to show it
+again. The text comes from `watermark` in `databags/site.json`.
 
 ## Pages
 | URL | Template | Main data |
