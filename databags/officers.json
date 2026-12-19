@@ -2,7 +2,7 @@
   "title": "BARC Board Contact info",
   "columns": ["Call", "Name", "Position", "Phone", "Email"],
   "officers": [
-    {"call": "KX0U",  "name": "Jim",   "position": "President",        "phone": "402-ask-jim", "email": "jim.kx0u@gmail.com"},
+    {"call": "KX0U",  "name": "Jim",   "position": "President",        "phone": "405-609-9630", "email": "jim.kx0u@gmail.com"},
     {"call": "N3PAY", "name": "Matt", "position": "VP",               "phone": "402-208-8787", "email": "N3PAY@ARRL.NET"},
     {"call": "KC0YKN", "name": "Dennis", "position": "Treasurer",        "phone": "402-690-2587", "email": "kc0ykn@cox.net"},
     {"call": "W0TVS",  "name": "Brad",   "position": "Secretary",        "phone": "402-547-7329", "email": "bradcase@cox.net"},
