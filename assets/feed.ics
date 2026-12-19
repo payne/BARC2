@@ -180,8 +180,8 @@ BEGIN:VEVENT
 X-GIOIDS:Event:2856492 
 UID:TYEn.1757362417087567952.j2Kv@groups.io
 DTSTAMP:20260706T160615Z
-ORGANIZER;CN=Dennis Mitchell;SENT-BY="mailto:Kc0ykn@aarl.com":mailto:Kc0y
- kn@aarl.com
+ORGANIZER;CN=Dennis Mitchell;SENT-BY="mailto:Kc0ykn@arrl.net":mailto:Kc0y
+ kn@arrl.net
 DTSTART:20251004T190000Z
 DTEND:20251005T010000Z
 SUMMARY:[BellevueARC] Tech Licensing Class
@@ -194,8 +194,8 @@ BEGIN:VEVENT
 X-GIOIDS:Event:2856493 
 UID:Tgci.1757362687440563085.T9E6@groups.io
 DTSTAMP:20260706T160615Z
-ORGANIZER;CN=Dennis Mitchell;SENT-BY="mailto:KC0Ykn@arrl.com":mailto:KC0Y
- kn@arrl.com
+ORGANIZER;CN=Dennis Mitchell;SENT-BY="mailto:KC0Ykn@arrl.net":mailto:KC0Y
+ kn@arrl.net
 DTSTART:20251025T130000Z
 DTEND:20251025T190000Z
 SUMMARY:[BellevueARC] Tech Licensing Class

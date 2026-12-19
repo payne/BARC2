@@ -246,3 +246,18 @@
 - `templates/about.html`: gave the note `id="inactive-note"`.
 - `assets/static/about.js`: `apply()` sets `note.hidden = !toggle.checked`, so the note shows only while "Show inactive" is on. It starts hidden because the switch defaults to off. Without JavaScript, the switch isn't shown and every item is listed, so the note stays visible to explain the struck-through items.
 - Built cleanly. The built page has the id and the built `about.js` uses it.
+
+### Prompt — 15:02
+> list all of the email addresses on the site.
+
+### Actions
+- Searched the site source (`databags/`, `content/`, `templates/`, `assets/`; excluding `_mirror/` and this log) for email addresses, unfolding the wrapped lines in `assets/feed.ics` first.
+- Databags: `pubsvc@`, `education@bellevuearc.org`; officers `jim.kx0u@gmail.com`, `N3PAY@ARRL.NET`, `kc0ykn@cox.net`, `bradcase@cox.net`, `n0wqk@cox.net`, `mark.grizzly@outlook.com`; `KD0NMD@ARRL.NET` in news.
+- `assets/feed.ics` (the groups.io calendar copy) also carries `main@BellevueARC.groups.io`, `volksmarcher58@gmail.com`, `Jcouncill586@gmail.com`, `4randjme@futuretk.com`, `Matt.N3PAY@gmail.com`, and misspelled `Kc0ykn@aarl.com` / `KC0Ykn@arrl.com`. No files changed.
+
+### Prompt — 15:10
+> fix the misspelled aarl to arrl in email addresses.  Also KC0YKN@ARRL.com should be KC0YKN@ARRL.net
+
+### Actions
+- `assets/feed.ics`: `Kc0ykn@aarl.com` → `Kc0ykn@arrl.net` (2 times, Tech Licensing Class event) and `KC0Ykn@arrl.com` → `KC0Ykn@arrl.net` (2 times, the next event). Line folding and CRLF endings were kept; line lengths are unchanged.
+- No other file had `aarl` or `arrl.com`. The feed is a stored copy of the groups.io calendar, so a fresh download would bring the old addresses back unless they are fixed in groups.io too.
