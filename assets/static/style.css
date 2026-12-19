@@ -33,6 +33,7 @@ code { font-size: .85em; background: var(--sky); padding: .1em .3em; border-radi
 .wrap { width: min(1120px, 100% - 2.5rem); margin-inline: auto; }
 .section { padding-block: 2.5rem; }
 .band { background: var(--band); border-block: 1px solid var(--line); }
+[hidden] { display: none !important; }  /* hidden must win over .grid, .card etc. (announcements.js, activities.js) */
 .muted { color: var(--muted); }
 .small { font-size: .85rem; }
 .plain { list-style: none; padding: 0; margin: 0; }
@@ -136,6 +137,7 @@ code { font-size: .85em; background: var(--sky); padding: .1em .3em; border-radi
 /* Lists */
 .goal-list { padding-left: 1.3rem; }
 .goal-list li, .check-list li { margin-bottom: .6rem; }
+.goal-list li { position: relative; }
 .check-list { list-style: none; padding: 0; }
 .check-list li { padding-left: 1.8rem; position: relative; }
 .check-list li::before { content: "✓"; position: absolute; left: 0; color: var(--blue); font-weight: 800; }
@@ -267,6 +269,9 @@ a.tel { white-space: nowrap; }
 .objective.inactive::after { background: #5b2a2a; }
 .objective:hover::after, .objective:focus::after { opacity: 1; visibility: visible; }
 .small-note { font-size: .9rem; margin-top: .5rem; }
+#strategy > .wrap.section:first-child { padding-bottom: 0; }
+#strategy .strategy { padding-top: 1rem; }
+#strategy > .wrap:last-child { padding-bottom: 2rem; }
 @media print { .objective::after { display: none; } }
 
 /* "Site updated" popup */
@@ -310,3 +315,15 @@ a.dead-link { color: #c00; font-weight: 700; text-decoration: line-through wavy 
 .dead-link-tag { color: #fff; background: #c00; border-radius: 3px; padding: 0 .35em; font-size: .75em; font-weight: 700; text-transform: uppercase; animation: dead-blink 1s steps(2, start) infinite; }
 @keyframes dead-blink { to { visibility: hidden; } }
 @media (prefers-reduced-motion: reduce) { a.dead-link, .dead-link-tag { animation: none; } }
+
+/* Activities: unplanned toggle and details dialog */
+.switch { display: inline-flex; align-items: center; gap: .5em; font-weight: 600; margin-bottom: 1.25rem; cursor: pointer; }
+.switch input { width: 1.2em; height: 1.2em; accent-color: var(--blue); }
+html:not(.js) .js-only { display: none; }
+.activity { cursor: pointer; transition: border-color .15s; }
+.activity:hover { border-color: var(--blue); }
+.tag-unplanned { background: var(--band); color: var(--muted); }
+.activity-dialog { width: min(640px, 100% - 2rem); border: 0; border-radius: var(--radius); padding: 1.6rem; box-shadow: var(--shadow); }
+.activity-dialog::backdrop { background: rgba(11, 37, 69, .55); }
+.activity-dialog h2 { font-size: 1.6rem; }
+.activity-details { border-top: 1px solid var(--line); padding-top: 1em; margin-top: 1em; }

@@ -2,20 +2,30 @@
 {% from "macros.html" import href, page_header, announcement %}
 {% block body %}
 {{ page_header(this) }}
-<div class="wrap section grid">
-{% for a in bag('activities.activities') %}
-  <article class="card">
-    <span class="tag">{{ a.when }}</span>
-    <h2 class="h3">{{ a.title }}</h2>
-    <p>{{ a.text }}</p>
-    {% if a.link %}<p><a href="{{ href(a.link.url) }}">{{ a.link.title }} →</a></p>{% endif %}
-  </article>
-{% endfor %}
+<div class="wrap section">
+  <label class="switch js-only"><input type="checkbox" id="show-unplanned"> Show unplanned activities</label>
+  <p class="muted activities-empty" hidden>No activities are planned yet. Turn on “Show unplanned activities” to see the rest.</p>
+  <div class="grid activities">
+  {% for a in bag('activities.activities') %}
+    <article class="card activity{% if not a.planned %} unplanned{% endif %}" tabindex="0" role="button" aria-haspopup="dialog">
+      <span class="tag">{{ a.when }}</span>{% if not a.planned %} <span class="tag tag-unplanned">Unplanned</span>{% endif %}
+      <h2 class="h3">{{ a.title }}</h2>
+      <p>{{ a.text }}</p>
+      {% if a.link %}<p><a href="{{ href(a.link.url) }}">{{ a.link.title }} →</a></p>{% endif %}
+      <div class="activity-details" hidden>{% if a.details %}<p>{{ a.details }}</p>{% else %}<p class="muted">No further details yet.</p>{% endif %}</div>
+    </article>
+  {% endfor %}
+  </div>
 </div>
-<section class="band">
+<dialog class="activity-dialog" aria-labelledby="activity-dialog-title">
+  <div class="activity-dialog-body"></div>
+  <form method="dialog"><button class="btn btn-small">Close</button></form>
+</dialog>
+<section class="band" data-announcements>
   <div class="wrap section grid">
   {% for card in bag('news.cards') if 'activities' in card.pages %}{{ announcement(card) }}{% endfor %}
   </div>
 </section>
 <div class="wrap section"><p>Dates for all of these are on the <a href="{{ href('calendar/') }}">club calendar</a>.</p></div>
 {% endblock %}
+{% block scripts %}<script src="{{ '/static/activities.js'|url }}" defer></script>{% endblock %}

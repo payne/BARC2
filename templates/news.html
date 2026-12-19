@@ -4,7 +4,7 @@
 {% block body %}
 {{ page_header(this) }}
 <div class="wrap section two-col wide-left">
-  <section>
+  <section data-announcements data-announcements-empty="No current announcements.">
     <h2>Club announcements</h2>
     {% for card in news.cards %}{{ announcement(card) }}{% endfor %}
   </section>

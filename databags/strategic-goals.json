@@ -1,51 +1,71 @@
 {
-  "_objectives_help": "Each objective: text; active (false = shown struck through); reason (shown when hovering or tapping the objective).",
+  "_help": "Goals and objectives each have: active (true/false, first line of each item so it's easy to find); text; reason (shown when hovering or tapping it). Inactive ones are struck through, and hidden while the About page's 'Hide inactive' switch is on (the default).",
   "goals": [
-    "Increase our membership by 5% per year through broad public outreach programs.",
-    "Publicize Amateur Radio activities and highlight the benefits of Amateur Radio through public focused activities and events such as Farmers Markets, County Fair Demo, State Fair Demo, School Round-up, etc.",
-    "Increase the number of Net Control Operators for both the Protocol and Tech Nets. New voices developing new skills.",
-    "Develop teamwork between Amateur Radio Operators and Sarpy County EOC to provide Amateur Radio Emergency Service (ARES) assistance as needed during emergencies and to execute frequent simulated emergency tests to hone skills.",
-    "Establish a monthly Protocol Net focused on a formal traffic net that includes a simulated repeater failure. (Transition to Simplex in the middle of the net. Relay traffic as necessary.)"
+    {
+      "active": false,
+      "text": "Increase our membership by 5% per year through broad public outreach programs.",
+      "reason": "Status not yet reviewed."
+    },
+    {
+      "active": false,
+      "text": "Publicize Amateur Radio activities and highlight the benefits of Amateur Radio through public focused activities and events such as Farmers Markets, County Fair Demo, State Fair Demo, School Round-up, etc.",
+      "reason": "Status not yet reviewed."
+    },
+    {
+      "active": false,
+      "text": "Increase the number of Net Control Operators for both the Protocol and Tech Nets. New voices developing new skills.",
+      "reason": "Status not yet reviewed."
+    },
+    {
+      "active": false,
+      "text": "Develop teamwork between Amateur Radio Operators and Sarpy County EOC to provide Amateur Radio Emergency Service (ARES) assistance as needed during emergencies and to execute frequent simulated emergency tests to hone skills.",
+      "reason": "Status not yet reviewed."
+    },
+    {
+      "active": false,
+      "text": "Establish a monthly Protocol Net focused on a formal traffic net that includes a simulated repeater failure. (Transition to Simplex in the middle of the net. Relay traffic as necessary.)",
+      "reason": "Status not yet reviewed."
+    }
   ],
   "objectives": [
     {
+      "active": false,
       "text": "Develop monthly club programs for club member benefit: A public POTA each month with marketing outreach in advance: Mahoney, Platte River, Schramm. Louisville SR, someones garage, etc...",
-      "active": true,
       "reason": "Club VP, Matt N3PAY, and others are actively developing monthly technical presentations that include both lightning talks and longer presentations."
     },
     {
-      "text": "Develop monthly youth/adult outreach programs: JOTA, TDOTA, Kids Day on the Air, YOTA, etc.",
       "active": false,
+      "text": "Develop monthly youth/adult outreach programs: JOTA, TDOTA, Kids Day on the Air, YOTA, etc.",
       "reason": "No volunteers."
     },
     {
+      "active": false,
       "text": "Participate in all local parades as ARES support and “IN” the parade with a float marketing ARRL.",
-      "active": true,
       "reason": "Status not yet reviewed."
     },
     {
+      "active": false,
       "text": "Execute the Radio Scouting program for Scouting (WWW.K2BSA.NET).",
-      "active": true,
       "reason": "Status not yet reviewed."
     },
     {
+      "active": false,
       "text": "Participate in the June Field Day and January Winter Field Day with 3 month prior advertisement.",
-      "active": false,
       "reason": "Status not yet reviewed."
     },
     {
+      "active": false,
       "text": "Ensure our Web Site is dynamic (not static) and contains updated information.",
-      "active": true,
       "reason": "Status not yet reviewed."
     },
     {
+      "active": false,
       "text": "Leverage social media such as Facebook and the Omaha STEM Ecosystem.",
-      "active": false,
       "reason": "Status not yet reviewed."
     },
     {
-      "text": "Collaborate with other clubs and develop a dynamic ARES capability for the metro.",
       "active": false,
+      "text": "Collaborate with other clubs and develop a dynamic ARES capability for the metro.",
       "reason": "Status not yet reviewed."
     }
   ]

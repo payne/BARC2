@@ -14,7 +14,7 @@
   </ol>
   {{ this.body }}
 </div>
-<section class="band">
+<section class="band" data-announcements>
   <div class="wrap section grid">
   {% for card in bag('news.cards') if 'get-licensed' in card.pages %}{{ announcement(card) }}{% endfor %}
   </div>

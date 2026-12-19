@@ -148,3 +148,64 @@
   `databags/` folder), so editing the JSON is all an update takes, and that the JSON is the one source of truth for
   information shown on several pages.
 - Verified with a local `lektor build`: the About page renders both links. Not committed.
+
+## 2026-12-18 — Session 4
+
+### Prompt — 20:13
+> Add a show unplanned activities toggle to http://localhost:5000/activities/ and a planned field to the databag.  Also in the databag add a details field.  If someone clicks on an activity the activity and the details should both be displayed.  Initially set planned to false for all activities.   And set the show unplanned activities toggle to false.
+
+### Actions
+- `databags/activities.json`: every activity gets `"planned": false` and `"details": ""`; the `_comment` explains both fields.
+- `templates/activities.html`: "Show unplanned activities" checkbox (off by default) above the cards; unplanned cards get an
+  "Unplanned" tag; each card carries its hidden details ("No further details yet." when `details` is empty); a `<dialog>`
+  shows the clicked activity together with its details.
+- New `assets/static/activities.js`: hides unplanned cards unless the toggle is on, shows a "No activities are planned yet"
+  note when nothing is visible, and opens the dialog on click or Enter/Space (links inside a card still work normally;
+  click outside or Close to dismiss). Without JavaScript every activity shows and the toggle is hidden.
+- `assets/static/style.css`: styles for the toggle, clickable cards, Unplanned tag and dialog.
+- Verified with a local `lektor build` and the dev server on :5000. Not committed.
+
+### Prompt — 20:25
+> On http://localhost:5000/activities/ some activities with planned false are showing when the Show unplanned activities is false
+
+### Actions
+- Checked the built page: all 8 cards are `unplanned`, and `activities.js` hides them all when the box is off, so the server output is correct.
+- Found the cause in the service worker: `caches.match()` searches caches in creation order, so the older `barc-runtime` cache (never cleared) shadowed each new precache. A runtime copy of an earlier `activities.js` or page stayed in use.
+- `packages/barc-pwa/sw.template.js`: the fetch handler now checks this build's precache first, then runtime, then the network. Activate now deletes the old runtime cache as well as old precaches.
+- Could not check in the browser: Chrome in this session can't reach the dev server and only shows an old cached copy. The user needs to click Reload in the update popup, or unregister the worker in DevTools → Application.
+
+### Prompt — 20:32
+> how can I install the claude extension in chrome?
+
+### Actions
+- Explained the steps: install "Claude" by Anthropic from the Chrome Web Store (claude.ai/chrome), sign in, then connect from Claude Code with `/chrome` or `claude --chrome`.
+- Pointed out that an extension is already connected, but its Chrome couldn't reach localhost:5000, so it is probably running on a different machine or profile than the dev server.
+- No files changed apart from this log.
+
+### Prompt — 20:40
+> Why does http://localhost:5000/activities/ show two activities?
+
+### Actions
+- Checked in Chrome on OptiPlex-7000: the service worker is current, the toggle is off, and all 8 activity cards are hidden (`display: none`). The fix is working.
+- The two visible cards are news announcements, not activities: "Tom Huber Memorial NTS Traffic Team" and "Nebraska Youth Outreach". They come from `databags/news.json`, which has `"activities"` in their `pages`, and they render in the band below the activity grid.
+- No code changed. Offered to remove them from the page or hide them with the toggle.
+
+### Prompt — 20:50
+> Add display-until field to all of the cards in news.json and set its value to 12/12/2026.  Cards should only display through their display-until date.   Also add a start-displaying date and set its value to 1/1/2026.  Cards should not display until their start-displaying date.
+
+### Actions
+- `databags/news.json`: added `"start-displaying": "2026-01-01"` and `"display-until": "2026-12-12"` to all 4 cards, stored as ISO YYYY-MM-DD. Documented both fields in `_comment`: dates are inclusive, and either can be left out.
+- `templates/macros.html`: the `announcement` macro writes `data-start-displaying` / `data-display-until` onto each card.
+- New `assets/static/announcements.js`, loaded on every page from `layout.html`: hides cards outside their dates using the visitor's local date, so cards expire without a rebuild. A `[data-announcements]` container left with no cards is hidden. On News it shows "No current announcements." instead.
+- Marked the announcement containers in `home.html`, `news.html`, `activities.html` and `get-licensed.html` with `data-announcements`.
+- `style.css`: `[hidden] { display: none !important; }` so `hidden` always wins over other display rules.
+- Checked in Chrome: today is 2026-12-18, after 12/12, so all 4 cards are hidden. The Home, Activities and Get Licensed announcement bands are hidden, and News shows "No current announcements." Changing the dates on the page showed an in-range card and kept a not-yet-started card hidden.
+
+### Prompt — 21:05
+> On http://localhost:5000/about/ add a toggle to hide inactive, and set it to true.  In strategic-goals.json make everything have `active: fasle`.  Format the file so that it's easy to spot and edit the active attribute. Perhaps put it on a line by itself indented.
+
+### Actions
+- `databags/strategic-goals.json`: turned the 5 goals from plain strings into `{active, text, reason}` objects, matching the objectives. Set `"active": false` on all 13 items. Rewrote the file so `"active"` is the first line of each item, on its own indented line, and replaced `_objectives_help` with a `_help` note. Existing reasons were kept, and goals got "Status not yet reviewed."
+- `templates/about.html`: added a "Hide inactive goals and objectives" switch, checked by default, above the two lists. Goals now render like objectives (struck through when inactive, with a reason tooltip) through a shared `status_item` macro. Each list shows a "No … are active right now" note when everything in it is hidden.
+- New `assets/static/about.js` runs the switch. `style.css` got a tooltip position for goals and spacing for the switch.
+- Checked in Chrome: switch on shows 0 of 5 goals and 0 of 8 objectives plus both notes. Switch off shows all of them, struck through.

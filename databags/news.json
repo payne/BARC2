@@ -1,5 +1,5 @@
 {
-  "_comment": "Announcement cards. 'pages' lists which pages show each card (the News page shows all).",
+  "_comment": "Announcement cards. 'pages' lists which pages show each card (the News page shows all). 'start-displaying' and 'display-until' are dates (YYYY-MM-DD, inclusive) checked in the visitor's browser: a card shows from its start-displaying date through its display-until date. Either may be left out for no limit.",
   "rss_feed": {
     "title": "Amateur Radio News",
     "url": "https://www.google.com/alerts/feeds/14177136040180898241/4668224396367122707"
@@ -21,7 +21,9 @@
       "pages": [
         "news",
         "activities"
-      ]
+      ],
+      "start-displaying": "2026-01-01",
+      "display-until": "2026-12-12"
     },
     {
       "title": "Nebraska Youth Outreach",
@@ -49,7 +51,9 @@
       "pages": [
         "news",
         "activities"
-      ]
+      ],
+      "start-displaying": "2026-01-01",
+      "display-until": "2026-12-12"
     },
     {
       "title": "Technician License Class",
@@ -65,7 +69,9 @@
       "pages": [
         "news",
         "get-licensed"
-      ]
+      ],
+      "start-displaying": "2026-01-01",
+      "display-until": "2026-12-12"
     },
     {
       "title": "Next VE Test Session(s)",
@@ -81,7 +87,9 @@
       "pages": [
         "news",
         "get-licensed"
-      ]
+      ],
+      "start-displaying": "2026-01-01",
+      "display-until": "2026-12-12"
     }
   ]
 }

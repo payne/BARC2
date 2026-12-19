@@ -27,9 +27,12 @@
 </header>
 {%- endmacro %}
 
-{#- An announcement card from news.json. full=false shows only the first paragraph. -#}
+{#- An announcement card from news.json. full=false shows only the first paragraph.
+    announcements.js hides it outside its start-displaying .. display-until dates. -#}
 {% macro announcement(card, full=true) -%}
-<article class="card announcement" id="{{ card.id }}">
+<article class="card announcement" id="{{ card.id }}"
+  {%- if card['start-displaying'] %} data-start-displaying="{{ card['start-displaying'] }}"{% endif %}
+  {%- if card['display-until'] %} data-display-until="{{ card['display-until'] }}"{% endif %}>
   <h3>{{ card.title }}</h3>
   {% for p in (card.paragraphs if full else card.paragraphs[:1]) %}<p>{{ p|safe }}</p>{% endfor %}
   {% if full %}

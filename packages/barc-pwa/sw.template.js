@@ -18,7 +18,9 @@ self.addEventListener('install', function (event) {
 self.addEventListener('activate', function (event) {
   event.waitUntil(caches.keys().then(function (keys) {
     return Promise.all(keys.filter(function (k) {
-      return k.indexOf('barc-') === 0 && k !== PRECACHE && k !== RUNTIME;
+      // Drop old precaches and the runtime cache too: a runtime copy saved under an older build
+      // (e.g. a file fetched before it was precached) must never shadow this build's files.
+      return k.indexOf('barc-') === 0 && k !== PRECACHE;
     }).map(function (k) { return caches.delete(k); }));
   }).then(function () { return self.clients.claim(); }));
 });
@@ -45,7 +47,13 @@ self.addEventListener('fetch', function (event) {
 
   if (url.origin === self.location.origin) {
     // Cache first (precache, then runtime), then network; save new files (e.g. PDFs) for offline use.
-    event.respondWith(caches.match(req, { ignoreSearch: true }).then(function (hit) {
+    // Look in this build's precache explicitly first: caches.match() over all caches searches them in
+    // creation order, so an older runtime cache would win over the new precache.
+    event.respondWith(caches.open(PRECACHE).then(function (c) {
+      return c.match(req, { ignoreSearch: true });
+    }).then(function (hit) {
+      return hit || caches.open(RUNTIME).then(function (c) { return c.match(req, { ignoreSearch: true }); });
+    }).then(function (hit) {
       return hit || fetch(req).then(function (res) {
         if (res.ok) {
           var copy = res.clone();

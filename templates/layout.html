@@ -82,6 +82,7 @@
 
 <script>window.BARC = {ics: "{{ ('/' ~ site.ics_feed)|url }}", sw: "{{ '/sw.js'|url }}"};</script>
 {% block scripts %}{% endblock %}
+<script src="{{ '/static/announcements.js'|url }}" defer></script>
 <script src="{{ site.ical_js }}" defer></script>
 <script src="{{ '/static/events.js'|url }}" defer></script>
 <script src="{{ '/static/pwa.js'|url }}" defer></script>

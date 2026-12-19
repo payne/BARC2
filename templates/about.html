@@ -16,24 +16,31 @@
   </section>
 </div>
 
-<section class="band">
-  <div class="wrap section two-col">
+{#- One goal or objective: struck through when inactive, reason shown on hover/tap. -#}
+{% macro status_item(o, id) -%}
+<li class="objective{% if not o.active %} inactive{% endif %}" tabindex="0" data-reason="{{ o.reason }}" aria-describedby="{{ id }}">
+  {% if o.active %}{{ o.text }}{% else %}<s>{{ o.text }}</s>{% endif %}
+  <span class="visually-hidden" id="{{ id }}">{{ 'Active' if o.active else 'Not active' }}: {{ o.reason }}</span>
+</li>
+{%- endmacro %}
+<section class="band" id="strategy">
+  <div class="wrap section">
+    <label class="switch js-only"><input type="checkbox" id="hide-inactive" checked> Hide inactive goals and objectives</label>
+  </div>
+  <div class="wrap section two-col strategy">
     <div>
       <h2>Strategic goals</h2>
-      <ol class="goal-list">{% for g in sg.goals %}<li>{{ g }}</li>{% endfor %}</ol>
+      <ol class="goal-list">{% for g in sg.goals %}{{ status_item(g, 'goal-reason-' ~ loop.index) }}{% endfor %}</ol>
+      <p class="muted status-empty" hidden>No goals are active right now. Turn off “Hide inactive” to see them all.</p>
     </div>
     <div>
       <h2>Objectives</h2>
-      <ul class="check-list objectives">
-      {% for o in sg.objectives %}
-        <li class="objective{% if not o.active %} inactive{% endif %}" tabindex="0" data-reason="{{ o.reason }}" aria-describedby="obj-reason-{{ loop.index }}">
-          {% if o.active %}{{ o.text }}{% else %}<s>{{ o.text }}</s>{% endif %}
-          <span class="visually-hidden" id="obj-reason-{{ loop.index }}">{{ 'Active' if o.active else 'Not active' }}: {{ o.reason }}</span>
-        </li>
-      {% endfor %}
-      </ul>
-      <p class="muted small-note">Struck-through objectives are not being worked right now. Hover over (or tap) an objective to see why.</p>
+      <ul class="check-list objectives">{% for o in sg.objectives %}{{ status_item(o, 'obj-reason-' ~ loop.index) }}{% endfor %}</ul>
+      <p class="muted status-empty" hidden>No objectives are active right now. Turn off “Hide inactive” to see them all.</p>
     </div>
+  </div>
+  <div class="wrap">
+    <p class="muted small-note">Struck-through goals and objectives are not being worked right now. Hover over (or tap) one to see why.</p>
   </div>
 </section>
 
@@ -138,4 +145,5 @@
   </div>
 </section>
 {% endblock %}
-{% block scripts %}<script src="{{ '/static/log.js'|url }}" defer></script>{% endblock %}
+{% block scripts %}<script src="{{ '/static/log.js'|url }}" defer></script>
+<script src="{{ '/static/about.js'|url }}" defer></script>{% endblock %}
