@@ -209,3 +209,12 @@
 - `templates/about.html`: added a "Hide inactive goals and objectives" switch, checked by default, above the two lists. Goals now render like objectives (struck through when inactive, with a reason tooltip) through a shared `status_item` macro. Each list shows a "No … are active right now" note when everything in it is hidden.
 - New `assets/static/about.js` runs the switch. `style.css` got a tooltip position for goals and spacing for the switch.
 - Checked in Chrome: switch on shows 0 of 5 goals and 0 of 8 objectives plus both notes. Switch off shows all of them, struck through.
+
+### Prompt — 21:20
+> On http://localhost:5000/about/ show "Struck-through goals and objectives are not being worked right now. Hover over (or tap) one to see why." next to the "Hide inactive goals and objectives".  Change "Hide inactive goals and objectives" to Show.
+
+### Actions
+- `templates/about.html`: the switch now reads "Show inactive goals and objectives" (`#show-inactive`) and starts unchecked, so inactive items are still hidden by default. Moved the "Struck-through…" note out of the bottom of the section to sit beside the switch, in a `.strategy-tools` flex row that wraps on narrow screens. Empty-list notes now say "Turn on “Show inactive”".
+- `assets/static/about.js`: flipped the logic so inactive items show when the switch is checked.
+- `style.css`: `.strategy-tools` layout. Removed the old bottom-note spacing rule.
+- Checked in Chrome after reloading the cached site: by default 3 of 5 goals and 4 of 11 objectives show (the active ones from the user's committed edits). Checked, all 5 and 11 show. The note sits beside the switch.

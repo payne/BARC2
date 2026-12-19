@@ -2,7 +2,7 @@
   "_help": "Goals and objectives each have: active (true/false, first line of each item so it's easy to find); text; reason (shown when hovering or tapping it). Inactive ones are struck through, and hidden while the About page's 'Hide inactive' switch is on (the default).",
   "goals": [
     {
-      "active": false,
+      "active": true,
       "text": "Increase our membership by 5% per year through broad public outreach programs.",
       "reason": "Status not yet reviewed."
     },
@@ -12,9 +12,9 @@
       "reason": "Status not yet reviewed."
     },
     {
-      "active": false,
+      "active": true,
       "text": "Increase the number of Net Control Operators for both the Protocol and Tech Nets. New voices developing new skills.",
-      "reason": "Status not yet reviewed."
+      "reason": "Mention on one of BARC's nets you would like to be a NCS."
     },
     {
       "active": false,
@@ -22,16 +22,21 @@
       "reason": "Status not yet reviewed."
     },
     {
-      "active": false,
+      "active": true,
       "text": "Establish a monthly Protocol Net focused on a formal traffic net that includes a simulated repeater failure. (Transition to Simplex in the middle of the net. Relay traffic as necessary.)",
       "reason": "Status not yet reviewed."
     }
   ],
   "objectives": [
     {
-      "active": false,
-      "text": "Develop monthly club programs for club member benefit: A public POTA each month with marketing outreach in advance: Mahoney, Platte River, Schramm. Louisville SR, someones garage, etc...",
+      "active": true,
+      "text": "Develop monthly club programs for club member benefit.",
       "reason": "Club VP, Matt N3PAY, and others are actively developing monthly technical presentations that include both lightning talks and longer presentations."
+    },
+    {
+      "active": false,
+      "text": "A public POTA each month with marketing outreach in advance: Mahoney, Platte River, Schramm. Louisville SR, someones garage, etc...",
+      "reason": "Speak up on GroupsIO if you are interested."
     },
     {
       "active": false,
@@ -39,8 +44,13 @@
       "reason": "No volunteers."
     },
     {
+      "active": true,
+      "text": "Support the two parades in Bellevue, NE",
+      "reason": "Status not yet reviewed."
+    },
+    {
       "active": false,
-      "text": "Participate in all local parades as ARES support and “IN” the parade with a float marketing ARRL.",
+      "text": "Participate in all local parades as ARES support and \"IN\" the parade with a float marketing ARRL.",
       "reason": "Status not yet reviewed."
     },
     {
@@ -50,18 +60,23 @@
     },
     {
       "active": false,
-      "text": "Participate in the June Field Day and January Winter Field Day with 3 month prior advertisement.",
+      "text": "Participate in the January Winter Field Day with 3 month prior advertisement.",
       "reason": "Status not yet reviewed."
     },
     {
-      "active": false,
-      "text": "Ensure our Web Site is dynamic (not static) and contains updated information.",
+      "active": true,
+      "text": "Participate in the June Field Day with 3 month prior advertisement.",
       "reason": "Status not yet reviewed."
+    },
+    {
+      "active": true,
+      "text": "Ensure our Web Site is dynamic (not static) and contains updated information.",
+      "reason": "Matt N3PAY and Claude.ai have joined the web master team."
     },
     {
       "active": false,
       "text": "Leverage social media such as Facebook and the Omaha STEM Ecosystem.",
-      "reason": "Status not yet reviewed."
+      "reason": "No volunteers."
     },
     {
       "active": false,

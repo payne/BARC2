@@ -24,23 +24,21 @@
 </li>
 {%- endmacro %}
 <section class="band" id="strategy">
-  <div class="wrap section">
-    <label class="switch js-only"><input type="checkbox" id="hide-inactive" checked> Hide inactive goals and objectives</label>
+  <div class="wrap section strategy-tools">
+    <label class="switch js-only"><input type="checkbox" id="show-inactive"> Show inactive goals and objectives</label>
+    <p class="muted small-note">Struck-through goals and objectives are not being worked right now. Hover over (or tap) one to see why.</p>
   </div>
   <div class="wrap section two-col strategy">
     <div>
       <h2>Strategic goals</h2>
       <ol class="goal-list">{% for g in sg.goals %}{{ status_item(g, 'goal-reason-' ~ loop.index) }}{% endfor %}</ol>
-      <p class="muted status-empty" hidden>No goals are active right now. Turn off “Hide inactive” to see them all.</p>
+      <p class="muted status-empty" hidden>No goals are active right now. Turn on “Show inactive” to see them all.</p>
     </div>
     <div>
       <h2>Objectives</h2>
       <ul class="check-list objectives">{% for o in sg.objectives %}{{ status_item(o, 'obj-reason-' ~ loop.index) }}{% endfor %}</ul>
-      <p class="muted status-empty" hidden>No objectives are active right now. Turn off “Hide inactive” to see them all.</p>
+      <p class="muted status-empty" hidden>No objectives are active right now. Turn on “Show inactive” to see them all.</p>
     </div>
-  </div>
-  <div class="wrap">
-    <p class="muted small-note">Struck-through goals and objectives are not being worked right now. Hover over (or tap) one to see why.</p>
   </div>
 </section>
 

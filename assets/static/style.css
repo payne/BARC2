@@ -271,7 +271,8 @@ a.tel { white-space: nowrap; }
 .small-note { font-size: .9rem; margin-top: .5rem; }
 #strategy > .wrap.section:first-child { padding-bottom: 0; }
 #strategy .strategy { padding-top: 1rem; }
-#strategy > .wrap:last-child { padding-bottom: 2rem; }
+.strategy-tools { display: flex; flex-wrap: wrap; align-items: center; column-gap: 1.5rem; row-gap: .25rem; }
+.strategy-tools .switch, .strategy-tools .small-note { margin: 0; }
 @media print { .objective::after { display: none; } }
 
 /* "Site updated" popup */
