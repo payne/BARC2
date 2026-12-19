@@ -7,7 +7,7 @@
   {% for s in bag('get-licensed.steps') %}
     <li>
       <h2>{{ s.title }}</h2>
-      <p>{{ s.text }}</p>
+      <p>{{ s.text|phrases }}</p>
       {% if s.link %}<a class="btn btn-small" href="{{ href(s.link.url) }}">{{ s.link.title }}</a>{% endif %}
     </li>
   {% endfor %}

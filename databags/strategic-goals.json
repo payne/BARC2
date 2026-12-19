@@ -9,7 +9,7 @@
     {
       "active": false,
       "text": "Publicize Amateur Radio activities and highlight the benefits of Amateur Radio through public focused activities and events such as Farmers Markets, County Fair Demo, State Fair Demo, School Round-up, etc.",
-      "reason": "Status not yet reviewed."
+      "reason": "No one is actively working on this. Speak up on GroupsIO if you are interested."
     },
     {
       "active": true,
@@ -19,12 +19,12 @@
     {
       "active": false,
       "text": "Develop teamwork between Amateur Radio Operators and Sarpy County EOC to provide Amateur Radio Emergency Service (ARES) assistance as needed during emergencies and to execute frequent simulated emergency tests to hone skills.",
-      "reason": "Status not yet reviewed."
+      "reason": "No one is actively working on this. Speak up on GroupsIO if you are interested."
     },
     {
       "active": true,
       "text": "Establish a monthly Protocol Net focused on a formal traffic net that includes a simulated repeater failure. (Transition to Simplex in the middle of the net. Relay traffic as necessary.)",
-      "reason": "Status not yet reviewed."
+      "reason": "This practice will begin in 2027. Speak up on GroupsIO if you are interested."
     }
   ],
   "objectives": [
@@ -41,32 +41,32 @@
     {
       "active": false,
       "text": "Develop monthly youth/adult outreach programs: JOTA, TDOTA, Kids Day on the Air, YOTA, etc.",
-      "reason": "No volunteers."
+      "reason": "No volunteers. Speak up on GroupsIO if you are interested."
     },
     {
       "active": true,
       "text": "Support the two parades in Bellevue, NE",
-      "reason": "Status not yet reviewed."
+      "reason": "Many thanks to Wayne KE0DZD and his team for leading this effort. Speak up on GroupsIO if you are interested."
     },
     {
       "active": false,
       "text": "Participate in all local parades as ARES support and \"IN\" the parade with a float marketing ARRL.",
-      "reason": "Status not yet reviewed."
+      "reason": "No one is actively working on this. Speak up on GroupsIO if you are interested."
     },
     {
-      "active": false,
+      "active": true,
       "text": "Execute the Radio Scouting program for Scouting (WWW.K2BSA.NET).",
-      "reason": "Status not yet reviewed."
+      "reason": "Many thanks to Dudley KD0NMD and his team for leading this effort. Speak up on GroupsIO if you are interested."
     },
     {
       "active": false,
       "text": "Participate in the January Winter Field Day with 3 month prior advertisement.",
-      "reason": "Status not yet reviewed."
+      "reason": "No one is actively working on this. Speak up on GroupsIO if you are interested."
     },
     {
       "active": true,
       "text": "Participate in the June Field Day with 3 month prior advertisement.",
-      "reason": "Status not yet reviewed."
+      "reason": "Work on this will begin in 2027. Speak up on GroupsIO if you are interested."
     },
     {
       "active": true,
@@ -76,12 +76,12 @@
     {
       "active": false,
       "text": "Leverage social media such as Facebook and the Omaha STEM Ecosystem.",
-      "reason": "No volunteers."
+      "reason": "No one is actively working on this. Speak up on GroupsIO if you are interested."
     },
     {
       "active": false,
       "text": "Collaborate with other clubs and develop a dynamic ARES capability for the metro.",
-      "reason": "Status not yet reviewed."
+      "reason": "No one is actively working on this. Speak up on GroupsIO if you are interested."
     }
   ]
 }

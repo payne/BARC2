@@ -62,7 +62,7 @@
   </section>
   <section>
     <h2>Welcome</h2>
-    <div class="prose">{{ this.welcome }}</div>
+    <div class="prose">{{ this.welcome|phrases }}</div>
     <div class="promos">
     {% for b in bag('promos.blocks') if b.page == 'home' %}{{ promo(b) }}{% endfor %}
     </div>
@@ -81,7 +81,7 @@
 <section class="wrap section cta-band">
   <div>
     <h2>Join the club</h2>
-    <p>Field Day, classes, monthly meetings, public service and a great group of hams. New licensees may receive their first year free.</p>
+    <p>Field Day, classes, monthly meetings, public service and a great group of hams. {{ phrase('first-year-free') }}</p>
   </div>
   <a class="btn btn-accent" href="{{ href('membership/') }}">Become a member</a>
 </section>

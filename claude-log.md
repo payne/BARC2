@@ -218,3 +218,31 @@
 - `assets/static/about.js`: flipped the logic so inactive items show when the switch is checked.
 - `style.css`: `.strategy-tools` layout. Removed the old bottom-note spacing rule.
 - Checked in Chrome after reloading the cached site: by default 3 of 5 goals and 4 of 11 objectives show (the active ones from the user's committed edits). Checked, all 5 and 11 show. The note sits beside the switch.
+
+## 2026-12-19 — Session 5
+
+### Prompt — 08:46
+> factor common phrases into a databag.
+
+### Actions
+- New `databags/phrases.json` with the sentences that were repeated: `club-intro` ("The Bellevue Amateur Radio Club is an active part of…"), `great-group` ("This really is a great group of hams…") and `first-year-free`. The two first-year-free wordings are now one: "New licensees may receive their first year of BARC membership for free."
+- New local plugin `packages/phrases/`. It adds a `phrases` filter that fills `[[key]]` placeholders in rendered markdown or databag text, and a `phrase('key')` template global. An unknown key stays visible as `[[key]]` and is reported on the console.
+- Replaced the repeated sentences with placeholders in `content/contents.lr` (home welcome), `content/membership/contents.lr` and `databags/get-licensed.json`, and with `phrase('first-year-free')` in the `home.html` "Join the club" band. `home.html`, `membership.html` and `get-licensed.html` now render those fields through `|phrases`.
+- README: added a "Shared phrases" section.
+- Built the site: every placeholder was filled, none were left over, and the membership sentence is still bold.
+
+### Prompt — 08:49
+> I am no longer running 'lektor serve' because there are build failures.  Fix the build failures.
+
+### Actions
+- Could not reproduce a failure. A clean `lektor build` into an empty folder finished with no errors. A fresh `lektor server` returned 200 for all 10 pages and for `sw.js`, `data/*.json` and `feed.ics`, and kept rebuilding after content and template edits.
+- Likely cause: the server was already running when `packages/phrases/` was added last turn. A running server doesn't install new local plugins, so the `phrases` filter didn't exist and pages using it failed. Restarting the server installs the plugin.
+- No code changed. Asked the user for the error text if a restart doesn't fix it.
+
+### Prompt — 09:05
+> On http://localhost:5000/about/ the phrase "Struck-through goals and objectives are not being worked right now. Hover over (or tap) one to see why." should only appear when the "Show inactive" checkbox is true.
+
+### Actions
+- `templates/about.html`: gave the note `id="inactive-note"`.
+- `assets/static/about.js`: `apply()` sets `note.hidden = !toggle.checked`, so the note shows only while "Show inactive" is on. It starts hidden because the switch defaults to off. Without JavaScript, the switch isn't shown and every item is listed, so the note stays visible to explain the struck-through items.
+- Built cleanly. The built page has the id and the built `about.js` uses it.

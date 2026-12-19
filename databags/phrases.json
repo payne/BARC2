@@ -1,0 +1,6 @@
+{
+  "_help": "Sentences used on more than one page. In contents.lr prose or databag text write [[key]]; in templates use phrase('key'). Change a sentence here and every page that uses it updates.",
+  "club-intro": "The Bellevue Amateur Radio Club is an active part of the local radio community providing an excellent VHF NETs on the W0WYV repeater, radio education, regular meetings, events, and training.",
+  "great-group": "This really is a great group of hams and we want you to be one of us.",
+  "first-year-free": "New licensees may receive their first year of BARC membership for free."
+}

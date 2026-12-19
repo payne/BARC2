@@ -31,6 +31,12 @@ picks where each card also appears), `activities`, `get-licensed` (steps), `cont
 `officers`, `strategic-goals`, `org-alignment`, `resources`, `local-websites`, `promos` (former sidebar images),
 `sponsors` (`show: false`, as on the live site).
 
+## Shared phrases
+Sentences used on more than one page live in `databags/phrases.json`. In `contents.lr` prose or databag text write
+`[[key]]` (e.g. `[[club-intro]]`) and render the field with the `phrases` filter (`{{ this.body|phrases }}`); in
+templates call `phrase('key')`. The local plugin `packages/phrases/` provides both. An unknown key stays visible as
+`[[key]]` and is reported on the console.
+
 ## Client-side
 `assets/static/events.js` computes the next meeting date and renders upcoming events from `assets/feed.ics`
 (a snapshot of the Groups.io calendar; refresh it when deploying) using ical.js. Without JS, the static
