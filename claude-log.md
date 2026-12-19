@@ -323,3 +323,5 @@
 
 ### Actions
 - Committed the member-programs databag, the calendar meetings table, the past meetings page and the click-to-widen table, then pushed to `main` so Cloudflare Pages rebuilds bellevuearc.net.
+- The push ran the GitHub Pages workflow, but Cloudflare Pages started no build: its last deploy was still 69316b4, so the earlier watermark commit 21094c6 had never gone live either. The project's git settings look right (deployments on, branch main), so GitHub's push notification seems not to be reaching Cloudflare.
+- Started a production build of `main` (de34bf9) through the Pages API. It succeeded, and bellevuearc.net now serves the new calendar table, `/calendar/past-meetings/` and `meetings.js`.
