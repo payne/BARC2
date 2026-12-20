@@ -31,11 +31,18 @@
   ],
   "member_programs": [
     {
+      "date": "2027-01-21",
+      "presenter": "James W8ING",
+      "presenter_title": "",
+      "title": "Claude.ai",
+      "description": "James W8ING plans to show how he uses Claude and a method to inventory and read/write Mesh and Ham radios without using Chirp or any other CPS programs. Claude does it all, and keeps a Google sheet up to date with all device details. All the variations of channels used and groups are in the sheet, so adding a frequency to all radios with the same channel number, is less work: plug each radio into USB and our friend Claude does all the hard work. \n\n It even downloaded the Baofeng Windows CPS to my Mac and copied the radio writing scheme so their software is not needed. "
+    },
+    {
       "date": "2027-03-18",
-      "presenter": "Todd LeMense",
+      "presenter": "Todd KK0DX",
       "presenter_title": "Vice Director Elect, ARRL Midwest Division",
       "title": "What's going on with the League",
-      "description": "Todd LeMense, Vice Director Elect, ARRL Midwest Division will be at the March 18th, 2027 BARC meeting talking about what is going on with the League and how the ARRL can help ham radio operators. He wants to listen to concerns of club members and how to get things working for them!"
+      "description": "Todd LeMense, KK0DX, Vice Director Elect, ARRL Midwest Division will be at the March 18th, 2027 BARC meeting talking about what is going on with the League and how the ARRL can help ham radio operators. He wants to listen to concerns of club members and how to get things working for them!"
     },
     {
       "date": "2027-04-18",
