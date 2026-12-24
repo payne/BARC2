@@ -325,3 +325,13 @@
 - Committed the member-programs databag, the calendar meetings table, the past meetings page and the click-to-widen table, then pushed to `main` so Cloudflare Pages rebuilds bellevuearc.net.
 - The push ran the GitHub Pages workflow, but Cloudflare Pages started no build: its last deploy was still 69316b4, so the earlier watermark commit 21094c6 had never gone live either. The project's git settings look right (deployments on, branch main), so GitHub's push notification seems not to be reaching Cloudflare.
 - Started a production build of `main` (de34bf9) through the Pages API. It succeeded, and bellevuearc.net now serves the new calendar table, `/calendar/past-meetings/` and `meetings.js`.
+
+## 2026-12-20 — Session 7
+
+### Prompt — 10:34
+> I changed a databag, why has the site not updated at https://bellevuearc.net/calendar/
+
+### Actions
+- Found that the databag commits bac8796 (Dudley KD0NMD, April) and feeed3b (James W8ING, January) were pushed to `main`, but Cloudflare Pages had started no build for them. Its latest production deploy was still the manual build of de34bf9 from yesterday. This is the same problem as before: GitHub pushes aren't reaching Cloudflare.
+- Started a production build of `main` (feeed3b) through the Pages API. It succeeded, and https://bellevuearc.net/calendar/ now shows both programs.
+- The real fix is still open: reconnect the GitHub integration for the `barc2` project in the Cloudflare dashboard.
